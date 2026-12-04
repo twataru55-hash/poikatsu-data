@@ -3913,13 +3913,6 @@
       "V02 エントリー要否が不明（entry.required）"
     ]
   },
-  "cp-b1ecb8a2b2": {
-    "issue": 674,
-    "created": "2026-10-05",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
   "cp-435e53a22e": {
     "issue": 675,
     "created": "2026-10-05",
