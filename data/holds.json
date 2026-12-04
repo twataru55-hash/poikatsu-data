@@ -311,13 +311,6 @@
       "V02 エントリー要否が不明（entry.required）"
     ]
   },
-  "cp-5f451f4521": {
-    "issue": 59,
-    "created": "2026-09-30",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
   "cp-db583207ee": {
     "issue": 60,
     "created": "2026-09-30",
@@ -3479,13 +3472,6 @@
       "V02 エントリー要否が不明（entry.required）"
     ]
   },
-  "cp-ebe3a576a6": {
-    "issue": 606,
-    "created": "2026-10-05",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
   "cp-3ba6510050": {
     "issue": 607,
     "created": "2026-10-05",
@@ -6396,24 +6382,6 @@
       "V02 エントリー要否が不明（entry.required）",
       "V02 開始日時が不明（period.start）",
       "V02 終了日時が不明（period.end）"
-    ]
-  },
-  "cp-1d25652d06": {
-    "issue": 1117,
-    "created": "2026-10-25",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）",
-      "V02 開始日時が不明（period.start）",
-      "V12 公式で確認できていない（unconfirmed）"
-    ]
-  },
-  "cp-2f12440990": {
-    "issue": 1118,
-    "created": "2026-10-25",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）",
-      "V02 開始日時が不明（period.start）",
-      "V12 公式で確認できていない（unconfirmed）"
     ]
   },
   "cp-469ef61010": {
