@@ -1,12 +1,12 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_version": "2026-12-06-0906",
-    "generated_at": "2026-12-06T09:06:18+09:00",
+    "data_version": "2026-12-09-0834",
+    "generated_at": "2026-12-09T08:34:01+09:00",
     "channel": "live",
     "counts": {
-      "campaigns": 18,
-      "live_campaigns": 17,
+      "campaigns": 16,
+      "live_campaigns": 15,
       "stores": 82,
       "recurring": 1
     }
@@ -1050,79 +1050,6 @@
     }
   ],
   "campaigns": [
-    {
-      "type": "coupon",
-      "brand_ids": [
-        "au-pay"
-      ],
-      "title": "ケーズデンキ au PAY1000円引き 第3",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "2万円以上で1,000円引き",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "ksdenki"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-12-05T00:00:00+09:00",
-        "end": "2026-12-06T23:59:59+09:00"
-      },
-      "entry": {
-        "required": true,
-        "url": null
-      },
-      "conditions": "au PAYコード支払い、事前獲得。1au ID1回、金券等対象外。au/UQ担当スタッフ在籍店限定",
-      "official_url": "https://aupay-cp.auone.jp/202610_ksdenki?utm_source=aupaycode&utm_medium=web&utm_campaign=cpnlist",
-      "confidence": "confirmed",
-      "last_verified": "2026-10-03",
-      "status_override": null,
-      "id": "cp-52182e6428"
-    },
-    {
-      "type": "bonus",
-      "brand_ids": [
-        "waon-point"
-      ],
-      "title": "ウエルシア 特茶・特水7スタンプ100pt",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "7スタンプで100ポイント",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "welcia-group"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-10-05T00:00:00+09:00",
-        "end": "2026-12-06T23:59:59+09:00"
-      },
-      "entry": {
-        "required": true,
-        "url": null
-      },
-      "conditions": "対象11ブランド。アプリ登録・提示・応募必要。iAEON等除外。購入12/6、応募12/31迄。",
-      "official_url": "https://m.e-welcia.com/drug/202610_suntory_st",
-      "confidence": "confirmed",
-      "last_verified": "2026-10-12",
-      "status_override": null,
-      "period_evidence_quote": "対象期間\r\n2026/10/5-2026/12/6",
-      "id": "cp-5bb067de08"
-    },
     {
       "type": "lottery",
       "brand_ids": [
