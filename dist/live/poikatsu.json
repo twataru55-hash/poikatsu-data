@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_version": "2026-12-11-1816",
-    "generated_at": "2026-12-11T18:16:26+09:00",
+    "data_version": "2026-12-12-1453",
+    "generated_at": "2026-12-12T14:53:22+09:00",
     "channel": "live",
     "counts": {
       "campaigns": 16,
@@ -1046,7 +1046,7 @@
       },
       "benefit_text": "対象カード・電子マネー等、対象外商品あり",
       "official_url": "https://www.ministop.co.jp/campaign/10aeon_pay_waon_point10.html",
-      "last_verified": "2026-12-05"
+      "last_verified": "2026-12-12"
     }
   ],
   "campaigns": [
