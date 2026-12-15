@@ -6608,14 +6608,6 @@
       "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
     ]
   },
-  "cp-1cf8992538": {
-    "issue": 1170,
-    "created": "2026-10-26",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）",
-      "V12 公式で確認できていない（unconfirmed）"
-    ]
-  },
   "cp-2532daab2d": {
     "issue": 1171,
     "created": "2026-10-26",
@@ -7389,14 +7381,6 @@
     "issue": 1285,
     "created": "2026-10-31",
     "reasons": [
-      "V12 公式で確認できていない（unconfirmed）"
-    ]
-  },
-  "cp-145dddd33d": {
-    "issue": 1286,
-    "created": "2026-10-31",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）",
       "V12 公式で確認できていない（unconfirmed）"
     ]
   },
