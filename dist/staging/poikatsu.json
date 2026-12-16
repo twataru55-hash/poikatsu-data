@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_version": "2026-12-16-2044",
-    "generated_at": "2026-12-16T20:44:53+09:00",
+    "data_version": "2026-12-17-0604",
+    "generated_at": "2026-12-17T06:04:56+09:00",
     "channel": "staging",
     "counts": {
       "campaigns": 16,
