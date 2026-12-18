@@ -304,13 +304,6 @@
       "V02 エントリー要否が不明（entry.required）"
     ]
   },
-  "cp-52baad27b5": {
-    "issue": 58,
-    "created": "2026-09-30",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
   "cp-db583207ee": {
     "issue": 60,
     "created": "2026-09-30",
@@ -3443,13 +3436,6 @@
       "V02 エントリー要否が不明（entry.required）"
     ]
   },
-  "cp-e11f28e001": {
-    "issue": 605,
-    "created": "2026-10-05",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
   "cp-3ba6510050": {
     "issue": 607,
     "created": "2026-10-05",
@@ -6251,24 +6237,6 @@
     "created": "2026-10-25",
     "reasons": [
       "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
-    ]
-  },
-  "cp-b6113c5355": {
-    "issue": 1104,
-    "created": "2026-10-25",
-    "reasons": [
-      "V02 開始日時が不明（period.start）",
-      "V04 エントリーURLのドメインが公式と一致しない: https://kamisu.or.jp/coupon2026/premium-coupon.html",
-      "V05 エントリーURLが開けない: 公式外へ転送: https://kamisu.or.jp/coupon2026/premium-coupon.html"
-    ]
-  },
-  "cp-b0093bf737": {
-    "issue": 1105,
-    "created": "2026-10-25",
-    "reasons": [
-      "V02 開始日時が不明（period.start）",
-      "V04 エントリーURLのドメインが公式と一致しない: https://kamisu.or.jp/coupon2026/premium-coupon.html",
-      "V05 エントリーURLが開けない: 公式外へ転送: https://kamisu.or.jp/coupon2026/premium-coupon.html"
     ]
   },
   "cp-47264fc632": {
