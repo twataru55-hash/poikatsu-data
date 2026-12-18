@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_version": "2026-12-18-0706",
-    "generated_at": "2026-12-18T07:06:09+09:00",
+    "data_version": "2026-12-18-1424",
+    "generated_at": "2026-12-18T14:24:53+09:00",
     "channel": "live",
     "counts": {
       "campaigns": 16,
