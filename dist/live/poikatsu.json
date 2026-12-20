@@ -1,12 +1,12 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_version": "2026-12-20-2118",
-    "generated_at": "2026-12-20T21:18:28+09:00",
+    "data_version": "2026-12-21-0421",
+    "generated_at": "2026-12-21T04:21:27+09:00",
     "channel": "live",
     "counts": {
-      "campaigns": 16,
-      "live_campaigns": 16,
+      "campaigns": 14,
+      "live_campaigns": 14,
       "stores": 82,
       "recurring": 1
     }
@@ -1050,79 +1050,6 @@
     }
   ],
   "campaigns": [
-    {
-      "type": "lottery",
-      "brand_ids": [
-        "rakuten-pay",
-        "rakuten-point"
-      ],
-      "title": "NEXCO中日本 楽天ペイスタンプ抽選",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "抽選で最大10,000ポイント",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "cnexco-sa-pa"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-10-01T00:00:00+09:00",
-        "end": "2026-12-20T23:59:59+09:00"
-      },
-      "entry": {
-        "required": true,
-        "url": "https://oubo.rakuten.co.jp/apply/rpay/2026/1001/cnexco?ekey=checked"
-      },
-      "conditions": "対象SA・PAで1店1回税込1000円以上。コンビニ・GS等除外。応募1人1口",
-      "official_url": "https://pay.rakuten.co.jp/campaign/2026/1001-cnexco/",
-      "confidence": "confirmed",
-      "last_verified": "2026-10-03",
-      "status_override": null,
-      "id": "cp-3910a743fc"
-    },
-    {
-      "type": "coupon",
-      "brand_ids": [
-        "au-pay"
-      ],
-      "title": "ケーズデンキ au PAY1000円引き 第4",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "2万円以上で1,000円引き",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "ksdenki"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-12-19T00:00:00+09:00",
-        "end": "2026-12-20T23:59:59+09:00"
-      },
-      "entry": {
-        "required": true,
-        "url": null
-      },
-      "conditions": "au PAYコード支払い、事前獲得。1au ID1回、金券等対象外。au/UQ担当スタッフ在籍店限定",
-      "official_url": "https://aupay-cp.auone.jp/202610_ksdenki?utm_source=aupaycode&utm_medium=web&utm_campaign=cpnlist",
-      "confidence": "confirmed",
-      "last_verified": "2026-10-03",
-      "status_override": null,
-      "id": "cp-d06945f009"
-    },
     {
       "type": "local",
       "brand_ids": [

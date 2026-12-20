@@ -535,15 +535,6 @@
       "V02 エントリー要否が不明（entry.required）"
     ]
   },
-  "cp-78eea4ef55": {
-    "issue": 114,
-    "created": "2026-09-30",
-    "reasons": [
-      "V05 エントリーURLが開けない: 公式外へ転送: https://login.account.rakuten.com/sso/authorize?client_id=rakuten_campaigntool_web&nonce=mBIwc3jhntzUWbVnyKfBCLtXyOSeRSaU&redirect_uri=https%3A%2F%2Foubo.rakuten.co.jp%2Fredirect&response_type=code&scope=openid%20profile&state=UBnJDVng790wavgEyqEXGWTmNcb0duM1&ui_locales=ja-JP",
-      "V10 期間上限が大きい（10000）ため確認が必要",
-      "V12 公式で確認できていない（unconfirmed）"
-    ]
-  },
   "cp-3adf27fdee": {
     "issue": 115,
     "created": "2026-09-30",
@@ -648,14 +639,6 @@
     "created": "2026-10-01",
     "reasons": [
       "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
-  "cp-1d176ccaf9": {
-    "issue": 140,
-    "created": "2026-10-01",
-    "reasons": [
-      "V10 期間上限が大きい（10000）ため確認が必要",
-      "V12 公式で確認できていない（unconfirmed）"
     ]
   },
   "cp-00eae1e65a": {
@@ -2344,14 +2327,6 @@
       "V02 終了日時が不明（period.end）"
     ]
   },
-  "cp-3910a743fc": {
-    "issue": 408,
-    "created": "2026-10-03",
-    "reasons": [
-      "V07 根拠の近くに開始日・終了日が見つからない",
-      "V10 期間上限が大きい（10000）ため確認が必要"
-    ]
-  },
   "cp-4e34964bf4": {
     "issue": 409,
     "created": "2026-10-03",
@@ -3837,13 +3812,6 @@
   },
   "cp-5d9752d44e": {
     "issue": 668,
-    "created": "2026-10-05",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
-  "cp-54c9b7d6ad": {
-    "issue": 672,
     "created": "2026-10-05",
     "reasons": [
       "V02 エントリー要否が不明（entry.required）"
@@ -6757,13 +6725,6 @@
     "created": "2026-10-26",
     "reasons": [
       "V02 開始日時が不明（period.start）"
-    ]
-  },
-  "cp-99846a5758": {
-    "issue": 1203,
-    "created": "2026-10-27",
-    "reasons": [
-      "V10 期間上限が大きい（10000）ため確認が必要"
     ]
   },
   "cp-03a66ceb81": {
