@@ -311,20 +311,6 @@
       "V02 エントリー要否が不明（entry.required）"
     ]
   },
-  "cp-f08ed22d9e": {
-    "issue": 63,
-    "created": "2026-09-30",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
-  "cp-60f2da898a": {
-    "issue": 64,
-    "created": "2026-09-30",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
   "cp-c1896e4824": {
     "issue": 65,
     "created": "2026-09-30",
@@ -395,13 +381,6 @@
       "V02 エントリー要否が不明（entry.required）"
     ]
   },
-  "cp-52eda2ef7c": {
-    "issue": 76,
-    "created": "2026-09-30",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
   "cp-0a8602c942": {
     "issue": 80,
     "created": "2026-09-30",
@@ -425,13 +404,6 @@
   },
   "cp-a1cb5c1bb3": {
     "issue": 86,
-    "created": "2026-09-30",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
-  "cp-7e7ebf3f44": {
-    "issue": 89,
     "created": "2026-09-30",
     "reasons": [
       "V02 エントリー要否が不明（entry.required）"
@@ -3425,20 +3397,6 @@
       "V02 エントリー要否が不明（entry.required）"
     ]
   },
-  "cp-ac3dac9666": {
-    "issue": 610,
-    "created": "2026-10-05",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
-  "cp-f8891c7363": {
-    "issue": 611,
-    "created": "2026-10-05",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
   "cp-adbd8b8f0c": {
     "issue": 612,
     "created": "2026-10-05",
@@ -3509,13 +3467,6 @@
       "V02 エントリー要否が不明（entry.required）"
     ]
   },
-  "cp-68aed29653": {
-    "issue": 622,
-    "created": "2026-10-05",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
   "cp-b892817881": {
     "issue": 624,
     "created": "2026-10-05",
@@ -3567,13 +3518,6 @@
   },
   "cp-51ce11b88c": {
     "issue": 633,
-    "created": "2026-10-05",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）"
-    ]
-  },
-  "cp-1bdde0cd16": {
-    "issue": 634,
     "created": "2026-10-05",
     "reasons": [
       "V02 エントリー要否が不明（entry.required）"
@@ -4525,13 +4469,6 @@
     "reasons": [
       "V10 還元率が大きい（20%）ため確認が必要",
       "V10 期間上限が大きい（20000）ため確認が必要"
-    ]
-  },
-  "cp-011ed97592": {
-    "issue": 816,
-    "created": "2026-10-13",
-    "reasons": [
-      "V02 開始日時が不明（period.start）"
     ]
   },
   "cp-5e1e200010": {
@@ -7198,21 +7135,6 @@
       "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
     ]
   },
-  "cp-ab11c667e7": {
-    "issue": 1272,
-    "created": "2026-10-31",
-    "reasons": [
-      "V02 開始日時が不明（period.start）"
-    ]
-  },
-  "cp-3adab88767": {
-    "issue": 1273,
-    "created": "2026-10-31",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）",
-      "V02 開始日時が不明（period.start）"
-    ]
-  },
   "cp-325861a3ef": {
     "issue": 1274,
     "created": "2026-10-31",
@@ -7298,14 +7220,6 @@
     "reasons": [
       "V10 還元率が大きい（30%）ため確認が必要",
       "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
-    ]
-  },
-  "cp-eca0a45ebc": {
-    "issue": 1288,
-    "created": "2026-10-31",
-    "reasons": [
-      "V02 エントリー要否が不明（entry.required）",
-      "V02 開始日時が不明（period.start）"
     ]
   },
   "cp-bc68f0e1aa": {
