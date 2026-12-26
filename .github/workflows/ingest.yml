@@ -31,8 +31,9 @@ jobs:
       - name: JS描画ページがあれば Playwright を入れる
         run: |
           if grep -q "render: js" config/sources.yaml; then
-            pip install playwright==1.55.0
+            pip install playwright==1.66.1
             python -m playwright install --with-deps chromium
+            python -c "from playwright.sync_api import sync_playwright; p = sync_playwright().start(); b = p.chromium.launch(); b.close(); p.stop()"
           fi
       - name: 回答の取り込み
         env:

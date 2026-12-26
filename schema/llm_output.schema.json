@@ -184,6 +184,12 @@
                   "string",
                   "null"
                 ]
+              },
+              "end": {
+                "type": [
+                  "string",
+                  "null"
+                ]
               }
             }
           },

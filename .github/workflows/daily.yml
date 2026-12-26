@@ -30,10 +30,25 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: API日次実行が必要か確認
+        id: mode
+        run: |
+          python - <<'PY'
+          import os, yaml
+          with open("config/pipeline.yaml", encoding="utf-8") as f:
+              cfg = yaml.safe_load(f) or {}
+          enabled = bool(cfg.get("enabled", True))
+          provider = (cfg.get("llm") or {}).get("provider")
+          run_api = enabled and provider != "manual"
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"run_api={'true' if run_api else 'false'}\n")
+          print(f"enabled={enabled} provider={provider} run_api={run_api}")
+          PY
       - name: JS描画ページがあれば Playwright を入れる
+        if: steps.mode.outputs.run_api == 'true'
         run: |
           if grep -q "render: js" config/sources.yaml; then
-            pip install playwright==1.55.0
+            pip install playwright==1.66.1
             python -m playwright install --with-deps chromium
           fi
       - name: 日次処理

@@ -170,6 +170,10 @@ def validate_candidate(c: dict, ctx: Context) -> tuple[str, list[str]]:
                 reasons.append("V08 すでに終了している")
             if end is not None and end > now + timedelta(days=int(cfg_v.get("max_days_ahead", 400))):
                 reasons.append("V08 終了日が先すぎる")
+            if entry.get("end") is not None:
+                entry_end = parse_dt(entry["end"])
+                if end is not None and entry_end > end:
+                    reasons.append("V08 応募締切が終了日より後")
         except (KeyError, ValueError) as e:
             reasons.append(f"V08 日時が読めない: {e}")
 

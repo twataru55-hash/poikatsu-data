@@ -162,6 +162,7 @@ def content_key(c: dict) -> tuple:
         b.get("cap_unit"),
         (c.get("entry") or {}).get("required"),
         canonical_detail_url((c.get("entry") or {}).get("url") or ""),
+        (c.get("entry") or {}).get("end"),
         normalize_text(c.get("conditions")),
         c.get("confidence"),
         tuple(sorted((c.get("scope") or {}).get("excluded_store_ids") or [])),
