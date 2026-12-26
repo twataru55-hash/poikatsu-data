@@ -1,0 +1,130 @@
+[
+  {
+    "id": "cp-f33f54eab9",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "welcia-offers",
+    "title": "ウエルシア AEON Payコード決済10％還元"
+  },
+  {
+    "id": "cp-bf38c75ca6",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "welcia-offers",
+    "title": "ウエルシアカード新規入会＋利用10％還元"
+  },
+  {
+    "id": "cp-78fe04c934",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V10 還元率が大きい（100%）ため確認が必要",
+      "V10 期間上限が大きい（100000）ため確認が必要"
+    ],
+    "source": "paypay-event",
+    "title": "セブン-イレブン PayPayジャンボ"
+  },
+  {
+    "id": "cp-51df22b48e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 還元率が大きい（20%）ため確認が必要",
+      "V10 期間上限が大きい（10000）ため確認が必要"
+    ],
+    "source": "paypay-local",
+    "title": "栃木県さくら市 PayPay最大20％還元"
+  },
+  {
+    "id": "cp-78c8365603",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V10 期間上限が大きい（10000）ため確認が必要"
+    ],
+    "source": "dpoint-campaign",
+    "title": "ローソン等 dポイント抽選最大777倍 第1弾"
+  },
+  {
+    "id": "cp-696544539f",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V10 期間上限が大きい（10000）ため確認が必要"
+    ],
+    "source": "dpoint-campaign",
+    "title": "ローソン等 dポイント抽選最大888倍 第2弾"
+  },
+  {
+    "id": "cp-349bf2695d",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V10 期間上限が大きい（10000）ため確認が必要"
+    ],
+    "source": "dpoint-campaign",
+    "title": "ローソン等 dポイント抽選最大999倍 第3弾"
+  },
+  {
+    "id": "cp-7d59415596",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）",
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "dbarai-campaign",
+    "title": "ほっともっと 水曜d払い最大＋3％還元"
+  },
+  {
+    "id": "cp-713f492cb6",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "rakuten-pay-campaign",
+    "title": "はるやま 楽天ペイ最大10％還元"
+  },
+  {
+    "id": "cp-62ab2c2690",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 期間上限が大きい（10000）ため確認が必要"
+    ],
+    "source": "rakuten-pointcard-campaign",
+    "title": "楽天ペイ新春おみくじ 最大10,000pt"
+  },
+  {
+    "id": "cp-e0d9882c04",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "Joshinグループ Ponta抽選最大10倍"
+  },
+  {
+    "id": "cp-9b893e1fdb",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ],
+    "source": "nakau-point-campaign",
+    "title": "なか卯 共通ポイント来店回数で最大15倍"
+  }
+]

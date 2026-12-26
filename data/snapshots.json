@@ -2260,9 +2260,9 @@
     "extraction_revision": 3
   },
   "nakau-point-campaign": {
-    "hash": "93954993df0e25bef3af850236302cafe92e07540278318a629b3e87e5acd2ba",
-    "fetched_at": "2026-10-12T16:41:44+09:00",
-    "chars": 2669,
+    "hash": "36dcf0d76f17030c8bfa07d88e52a5271140ca8691c1ed5b124660a3c8e94462",
+    "fetched_at": "2026-12-26T20:23:16+09:00",
+    "chars": 2668,
     "extraction_revision": 3
   },
   "welcia-offers--3607edcc": {
@@ -2725,6 +2725,72 @@
     "hash": "5b8a8b43c9ca8c746e35b121a81cff55f0a0c2f06ee3bddc6116ace60865b491",
     "fetched_at": "2026-10-31T09:02:43+09:00",
     "chars": 4632,
+    "extraction_revision": 3
+  },
+  "iaeon-campaign--411a1142": {
+    "hash": "a2dde3036ab593d29827e0a10aaae63228398926acfd0f68db6cb68f36399693",
+    "fetched_at": "2026-12-26T20:23:16+09:00",
+    "chars": 2331,
+    "extraction_revision": 3
+  },
+  "welcia-offers--754b0fd7": {
+    "hash": "381755866e4d061f5cd800628898b407e6028a60874f8111b758ca98c83ffaae",
+    "fetched_at": "2026-12-26T20:23:16+09:00",
+    "chars": 3356,
+    "extraction_revision": 3
+  },
+  "paypay-event--0fae38c8": {
+    "hash": "9b227ffde6169a490c8b3c83d7416e6ef3119532e9c7d3ac31023073c5a3665b",
+    "fetched_at": "2026-12-26T20:23:16+09:00",
+    "chars": 9420,
+    "extraction_revision": 3
+  },
+  "paypay-local--0e139e4c": {
+    "hash": "2706cb612ff1e3b867aa7e2770c4758bb28af3719503a842182c55f67b216a78",
+    "fetched_at": "2026-12-26T20:23:16+09:00",
+    "chars": 7833,
+    "extraction_revision": 3
+  },
+  "dpoint-campaign--efbee0af": {
+    "hash": "54980bb6e285461c1f83f2023b641f5ed7cf297081d52ca6c18c25266ee8eaaa",
+    "fetched_at": "2026-12-26T20:23:16+09:00",
+    "chars": 9080,
+    "extraction_revision": 3
+  },
+  "dbarai-campaign--acc6e07d": {
+    "hash": "53bb9cd286e93507cc87eae3cd474bc8a76bb702a5ef1673c463c304b4f2a61c",
+    "fetched_at": "2026-12-26T20:23:16+09:00",
+    "chars": 4698,
+    "extraction_revision": 3
+  },
+  "rakuten-pay-campaign--115fbcb8": {
+    "hash": "970fde42b9b73e525e81cfb7c624ee1743a0d58ce6fe27085f298f6270bc4da1",
+    "fetched_at": "2026-12-26T20:23:16+09:00",
+    "chars": 2443,
+    "extraction_revision": 3
+  },
+  "rakuten-pointcard-campaign--a02a920e": {
+    "hash": "881386654b053daec4b00599edb481b775aa2069360657aba436706eec5b3688",
+    "fetched_at": "2026-12-26T20:23:16+09:00",
+    "chars": 9153,
+    "extraction_revision": 3
+  },
+  "aupay-campaign--3f398177": {
+    "hash": "fd8272c4ffcf2393c43fd25091a75ea8e946dc4e41fa0a54d84b71b79ef41466",
+    "fetched_at": "2026-12-26T20:23:16+09:00",
+    "chars": 2325,
+    "extraction_revision": 3
+  },
+  "ponta-campaign--e3edd0f2": {
+    "hash": "2f397e69ba23c720010c878cdbcd2c2955ed4b47b14825d28b024d40db9bc03e",
+    "fetched_at": "2026-12-26T20:23:16+09:00",
+    "chars": 4892,
+    "extraction_revision": 3
+  },
+  "vpoint-campaign--e5f57eee": {
+    "hash": "30c34fe1f8e168128c1783383eb01bbda45ccf3a85c55418c6b0acd7ca6ea10a",
+    "fetched_at": "2026-12-26T20:23:16+09:00",
+    "chars": 1222,
     "extraction_revision": 3
   }
 }

@@ -60,9 +60,9 @@
     "issue_open": false
   },
   "aeonretail-otoku": {
-    "fail_count": 4,
+    "fail_count": 5,
     "last_ok": "2026-10-03T10:44:33+09:00",
-    "last_error": "ReadTimeout",
+    "last_error": "HTTP 404",
     "issue_open": true
   },
   "paypay-event--b13b5555": {
@@ -996,7 +996,7 @@
     "issue_open": false
   },
   "smartwaon-weekly": {
-    "fail_count": 11,
+    "fail_count": 12,
     "last_ok": null,
     "last_error": "HTTP 403",
     "issue_open": true
@@ -1032,7 +1032,7 @@
     "issue_open": false
   },
   "ministop-waon": {
-    "fail_count": 1,
+    "fail_count": 2,
     "last_ok": "2026-10-04T09:05:09+09:00",
     "last_error": "Page.goto: net::ERR_CONNECTION_RESET at https://www.ministop.co.jp/waon/campaign/\nCall log:\n  - navigating to \"https://www.ministop.co.jp/waon/campaign/\", waiting until \"domcontentloaded\"\n",
     "issue_open": false
@@ -1867,7 +1867,7 @@
   },
   "ponta-campaign--a2f39ed2": {
     "fail_count": 0,
-    "last_ok": "2026-10-31T09:02:43+09:00",
+    "last_ok": "2026-12-26T20:23:16+09:00",
     "last_error": null,
     "issue_open": false
   },
@@ -3253,7 +3253,7 @@
   },
   "nakau-point-campaign": {
     "fail_count": 0,
-    "last_ok": "2026-10-31T09:02:43+09:00",
+    "last_ok": "2026-12-26T20:23:16+09:00",
     "last_error": null,
     "issue_open": false
   },
@@ -3559,7 +3559,7 @@
   },
   "iaeon-campaign--9a3f8999": {
     "fail_count": 0,
-    "last_ok": "2026-10-14T09:00:33+09:00",
+    "last_ok": "2026-12-26T20:23:16+09:00",
     "last_error": null,
     "issue_open": false
   },
@@ -4412,6 +4412,204 @@
   "seven-offers--56f01813": {
     "fail_count": 0,
     "last_ok": "2026-10-31T09:02:43+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "iaeon-campaign--411a1142": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "welcia-offers--754b0fd7": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "paypay-event--0fae38c8": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "paypay-local--0e139e4c": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "dpoint-campaign--efbee0af": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "dbarai-campaign--acc6e07d": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "rakuten-pay-campaign--115fbcb8": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "rakuten-pointcard-campaign--a02a920e": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "aupay-campaign--3f398177": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "ponta-campaign--e3edd0f2": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "vpoint-campaign--e5f57eee": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "waon-campaign--13b431c9": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "familymart-offers--1260a680": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "lawson-offers--7be5b594": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "seven-offers--71716a0c": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "ministop-offers--5bbd3ffd": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "tsuruha-offers--2092195c": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "mcdonalds-offers--c15cae59": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "welcia-offers--4c09a772": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "paypay-event--6ad58b49": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "paypay-local--897532cd": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "dpoint-campaign--9ab38096": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "dbarai-campaign--f69a4e7d": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "rakuten-pay-campaign--865fcacf": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "rakuten-pointcard-campaign--d226f63c": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "aupay-campaign--a4db7294": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "vpoint-campaign--49397a51": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "waon-campaign--68b855a1": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "familymart-offers--c1c8ccca": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "lawson-offers--8130a1a1": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "seven-offers--f19fe0d3": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "tsuruha-offers--ca2d47f5": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
+    "last_error": null,
+    "issue_open": false
+  },
+  "mcdonalds-offers--8b61745d": {
+    "fail_count": 0,
+    "last_ok": "2026-12-26T20:23:16+09:00",
     "last_error": null,
     "issue_open": false
   }

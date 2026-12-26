@@ -1,12 +1,12 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_version": "2026-12-24-1924",
-    "generated_at": "2026-12-24T19:24:56+09:00",
+    "data_version": "2026-12-26-1957",
+    "generated_at": "2026-12-26T19:57:08+09:00",
     "channel": "live",
     "counts": {
-      "campaigns": 14,
-      "live_campaigns": 14,
+      "campaigns": 12,
+      "live_campaigns": 12,
       "stores": 82,
       "recurring": 1
     }
@@ -1046,7 +1046,7 @@
       },
       "benefit_text": "対象カード・電子マネー等、対象外商品あり",
       "official_url": "https://www.ministop.co.jp/campaign/10aeon_pay_waon_point10.html",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-26"
     }
   ],
   "campaigns": [
@@ -1125,80 +1125,6 @@
       "id": "cp-2585b82213"
     },
     {
-      "type": "bonus",
-      "brand_ids": [
-        "rakuten-pay",
-        "rakuten-point"
-      ],
-      "title": "楽天ペイようこそ＆おかえり 11月度500pt",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "条件達成で500ポイント",
-        "cap_per_use": null,
-        "cap_total": 500,
-        "cap_unit": "pt"
-      },
-      "scope": {
-        "kind": "payment_wide",
-        "store_ids": [],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-11-01T00:00:00+09:00",
-        "end": "2026-12-31T23:59:00+09:00"
-      },
-      "entry": {
-        "required": true,
-        "url": null
-      },
-      "conditions": "8～10月に利用なし・10/30～11/30応募。コード/QR/セルフ払い計2500円以上。全期間1回。",
-      "official_url": "https://pay.rakuten.co.jp/campaign/welcome-invitation/",
-      "confidence": "confirmed",
-      "last_verified": "2026-10-05",
-      "status_override": null,
-      "period_evidence_quote": "2026年11月1日（日）0:00～2026年12月31日（木）23:59",
-      "id": "cp-6fe4b92fc8"
-    },
-    {
-      "type": "local",
-      "brand_ids": [
-        "rakuten-pay",
-        "rakuten-point"
-      ],
-      "title": "由利本荘市 楽天ペイ大型店舗5%",
-      "benefit": {
-        "rate_max": 5,
-        "rate_text": "対象大型店舗最大5％還元",
-        "cap_per_use": 1000,
-        "cap_total": 5000,
-        "cap_unit": "pt"
-      },
-      "scope": {
-        "kind": "region",
-        "store_ids": [],
-        "prefecture_codes": [
-          "05"
-        ],
-        "municipality": "由利本荘市"
-      },
-      "period": {
-        "start": "2026-09-01T00:00:00+09:00",
-        "end": "2026-12-31T23:59:00+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "市内対象大型店舗限定、コード・QR・セルフ払い。1回千pt・共通期間上限五千pt、通販等除外。",
-      "official_url": "https://pay.rakuten.co.jp/campaign/2026/0901-yurihonjo/",
-      "confidence": "confirmed",
-      "last_verified": "2026-10-13",
-      "status_override": null,
-      "period_evidence_quote": "2026年9月1日（火）0:00～2026年12月31日（木）23:59",
-      "id": "cp-bbb9497cc6"
-    },
-    {
       "type": "local",
       "brand_ids": [
         "rakuten-pay",
@@ -1235,6 +1161,42 @@
       "status_override": null,
       "period_evidence_quote": "2026年10月1日（木）0:00～2026年12月31日（木）23:59",
       "id": "cp-d5a7985503"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "rakuten-pay"
+      ],
+      "title": "楽天ペイようこそ＆おかえり 11月度500pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "条件達成で500ポイント",
+        "cap_per_use": null,
+        "cap_total": 500,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2026-11-30T23:59:59+09:00"
+      },
+      "conditions": "11/30応募終了・応募済のみ決済12/31迄。メルマガ購読要・コード/QR/セルフ計2500円以上・上限500ポイント",
+      "official_url": "https://pay.rakuten.co.jp/campaign/welcome-invitation/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-26",
+      "status_override": null,
+      "period_evidence_quote": "2026年11月1日（日）0:00～2026年12月31日（木）23:59",
+      "id": "cp-6fe4b92fc8"
     },
     {
       "type": "lottery",
@@ -1391,43 +1353,7 @@
     {
       "type": "bonus",
       "brand_ids": [
-        "rakuten-pay",
-        "rakuten-point"
-      ],
-      "title": "楽天ペイへようこそ＆おかえりキャンペーン",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "初めて・久しぶりの方に500ポイント",
-        "cap_per_use": null,
-        "cap_total": 500,
-        "cap_unit": "pt"
-      },
-      "scope": {
-        "kind": "payment_wide",
-        "store_ids": [],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-08-01T00:00:00+09:00",
-        "end": "2027-01-31T23:59:00+09:00"
-      },
-      "entry": {
-        "required": true,
-        "url": "https://oubo.rakuten.co.jp/apply/pay/welcomeinvitation/20261001"
-      },
-      "conditions": "対象月の条件を満たし合計2,500円以上決済・メルマガ購読。全期間で1回限り。",
-      "official_url": "https://pay.rakuten.co.jp/campaign/welcome-invitation/?scid=wi_pym_cpn_list",
-      "confidence": "confirmed",
-      "last_verified": "2026-10-02",
-      "status_override": null,
-      "id": "cp-1eb0751db0"
-    },
-    {
-      "type": "bonus",
-      "brand_ids": [
-        "rakuten-pay",
-        "rakuten-point"
+        "rakuten-pay"
       ],
       "title": "楽天ペイようこそ＆おかえり 12月度500pt",
       "benefit": {
@@ -1445,16 +1371,17 @@
       },
       "period": {
         "start": "2026-12-01T00:00:00+09:00",
-        "end": "2027-01-31T23:59:00+09:00"
+        "end": "2027-01-31T23:59:59+09:00"
       },
       "entry": {
         "required": true,
-        "url": null
+        "url": null,
+        "end": "2026-12-31T23:59:59+09:00"
       },
-      "conditions": "9～11月に利用なし・11/30～12/31応募。コード/QR/セルフ払い計2500円以上。全期間1回。",
+      "conditions": "応募12/31迄・決済1/31迄。メルマガ購読要・コード/QR/セルフ計2500円以上。全期間上限500ポイント。",
       "official_url": "https://pay.rakuten.co.jp/campaign/welcome-invitation/",
       "confidence": "confirmed",
-      "last_verified": "2026-10-05",
+      "last_verified": "2026-12-26",
       "status_override": null,
       "period_evidence_quote": "2026年12月1日（火）0:00～2027年1月31日（日）23:59",
       "id": "cp-c72021ed30"

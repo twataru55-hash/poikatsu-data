@@ -1,12 +1,12 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_version": "2026-12-26-1957",
-    "generated_at": "2026-12-26T19:57:08+09:00",
+    "data_version": "2026-12-26-2143",
+    "generated_at": "2026-12-26T21:43:48+09:00",
     "channel": "live",
     "counts": {
-      "campaigns": 12,
-      "live_campaigns": 12,
+      "campaigns": 14,
+      "live_campaigns": 14,
       "stores": 82,
       "recurring": 1
     }
@@ -1201,6 +1201,43 @@
     {
       "type": "lottery",
       "brand_ids": [
+        "ponta"
+      ],
+      "title": "Joshinグループ Ponta抽選最大10倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で最大10倍・はずれても5pt",
+        "cap_per_use": null,
+        "cap_total": 4500,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "joshin"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-12T00:00:00+09:00",
+        "end": "2027-01-03T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "要応募。Pontaカード/アプリとジョーシンカード/アプリ提示で1pt以上加算。webショップ除外。上限4500pt",
+      "official_url": "https://www.ponta.jp/c/campaign/joshin_2612/?vos=pppjppwpw042612051207261015001",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-26",
+      "status_override": null,
+      "period_evidence_quote": "キャンペーン期間\n2026年12月12日(土)0:00～2027年1月3日(日)23:59",
+      "id": "cp-e0d9882c04"
+    },
+    {
+      "type": "lottery",
+      "brand_ids": [
         "waon-point"
       ],
       "title": "サンスターハブラシ8スタンプWチャンス",
@@ -1271,6 +1308,46 @@
       "status_override": null,
       "period_evidence_quote": "対象期間\r\n2026/10/5-2027/1/3",
       "id": "cp-838f14e6b4"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "rakuten-pay"
+      ],
+      "title": "はるやま 楽天ペイ最大10％還元",
+      "benefit": {
+        "rate_max": 10,
+        "rate_text": "最大10％還元",
+        "cap_per_use": null,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "haruyama"
+        ],
+        "prefecture_codes": [],
+        "municipality": null,
+        "excluded_store_ids": [
+          "foel"
+        ]
+      },
+      "period": {
+        "start": "2026-11-13T00:00:00+09:00",
+        "end": "2027-01-11T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/rpay/2026/1113/haruyama?ekey=checked"
+      },
+      "conditions": "要応募・メルマガ購読。楽天ペイのコード・QR払い計税込3000円以上。フォーエル・一部店・オンライン除外",
+      "official_url": "https://pay.rakuten.co.jp/campaign/2026/1113-haruyama/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-26",
+      "status_override": null,
+      "period_evidence_quote": "2026年11月13日（金）0:00～2027年1月11日（月）23:59",
+      "id": "cp-713f492cb6"
     },
     {
       "type": "bonus",
