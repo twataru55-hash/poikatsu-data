@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "d-barai",
+        "dpoint"
+      ],
+      "title": "ほっともっと 水曜d払い最大＋3％還元",
+      "benefit": {
+        "rate_max": 3,
+        "rate_text": "最大＋3％還元（特典1％含む）",
+        "cap_per_use": null,
+        "cap_total": 300,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": true,
+        "url": "https://ent.campaign.docomo.ne.jp/?campaignId=54741bd62fe71ea72a776607a134cbf6ee68062d0c6e83858ca7e87b972db012"
+      },
+      "conditions": "ほっともっと対象店限定。毎月要応募・水曜d払い計税込700円以上。d払いタッチ/iD/出前館等除外。月上限300pt",
+      "official_url": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/dpay_hottomotto_261101_7787/index.html",
+      "evidence_quote": "エントリーの上、水曜日にほっともっとで合計700円（税込）以上d払い利用（店頭・ネット）すると、もれなく最大＋3％dポイント（期間・用途限定）還元いたします。",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}

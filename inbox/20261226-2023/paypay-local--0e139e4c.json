@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay",
+        "paypay-point"
+      ],
+      "title": "栃木県さくら市 PayPay最大20％還元",
+      "benefit": {
+        "rate_max": 20,
+        "rate_text": "最大20％戻ってくる",
+        "cap_per_use": 2000,
+        "cap_total": 10000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "09"
+        ],
+        "municipality": "さくら市"
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-05T23:59:00+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "栃木県さくら市対象店舗の店頭限定。クレジット/残高/pt/デビット対象。タバコ・オンライン・自販機除外",
+      "official_url": "https://paypay.ne.jp/event/tochigi-sakura-city-20261201/",
+      "evidence_quote": "栃木県さくら市内の対象店舗のPayPay決済において、以下のとおりPayPayポイントを付与します（※1）。PayPayポイントの付与は、店頭でのお支払いに限ります（※2）。",
+      "period_evidence_quote": "キャンペーン期間\n2026年12月1日（火）0:00〜2027年1月5日（火）23:59",
+      "entry_evidence_quote": "PayPayでさくら市を応援しよう！第5弾 対象店舗ならPayPayでお支払いすると最大20％戻ってくる",
+      "confidence": "confirmed"
+    }
+  ]
+}

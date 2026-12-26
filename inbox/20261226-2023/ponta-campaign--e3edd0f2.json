@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "Joshinグループ Ponta抽選最大10倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で最大10倍・はずれても5pt",
+        "cap_per_use": null,
+        "cap_total": 4500,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "joshin"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-12T00:00:00+09:00",
+        "end": "2027-01-03T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "要応募。Pontaカード/アプリとジョーシンカード/アプリ提示で1pt以上加算。webショップ除外。上限4500pt",
+      "official_url": "https://www.ponta.jp/c/campaign/joshin_2612/?vos=pppjppwpw042612051207261015001",
+      "evidence_quote": "エントリー期間中に本キャンペーンページよりエントリーの上、キャンペーン期間中にJoshinグループ各店舗(Joshin webショップを除く)でPontaカードまたはPontaアプリなどのデジタルPontaカードとジョーシンカードを提示してお買い上げいただいた方の中から、抽選で最大10倍のPontaポイントをプレゼントいたします。",
+      "period_evidence_quote": "キャンペーン期間\n2026年12月12日(土)0:00～2027年1月3日(日)23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "rakuten-pay"
+      ],
+      "title": "はるやま 楽天ペイ最大10％還元",
+      "benefit": {
+        "rate_max": 10,
+        "rate_text": "最大10％還元",
+        "cap_per_use": null,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "haruyama"
+        ],
+        "excluded_store_ids": [
+          "foel"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-13T00:00:00+09:00",
+        "end": "2027-01-11T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/rpay/2026/1113/haruyama?ekey=checked"
+      },
+      "conditions": "要応募・メルマガ購読。楽天ペイのコード・QR払い計税込3000円以上。フォーエル・一部店・オンライン除外",
+      "official_url": "https://pay.rakuten.co.jp/campaign/2026/1113-haruyama/",
+      "evidence_quote": "【はるやま】はるやまの対象店舗にて楽天ペイのコード・QR払いで期間中合計3,000円（税込）以上お支払いすると楽天ポイント最大10％還元",
+      "period_evidence_quote": "2026年11月13日（金）0:00～2027年1月11日（月）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

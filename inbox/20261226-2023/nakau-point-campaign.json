@@ -1,0 +1,42 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "dpoint",
+        "vpoint",
+        "rakuten-point"
+      ],
+      "title": "なか卯 共通ポイント来店回数で最大15倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "来店回数に応じ最大15倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "nakau"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:00+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "d/楽天ポイントカード・Tカード・モバイル各カード提示で税込200円以上。1日1回・月リセット。宅配除外",
+      "official_url": "https://point.zensho.co.jp/campaign/20260701_n_dvr/index.html",
+      "evidence_quote": "キャンペーン期間中、対象店舗のなか卯に来店すればするほどdポイント・Vポイント・楽天ポイントの獲得倍率がアップします。",
+      "period_evidence_quote": "12月の対象期間：2026年12月1日（火）0:00～12月31日（木）23:59",
+      "entry_evidence_quote": "※エントリーは不要です。",
+      "confidence": "confirmed"
+    }
+  ]
+}

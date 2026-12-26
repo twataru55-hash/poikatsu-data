@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "paypay",
+        "paypay-point"
+      ],
+      "title": "セブン-イレブン PayPayジャンボ",
+      "benefit": {
+        "rate_max": 100,
+        "rate_text": "抽選で1等100％・2等5％・3等0.5％",
+        "cap_per_use": 100000,
+        "cap_total": 100000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-03T23:59:00+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "PayPayアプリ/連携アプリで1回税込700円以上。クレジット/残高/pt対象。タバコ除外・購買情報同意要",
+      "official_url": "https://paypay.ne.jp/event/seven-eleven-20261226/",
+      "evidence_quote": "キャンペーン期間中、セブン-イレブンにてPayPayクレジット、PayPay残高、PayPayポイントで、一度に税込700円以上お支払いいただいた際に、以下のいずれかが当たる（※1）抽選を実施します。",
+      "period_evidence_quote": "キャンペーン期間\n2026年12月26日（土）00:00～2027年1月3日（日）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

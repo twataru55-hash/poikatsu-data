@@ -1,0 +1,76 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "aeon-pay",
+        "waon-point"
+      ],
+      "title": "ウエルシア AEON Payコード決済10％還元",
+      "benefit": {
+        "rate_max": 10,
+        "rate_text": "10％分AEON Pay残高還元",
+        "cap_per_use": null,
+        "cap_total": 500,
+        "cap_unit": "円相当"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "welcia-group"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "ウエルシア/コクミンアプリ要応募。WAON POINTカード提示＋AEON Payコード決済。iAEON提示・一部店除外",
+      "official_url": "https://m.e-welcia.com/drug/202612_card-membership_cp",
+      "evidence_quote": "期間中、ウエルシアグループアプリからエントリーいただき、ウエルシアグループ対象店舗でWAON POINTがたまるカードをご提示の上、AEON Payのコード決済をご利用で、期間中のご利用金額（税込み）合計の10％分（最大500円分)AEON Pay残高を進呈いたします。",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "aeon-pay"
+      ],
+      "title": "ウエルシアカード新規入会＋利用10％還元",
+      "benefit": {
+        "rate_max": 10,
+        "rate_text": "10％相当分AEON Pay残高",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": "円相当"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-14T00:00:00+09:00",
+        "end": "2027-03-10T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "conditions": "1/31迄に新規申込。ウエルシアカード登録AEON Pay1回以上＋計税込1万円以上クレジット払い。チャージ払い除外",
+      "official_url": "https://m.e-welcia.com/drug/202612_card-membership_cp",
+      "evidence_quote": "2026年12月14日(月)～2027年1月31日(日)までにウエルシアカードを新規お申込みいただき、発行されたウエルシアカードにて2026年12月14日(月)～2027年3月10日(水)の期間中に条件①・②をいずれも達成いただくと、ご利用金額に応じて10％相当分のAEON Pay残高を進呈いたします。",
+      "period_evidence_quote": "入会期間：2026年12月14日(月)～2027年1月31日(日)\n利用期間：2026年12月14日(月)～2027年3月10日(水)",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}
