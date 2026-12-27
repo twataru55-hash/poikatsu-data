@@ -1,0 +1,864 @@
+[
+  {
+    "id": "cp-a450236f13",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミマル天然水各種600ml ボトルキープ24本券"
+  },
+  {
+    "id": "cp-3f76362ecc",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミマルお茶・紅茶・ティー各種600ml ボトルキープ24本券"
+  },
+  {
+    "id": "cp-766b7ab7fd",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "paypay-local",
+    "title": "南知多町プレミアム商品券"
+  },
+  {
+    "id": "cp-7063527ddf",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "対象のホットドリンク50円引きレシートクーポン"
+  },
+  {
+    "id": "cp-8da636e52b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 還元率が大きい（40%）ため確認が必要"
+    ],
+    "source": "rakuten-pointcard-campaign",
+    "title": "パンパース楽天ポイント最大40％還元キャンペーン"
+  },
+  {
+    "id": "cp-7824e9ab81",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 終了日時が不明（period.end）",
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "dbarai-campaign",
+    "title": "火曜日はやよい軒でおトクに満腹！"
+  },
+  {
+    "id": "cp-e849261597",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 還元率が大きい（20%）ため確認が必要"
+    ],
+    "source": "aupay-campaign",
+    "title": "使うほどおトク！松屋アプリ 冬の大感謝祭"
+  },
+  {
+    "id": "cp-4d348060fc",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "燻工房 ロースハム切り落とし 10Pボーナス"
+  },
+  {
+    "id": "cp-21233f0dd4",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "燻工房 ももハム切り落とし 10Pボーナス"
+  },
+  {
+    "id": "cp-dcd966ca30",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "肉だんご 10Pボーナス"
+  },
+  {
+    "id": "cp-213ba1d57f",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "みかんゼリー 10Pボーナス"
+  },
+  {
+    "id": "cp-1f728f1e5c",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "ナタデココヨーグルトデザート 10Pボーナス"
+  },
+  {
+    "id": "cp-c11db218c7",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "ミックスゼリー 10Pボーナス"
+  },
+  {
+    "id": "cp-ecd249ed80",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "杏仁豆腐みかん 10Pボーナス"
+  },
+  {
+    "id": "cp-5cc88f778c",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "白桃ゼリー 10Pボーナス"
+  },
+  {
+    "id": "cp-e0dc934bdd",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "Xフライドポテト1.5倍増量"
+  },
+  {
+    "id": "cp-33cca4979d",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "dpoint-campaign",
+    "title": "すかいらーく もれなくdポイント2倍（アプリ注文5倍）"
+  },
+  {
+    "id": "cp-abb1c956fc",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "lawson-offers",
+    "title": "キューピーコーワα・iドリンク1本無料引換券"
+  },
+  {
+    "id": "cp-7d70b58b71",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "paypay-local",
+    "title": "菰野町プレミアム付デジタル商品券"
+  },
+  {
+    "id": "cp-365fc0fd47",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 終了日時が不明（period.end）",
+      "V10 還元率が大きい（100%）ため確認が必要",
+      "V10 期間上限が大きい（100000）ため確認が必要",
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "paypay-event",
+    "title": "PayPayスクラッチくじ（海外）"
+  },
+  {
+    "id": "cp-0af8cf4055",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ よわない檸檬堂 1本無料クーポン"
+  },
+  {
+    "id": "cp-ff32bb5cc0",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ ハリボー サワーゴールドベア 1個無料"
+  },
+  {
+    "id": "cp-26432f3012",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ セブンプレミアムお茶600ml 1本無料"
+  },
+  {
+    "id": "cp-eae940fe47",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ チオビタ・ドリンク 100mL 1本無料"
+  },
+  {
+    "id": "cp-d869ed8e4e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ 三ツ矢サイダー 500ml 1本無料"
+  },
+  {
+    "id": "cp-5686ba2310",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ サントリー 天然水 1L 1本無料"
+  },
+  {
+    "id": "cp-ed8151b087",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ キリン 生茶 600ml 1本無料"
+  },
+  {
+    "id": "cp-308753388a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ チャオ 焼かつお・焼ささみ 1個無料"
+  },
+  {
+    "id": "cp-09fc4bb7c4",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ カンロ ピュレグミ 1個無料"
+  },
+  {
+    "id": "cp-bfb03721cc",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ キリン イミューズ 500ml 1本無料"
+  },
+  {
+    "id": "cp-f0f2893897",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ コカ・コーラ プラス 470ml 1本無料"
+  },
+  {
+    "id": "cp-0f6c427ce0",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ 伊藤園 理想のトマト・1日分の野菜 1本無料"
+  },
+  {
+    "id": "cp-813a703695",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ バンダイ チョコパーキング 1個無料"
+  },
+  {
+    "id": "cp-5ba842cfaa",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ 不二家 まるでりんごグミ 1個無料"
+  },
+  {
+    "id": "cp-e28d0d3351",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ アサヒ ミンティア 1個無料"
+  },
+  {
+    "id": "cp-9e4b7d87c2",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ ロッテ ガーナ・クランキー 1個無料"
+  },
+  {
+    "id": "cp-2cc2f2d049",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ サッポロ一番カップ麺 1個無料"
+  },
+  {
+    "id": "cp-afdb772ead",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ 明治ヨーグルト 1個無料"
+  },
+  {
+    "id": "cp-2e203555c9",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ ポッカサッポロ キレートレモン 1本無料"
+  },
+  {
+    "id": "cp-6631f74e23",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "seven-offers",
+    "title": "プライチ UCC・ジョージア コーヒー 1本無料"
+  },
+  {
+    "id": "cp-5755d8af39",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "rakuten-pointcard-campaign",
+    "title": "ジェイアール東海高島屋 楽天ポイント3倍キャンペーン"
+  },
+  {
+    "id": "cp-333202cc4c",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "welcia-offers",
+    "title": "ビオレザフェイス・ザクレンズスタンプラリー"
+  },
+  {
+    "id": "cp-8fdba94729",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V10 期間上限が大きい（10000）ため確認が必要",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "dbarai-campaign",
+    "title": "フジ×愛媛FC d払いで応援キャンペーン！"
+  },
+  {
+    "id": "cp-aefef04f20",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "aupay-campaign",
+    "title": "ビックカメラ au PAY 1,000円割引クーポン"
+  },
+  {
+    "id": "cp-2be70c3e02",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 還元率が大きい（40%）ため確認が必要"
+    ],
+    "source": "tsuruha-offers",
+    "title": "パンパース楽天ポイント最大40％還元キャンペーン"
+  },
+  {
+    "id": "cp-05ab16dde2",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V10 期間上限が大きい（30000）ため確認が必要",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "dpoint-campaign",
+    "title": "つるやゴルフ dポイント全品10倍超得祭！"
+  },
+  {
+    "id": "cp-441961a919",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "lawson-offers",
+    "title": "リポビタンファイン 100ml 1本無料引換券"
+  },
+  {
+    "id": "cp-43b7fc8751",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ハーゲンダッツ アソートボックス　キャラメルパーティー 70ML*6 +120P"
+  },
+  {
+    "id": "cp-4af0ac47a3",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "森永乳業 ピノチョコアソート 10ML*21 +70P"
+  },
+  {
+    "id": "cp-a868cdd7c4",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "森永乳業 PARMチョコレートマルチ 50ML*6 +70P"
+  },
+  {
+    "id": "cp-77717dacfe",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ハーゲンダッツ アソートボックス　ラバーズアソート 70ML*6 +120P"
+  },
+  {
+    "id": "cp-d007bdf7c7",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "白鶴生貯蔵酒 300ML +10P"
+  },
+  {
+    "id": "cp-a74c9ec4cc",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "宝仙堂 凄十パワー液 50ML +150P+ファミマ10円"
+  },
+  {
+    "id": "cp-4b526ad8d3",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "宝仙堂 凄十エキスパートプレミアム 50ML +230P+ファミマ10円"
+  },
+  {
+    "id": "cp-9f496aed91",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "メイトー 冬のおいしいミルクコーヒー 180g +40P"
+  },
+  {
+    "id": "cp-d60ce1825d",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "UHA味覚糖 +ＳＨＥＥＴ． 5ﾏｲ +50P+ファミマ10円"
+  },
+  {
+    "id": "cp-d742873033",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "グミサプリ ビタミンC　10日分 20ﾂﾌﾞ +50P+ファミマ10円"
+  },
+  {
+    "id": "cp-480b3af960",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "グミサプリ マルチビタミン　10日分 20ﾂﾌﾞ +50P+ファミマ10円"
+  },
+  {
+    "id": "cp-69137a5fba",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "グミサプリ ビタミンD3　10日分 20ﾂﾌﾞ +50P+ファミマ10円"
+  },
+  {
+    "id": "cp-468c85f84a",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "グミサプリ 鉄　10日分 20ﾂﾌﾞ +50P+ファミマ10円"
+  },
+  {
+    "id": "cp-7ee1d32188",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "グミサプリ 鉄＆葉酸　10日分 20ﾂﾌﾞ +50P+ファミマ10円"
+  },
+  {
+    "id": "cp-eb13f56105",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "グミサプリ 亜鉛＆マカ　10日分 20ﾂﾌﾞ +50P+ファミマ10円"
+  },
+  {
+    "id": "cp-11dc15b2fe",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "大鵬薬品工業 ソルマック5　サキノミ 50ML +40P+ファミマ10円"
+  },
+  {
+    "id": "cp-298804fbe6",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "大鵬薬品工業 ソルマック胃腸液プラスR 50ML +40P+ファミマ10円"
+  },
+  {
+    "id": "cp-ea24ca3541",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "大鵬薬品工業 チオビタ・ドリンク 100ML +50P+ファミマ10円"
+  },
+  {
+    "id": "cp-7ea462c58f",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "アリナミンナイトリカバー 50ML +60P+ファミマ10円"
+  },
+  {
+    "id": "cp-b20f94f561",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "アリナミンナイトリカバーi 50ML +60P+ファミマ10円"
+  },
+  {
+    "id": "cp-cf77220719",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "佐藤製薬 ユンケルローヤルD3 50ML +150P+ファミマ10円"
+  },
+  {
+    "id": "cp-d2d3f0c5d9",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "佐藤製薬 ユンケルローヤルF3 50ML +150P+ファミマ10円"
+  },
+  {
+    "id": "cp-202e1c924f",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "佐藤製薬 ユンケルローヤルG 50ML +100P+ファミマ10円"
+  },
+  {
+    "id": "cp-0c3f3b925f",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "コーワ 液キャベコーワA 45ML +50P+ファミマ10円"
+  },
+  {
+    "id": "cp-2e1d6cd7c5",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "コーワ カンゾコーワドリンク1000 100ML +70P+ファミマ10円"
+  },
+  {
+    "id": "cp-9544fb10a1",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ファンケル ウェルエイジ　プレミアム 7粒 +140P+ファミマ10円"
+  },
+  {
+    "id": "cp-6a9c90be47",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "浅田飴 ガードドロップ青リンゴ味 12錠 +30P+ファミマ10円"
+  },
+  {
+    "id": "cp-9731cec06b",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "浅田飴 ガードドロップレモン味 12錠 +30P+ファミマ10円"
+  },
+  {
+    "id": "cp-89d6dd94e6",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "日新薬品工業 ソアレスローチ 12錠 +100P+ファミマ10円"
+  },
+  {
+    "id": "cp-d3a76ac180",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "太田胃散おなかサポート 9回分(36錠入り) +100P+ファミマ10円"
+  },
+  {
+    "id": "cp-dde9d7af58",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ルルのど飴ＤＸ　グレープ 12粒 +40P+ファミマ10円"
+  },
+  {
+    "id": "cp-f3cf4f6217",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "コーワ キューピーコーワヒーリングドリンク 100ML +70P+ファミマ10円"
+  },
+  {
+    "id": "cp-f25d0ae0ba",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ハウスウェルネスフーズ ウコンの力ドリンク 100ML +20P+ファミマ10円"
+  },
+  {
+    "id": "cp-ac48fe3d8e",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ハウスウェルネスフーズ ウコンの力スーパー 120ML +30P+ファミマ10円"
+  },
+  {
+    "id": "cp-0591f1e0e8",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ハウスウェルネスフーズ ウコンの力超MAX 120ML +50P+ファミマ10円"
+  },
+  {
+    "id": "cp-81940a04b6",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ゼリア へパリーゼＷ粒タイプ 2ﾂﾌﾞ +30P+ファミマ10円"
+  },
+  {
+    "id": "cp-7844a5db79",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ゼリア ヘパリーゼＷプレミアム粒 3ﾂﾌﾞ +50P+ファミマ10円"
+  },
+  {
+    "id": "cp-4fa09e9306",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "佐藤製薬 ユンケルローヤル200 100ML +60P+ファミマ10円"
+  },
+  {
+    "id": "cp-1e4400091c",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "第一三共 ルル滋養内服液プレミアム 45ML +100P+ファミマ10円"
+  },
+  {
+    "id": "cp-e8262fc665",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ゼリア新薬 ヘパリーゼ胃腸ドリンク 50ML +50P+ファミマ10円"
+  },
+  {
+    "id": "cp-32d5e45da4",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ポッカサッポロ マカの元気ドリンク 100ML +20P+ファミマ10円"
+  },
+  {
+    "id": "cp-b72dabb08e",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ゼリア新薬 ヘパリーゼW 100ML +40P+ファミマ10円"
+  },
+  {
+    "id": "cp-1907060620",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ゼリア新薬 ヘパリーゼＷシャイン 100ML +40P+ファミマ10円"
+  },
+  {
+    "id": "cp-5188a56cc8",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ゼリア新薬 ヘパリーゼＷハイパー 100ML +50P+ファミマ10円"
+  },
+  {
+    "id": "cp-9bbd240feb",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ゼリア新薬 ヘパリーゼＷプレミアム 100ML +60P+ファミマ10円"
+  },
+  {
+    "id": "cp-fcad93c4b8",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ゼリア新薬 ヘパリーゼＷプレミアム極 100ML +100P+ファミマ10円"
+  },
+  {
+    "id": "cp-06f7feee4b",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "第一三共 ルル滋養内服液ゴールド 30ML +70P+ファミマ10円"
+  },
+  {
+    "id": "cp-4dcd845b0f",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ],
+    "source": "paypay-local",
+    "title": "とっぴーＰＡＹ（富田林市プレミアム付デジタル商品券）"
+  },
+  {
+    "id": "cp-05788d895c",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 還元率が大きい（100%）ため確認が必要",
+      "V10 期間上限が大きい（100000）ため確認が必要",
+      "V12 公式で確認できていない（unconfirmed）",
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "paypay-event",
+    "title": "CHARGESPOTで最大全額戻ってくるPayPayスクラッチくじ"
+  }
+]
