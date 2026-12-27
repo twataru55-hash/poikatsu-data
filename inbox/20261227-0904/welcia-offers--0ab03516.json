@@ -1,0 +1,44 @@
+{
+  "campaigns": [
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "waon-point"
+      ],
+      "title": "ビオレザフェイス・ザクレンズスタンプラリー",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "2〜4スタンプで100〜500P",
+        "cap_per_use": null,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "welcia-group"
+        ],
+        "excluded_store_ids": [
+          "welpark"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-07T00:00:00+09:00",
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "conditions": "ウエルシアGアプリ提示等(他アプリ不可)・要応募・ウェルパーク等外",
+      "official_url": "https://m.e-welcia.com/drug/202612_kao_st",
+      "evidence_quote": "2スタンプ：100ポイントもれなくもらえる\n3スタンプ：300ポイントもれなくもらえる\n4スタンプ：500ポイントもれなくもらえる\n期間中、複数回ご応募されても合計1,000ポイントを上限にポイントを進呈いたします。",
+      "period_evidence_quote": "対象期間\n2026/12/7-2027/2/28\n景品応募期間\n2026/12/7-2027/3/31",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

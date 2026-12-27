@@ -1,0 +1,42 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "au-pay",
+        "ponta"
+      ],
+      "title": "使うほどおトク！松屋アプリ 冬の大感謝祭",
+      "benefit": {
+        "rate_max": 20,
+        "rate_text": "最大20%（1回目10%〜3回目20%）",
+        "cap_per_use": 200,
+        "cap_total": 600,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "matsuya-group"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-18T00:00:00+09:00",
+        "end": "2027-01-17T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2027-01-17T23:59:59+09:00"
+      },
+      "conditions": "松弁ネット等1回800円以上au PAY(ネット支払い)・1日1回計3回迄・店頭コード決済外",
+      "official_url": "https://camp.auone.jp/campaign/113500db80283ae8e9068df0",
+      "evidence_quote": "「松弁ネット、松屋モバイルオーダー、松弁デリバリー」で、1回800円（税込）以上をau PAY（ネット支払い）で決済すると、200円（税込）ごとにPontaポイントを最大10％還元！（20ポイント/200円）さらに、決済回数に応じて還元率がアップし、最大20％還元！（40ポイント/200円）\nキャンペーン期間：2026年12月18日（金）～2027年1月17日（日）",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

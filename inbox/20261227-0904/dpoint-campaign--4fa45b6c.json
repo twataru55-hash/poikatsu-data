@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "すかいらーく もれなくdポイント2倍（アプリ注文5倍）",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "もれなくdポイント2倍（アプリ注文5倍）",
+        "cap_per_use": null,
+        "cap_total": 300,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://ent.campaign.docomo.ne.jp/?campaignId=800cbc747ce5e8fb0946eb5de78c5fc1344c433f7f90868246816dc488c73cb5",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "conditions": "すかいらーく対象店限定・dポイントカード等提示・要エントリー・アプリ宅配/持帰5倍",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_7/skylark_261201_8023/index.html",
+      "evidence_quote": "すかいらーくグループの対象店舗でお会計時にdポイントカードをご提示の上、dポイントを1ポイント以上ためるとdポイント（期間・用途限定）もれなく2倍 すかいらーくアプリからの宅配・テイクアウトの注文でもれなく5倍 期間：2026年12月1日（火）～2027年1月11日（月） 進呈上限：300ポイント",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}

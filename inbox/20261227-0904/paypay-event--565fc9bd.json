@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "paypay",
+        "paypay-card",
+        "paypay-point"
+      ],
+      "title": "PayPayスクラッチくじ（海外）",
+      "benefit": {
+        "rate_max": 100,
+        "rate_text": "抽選で最大100%",
+        "cap_per_use": 100000,
+        "cap_total": 100000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-03-31T00:00:00+09:00",
+        "end": null
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "海外実店舗200円以上(PayPayは韓国・台湾限定)・要本人確認・一部クレジット設定要",
+      "official_url": "https://paypay.ne.jp/event/overseas-scratch-20260331/",
+      "evidence_quote": "1等100％2等5％3等0.5％（※1）PayPayポイント戻ってくる！\n付与上限：10万ポイント／回および月（対象店舗合算）",
+      "period_evidence_quote": "期間\n2026年3月31日（火）0:00～終了日未定",
+      "entry_evidence_quote": "海外においてPayPay、PayPayカード・PayPayカード ゴールド（PayPayクレジット設定済み、以下PayPayカード）でのお支払いが可能な実店舗において、PayPayで本人確認済みのユーザーが、下表の支払方法で200円以上のお支払いをすると、PayPayアプリにスクラッチくじが表示され、タップで削るとスクラッチくじが引ける抽選を実施します。",
+      "confidence": "confirmed"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "waon",
+        "aeon-pay",
+        "waon-point"
+      ],
+      "title": "AEON Pay・WAONチャージキャンペーン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で10,000WAON POINT",
+        "cap_per_use": null,
+        "cap_total": 10000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "1万円チャージ毎1口・AEON Payイオンカード払外・支払いは対象外",
+      "official_url": "https://www.waon.net/campaign/202612_chargecp/",
+      "evidence_quote": "期間中、AEON PayまたはWAONにて\n10,000円以上チャージを\n1口として、\n抽選で\n「WAON  POINT」が当たる！\n抽選で1,500名さまに10,000WAON POINTプレゼント",
+      "period_evidence_quote": "キャンペーン期間\n2026年\n12月15日\n(火)\n〜\n2026年\n12月31日\n(木)",
+      "entry_evidence_quote": "自動エントリーのため、応募は不要です。",
+      "confidence": "confirmed"
+    }
+  ]
+}

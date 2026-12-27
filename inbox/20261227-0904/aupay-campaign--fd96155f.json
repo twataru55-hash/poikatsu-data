@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "au-pay"
+      ],
+      "title": "ビックカメラ au PAY 1,000円割引クーポン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10,000円以上で1,000円割引",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "biccamera"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-25T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "au PAYアプリで事前クーポン獲得要・1万円以上コード払・対象29店舗限定",
+      "official_url": "https://aupay-cp.auone.jp/202612_biccamera",
+      "evidence_quote": "【対象店舗限定】各利用期間中、「ビックカメラ」の対象店舗にて、1回10,000円（税込）以上のau PAY（コード支払い）で使える1,000円割引クーポンをau PAY アプリにて配布中！",
+      "period_evidence_quote": "④2026年12月25日（金）～12月31日（木）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "d-barai",
+        "dpoint"
+      ],
+      "title": "火曜日はやよい軒でおトクに満腹！",
+      "benefit": {
+        "rate_max": 3,
+        "rate_text": "最大+3%（火曜・特典1%）",
+        "cap_per_use": null,
+        "cap_total": 300,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": null
+      },
+      "entry": {
+        "required": true,
+        "url": "https://ent.campaign.docomo.ne.jp/?campaignId=a780f1d1b81b805c600345c39b014634bac3661f3f36ea46a0ced632d5c49d02",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "conditions": "やよい軒限定・火曜800円以上d払い・毎月要エントリー・一部決済外",
+      "official_url": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/dpay_yayoiken_261101_7788/index.html",
+      "evidence_quote": "火曜日にやよい軒で800円（税込）以上d払い利用（店頭・ネット）するともれなく最大＋3％dポイント（期間・用途限定）還元 進呈上限合計300ポイント／月 毎月要エントリー",
+      "period_evidence_quote": "開催期間は毎月1日～最終日です。\n参加したい月に、エントリーしてください。",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}

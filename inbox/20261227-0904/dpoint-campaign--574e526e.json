@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "つるやゴルフ dポイント全品10倍超得祭！",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍（通常1+特典9倍）",
+        "cap_per_use": null,
+        "cap_total": 30000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-02T10:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://ent.campaign.docomo.ne.jp/?campaignId=5e400bd427f9556f99cf9c8dd5cf881b0dd80a01f4bf4bc51f861157612c309a",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "conditions": "つるやゴルフ限定(大丸心斎橋店外)・dポイントカード等提示・要利用登録・教室料外",
+      "official_url": "https://dpoint.docomo.ne.jp/static/cp/lp_925066_PB8057/",
+      "evidence_quote": "キャンペーン期間中に、「つるやゴルフ」の対象店舗で、対象商品をご購入の際にdポイントカード／dカード／dカード GOLD U／dカード GOLD／dカード PLATINUM／dカード プリペイドをご提示いただくと、dポイントが10倍（通常ポイント：1倍、キャンペーンポイント：9倍）たまります！",
+      "period_evidence_quote": "■キャンペーン期間\n2027年1月2日（土）午前10：00～2027年1月11日（月・祝）午後11：59\n■エントリー期間\n2026年12月20日（日）午前10：00～2027年1月11日（月・祝）午後11：59",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}

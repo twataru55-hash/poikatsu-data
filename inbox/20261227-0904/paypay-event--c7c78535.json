@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "paypay",
+        "paypay-point"
+      ],
+      "title": "CHARGESPOTで最大全額戻ってくるPayPayスクラッチくじ",
+      "benefit": {
+        "rate_max": 100,
+        "rate_text": "抽選で最大100%",
+        "cap_per_use": 100000,
+        "cap_total": 100000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "CHARGESPOT初回PayPay限定・200円以上・クレカ/商品券外",
+      "official_url": "https://paypay.ne.jp/event/chargespot-20261029/",
+      "evidence_quote": "PayPayではじめて利用する方限定！200円以上の支払いで最大全額戻ってくる！2回に1回の確率で当たる（お支払い金額の1等100％／2等5％／3等0.5％戻ってくる）2026/11/1（日）〜12/31（木）",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": "キャンペーン期間中、CHARGESPOTではじめてPayPayを利用する方が、PayPayクレジット、PayPay残高、PayPayポイントで200円(税込)以上お支払いいただいた際に、2回に1回の確率で、下記のいずれかが当たる抽選を実施します。",
+      "confidence": "unconfirmed"
+    }
+  ]
+}

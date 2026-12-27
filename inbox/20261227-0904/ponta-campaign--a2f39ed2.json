@@ -1,0 +1,300 @@
+{
+  "campaigns": [
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "燻工房 ロースハム切り落とし 10Pボーナス",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "ボーナスポイント10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-02T00:00:00+09:00",
+        "end": "2026-12-29T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "evidence_quote": "展開期間：2026年12月2日～12月29日\n燻工房 ロースハム切り落とし\n燻工房 ロースハム切り落とし\nメーカー名：伊藤ハム\n内容量：75ｇ\n本体価格 248円\n（税込 268円）\n10P",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "燻工房 ももハム切り落とし 10Pボーナス",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "ボーナスポイント10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-02T00:00:00+09:00",
+        "end": "2026-12-29T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "evidence_quote": "燻工房 ももハム切り落とし\n燻工房 ももハム切り落とし\nメーカー名：伊藤ハム\n内容量：79ｇ\n本体価格 248円\n（税込 268円）\n10P",
+      "period_evidence_quote": "展開期間：2026年12月2日～12月29日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "肉だんご 10Pボーナス",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "ボーナスポイント10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-02T00:00:00+09:00",
+        "end": "2026-12-29T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "evidence_quote": "肉だんご\n肉だんご\nメーカー名：伊藤ハム\n内容量：280ｇ\n本体価格 198円\n（税込 214円）\n10P",
+      "period_evidence_quote": "展開期間：2026年12月2日～12月29日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "みかんゼリー 10Pボーナス",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "ボーナスポイント10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2026-12-29T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "evidence_quote": "展開期間：2026年12月16日～12月29日\nみかんゼリー\nみかんゼリー\nメーカー名：ＬＡＷＳＯＮ　ＶＡＬＵＥ　ＬＩＮＥ\n内容量：210g\n本体価格 128円\n（税込 138円）\n10P",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "ナタデココヨーグルトデザート 10Pボーナス",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "ボーナスポイント10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2026-12-29T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "evidence_quote": "ナタデココヨーグルトデザート\nナタデココヨーグルトデザート\nメーカー名：ＬＡＷＳＯＮ　ＶＡＬＵＥ　ＬＩＮＥ\n内容量：210g\n本体価格 128円\n（税込 138円）\n10P",
+      "period_evidence_quote": "展開期間：2026年12月16日～12月29日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "ミックスゼリー 10Pボーナス",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "ボーナスポイント10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2026-12-29T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "evidence_quote": "ミックスゼリー\nミックスゼリー\nメーカー名：ＬＡＷＳＯＮ　ＶＡＬＵＥ　ＬＩＮＥ\n内容量：210g\n本体価格 128円\n（税込 138円）\n10P",
+      "period_evidence_quote": "展開期間：2026年12月16日～12月29日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "杏仁豆腐みかん 10Pボーナス",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "ボーナスポイント10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2026-12-29T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "evidence_quote": "杏仁豆腐みかん\n杏仁豆腐みかん\nメーカー名：ＬＡＷＳＯＮ　ＶＡＬＵＥ　ＬＩＮＥ\n内容量：210g\n本体価格 128円\n（税込 138円）\n10P",
+      "period_evidence_quote": "展開期間：2026年12月16日～12月29日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "白桃ゼリー 10Pボーナス",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "ボーナスポイント10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2026-12-29T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "evidence_quote": "白桃ゼリー\n白桃ゼリー\nメーカー名：ＬＡＷＳＯＮ　ＶＡＬＵＥ　ＬＩＮＥ\n内容量：210g\n本体価格 128円\n（税込 138円）\n10P",
+      "period_evidence_quote": "展開期間：2026年12月16日～12月29日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed"
+    }
+  ]
+}

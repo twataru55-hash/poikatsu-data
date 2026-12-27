@@ -1,0 +1,78 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "famipay"
+      ],
+      "title": "ファミマル天然水各種600ml ボトルキープ24本券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "24本分2,242円（5本分おトク）",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミペイアプリ限定購入・利用、有効期間91日間、一部対象外店舗・商品あり",
+      "official_url": "https://www.family.co.jp/campaign/spot/2503_famipay-bottlekeep_cp.html",
+      "evidence_quote": "ファミマル天然水 各種 600ml（税込118円）\n【対象商品】\nファミマル 宮崎県霧島の天然水 600ml\nファミマル 新潟県津南の天然水 600ml\n【販売価格】\n24本分　2,242円（通常価格より5本分おトク）",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "famipay"
+      ],
+      "title": "ファミマルお茶・紅茶・ティー各種600ml ボトルキープ24本券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "24本分2,451円（5本分おトク）",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミペイアプリ限定購入・利用、有効期間91日間、ジャスミン茶沖縄取扱無",
+      "official_url": "https://www.family.co.jp/campaign/spot/2503_famipay-bottlekeep_cp.html",
+      "evidence_quote": "【販売価格】\n24本分　2,451円（通常価格より5本分おトク）\n回数券有効期間\n購入日から91日間",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

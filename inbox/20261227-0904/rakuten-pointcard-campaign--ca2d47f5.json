@@ -1,0 +1,52 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "パンパース楽天ポイント最大40％還元キャンペーン",
+      "benefit": {
+        "rate_max": 40,
+        "rate_text": "最大40%（対象商品30%・40%）",
+        "cap_per_use": null,
+        "cap_total": 3000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seiyu-livin",
+          "drug-yutaka",
+          "fujiyakuhin-group",
+          "tsuruha",
+          "musashi",
+          "vivahome",
+          "welcia-group",
+          "matsukiyo-cocokara",
+          "sugi-group",
+          "tomods",
+          "okay",
+          "satudora"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "要利用登録・店舗により楽天ポイントカード提示または楽天ペイ払いが対象・一部店外",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/mtu/pg-20261101/pampers/",
+      "evidence_quote": "キャンペーン\n期間\n2026年11月1日（日）0:00～2026年12月31日（木）23:59\n特典\n通常ポイントにて楽天ポイントを期間中のご利用合計金額に対して最大40％分還元",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": "エントリー不要",
+      "confidence": "confirmed"
+    }
+  ]
+}
