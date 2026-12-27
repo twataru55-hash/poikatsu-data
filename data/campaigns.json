@@ -649,7 +649,7 @@
     "title": "南知多町プレミアム商品券",
     "benefit": {
       "rate_max": null,
-      "rate_text": "5,000円で7,000円分（抽選）",
+      "rate_text": "【申込購入終了】既購入分利用可〜1/31",
       "cap_per_use": null,
       "cap_total": null,
       "cap_unit": null
@@ -671,7 +671,7 @@
       "url": null,
       "end": "2026-09-30T23:59:59+09:00"
     },
-    "conditions": "愛知県南知多町在住12歳以上・本人確認要・購入11/30迄・一部チェーン除外",
+    "conditions": "南知多町在住12歳以上・申込9/30購入11/30終了・利用1/31迄・7千円分/5千円・一部店外",
     "official_url": "https://paypay.ne.jp/event/aichi-minamichita-town-gift-vouchers-20260901/",
     "evidence_quote": "愛知県南知多町 PayPay 南知多町プレミアム商品券50,000円（10口）購入すると70,000円分使える！1口7,000円分のPayPay商品券が5,000円で購入できます。",
     "confidence": "confirmed",
@@ -1016,7 +1016,7 @@
     "title": "菰野町プレミアム付デジタル商品券",
     "benefit": {
       "rate_max": null,
-      "rate_text": "5,000円で6,000円分（先着）",
+      "rate_text": "【販売終了】既購入分利用可〜12/31",
       "cap_per_use": null,
       "cap_total": null,
       "cap_unit": null
@@ -1038,7 +1038,7 @@
       "url": null,
       "end": "2026-12-15T23:59:59+09:00"
     },
-    "conditions": "三重県菰野町在住対象・本人確認要・販売12/15迄・一部チェーン除外",
+    "conditions": "三重県菰野町在住対象・販売12/15終了・既購入分利用12/31迄・6千円分/5千円・一部店外",
     "official_url": "https://paypay.ne.jp/event/mie-komono-town-gift-vouchers-20261001/",
     "evidence_quote": "三重県菰野町 PayPay 菰野町プレミアム付デジタル商品券10,000円（2口）購入すると12,000円分使える！1口6,000円分のPayPay商品券が5,000円で購入できます。",
     "confidence": "confirmed",
@@ -1082,7 +1082,7 @@
       "url": null,
       "end": "2027-02-28T23:59:59+09:00"
     },
-    "conditions": "ウエルシアGアプリ提示等(他アプリ不可)・要応募・ウェルパーク等外",
+    "conditions": "ウエルシアGアプリ提示等(他アプリ不可)・要エントリー2/28迄・景品応募3/31迄・ウェルパーク等外",
     "official_url": "https://m.e-welcia.com/drug/202612_kao_st",
     "evidence_quote": "2スタンプ：100ポイントもれなくもらえる\n3スタンプ：300ポイントもれなくもらえる\n4スタンプ：500ポイントもれなくもらえる\n期間中、複数回ご応募されても合計1,000ポイントを上限にポイントを進呈いたします。",
     "confidence": "confirmed",
@@ -1341,7 +1341,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "宝仙堂\n凄十パワー液\n50ML\nファミリーマート\n通常価格(税込)：1,080円\nキャンペーンポイント：1点につき\n＋150ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/25(月)",
     "confidence": "confirmed",
@@ -1385,7 +1385,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "宝仙堂\n凄十エキスパートプレミアム\n50ML\nファミリーマート\n通常価格(税込)：1,544円\nキャンペーンポイント：1点につき\n＋230ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/25(月)",
     "confidence": "confirmed",
@@ -1472,7 +1472,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "UHA味覚糖\n+ＳＨＥＥＴ．\n5ﾏｲ\nファミリーマート\n通常価格(税込)：486円\nキャンペーンポイント：1点につき\n＋50ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/15(火)～1/18(月)",
     "confidence": "confirmed",
@@ -1516,7 +1516,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "グミサプリ\nビタミンC　10日分\n20ﾂﾌﾞ\nファミリーマート\n通常価格(税込)：324円\nキャンペーンポイント：1点につき\n＋50ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/15(火)～1/18(月)",
     "confidence": "confirmed",
@@ -1560,7 +1560,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "グミサプリ\nマルチビタミン　10日分\n20ﾂﾌﾞ\nファミリーマート\n通常価格(税込)：421円\nキャンペーンポイント：1点につき\n＋50ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/15(火)～1/18(月)",
     "confidence": "confirmed",
@@ -1604,7 +1604,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "グミサプリ\nビタミンD3　10日分\n20ﾂﾌﾞ\nファミリーマート\n通常価格(税込)：378円\nキャンペーンポイント：1点につき\n＋50ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/15(火)～1/18(月)",
     "confidence": "confirmed",
@@ -1648,7 +1648,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "グミサプリ\n鉄　10日分\n20ﾂﾌﾞ\nファミリーマート\n通常価格(税込)：421円\nキャンペーンポイント：1点につき\n＋50ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/15(火)～1/18(月)",
     "confidence": "confirmed",
@@ -1692,7 +1692,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "グミサプリ\n鉄＆葉酸　10日分\n20ﾂﾌﾞ\nファミリーマート\n通常価格(税込)：356円\nキャンペーンポイント：1点につき\n＋50ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/15(火)～1/18(月)",
     "confidence": "confirmed",
@@ -1736,7 +1736,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "グミサプリ\n亜鉛＆マカ　10日分\n20ﾂﾌﾞ\nファミリーマート\n通常価格(税込)：453円\nキャンペーンポイント：1点につき\n＋50ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/15(火)～1/18(月)",
     "confidence": "confirmed",
@@ -1780,7 +1780,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "大鵬薬品工業\nソルマック5　サキノミ\n50ML\nファミリーマート\n通常価格(税込)：386円\nキャンペーンポイント：1点につき\n＋40ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/15(火)～2/15(月)",
     "confidence": "confirmed",
@@ -1824,7 +1824,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "大鵬薬品工業\nソルマック胃腸液プラスR\n50ML\nファミリーマート\n通常価格(税込)：438円\nキャンペーンポイント：1点につき\n＋40ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/15(火)～2/15(月)",
     "confidence": "confirmed",
@@ -1868,7 +1868,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "大鵬薬品工業\nチオビタ・ドリンク\n100ML\nファミリーマート\n通常価格(税込)：161円\nキャンペーンポイント：1点につき\n＋50ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -1912,7 +1912,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "アリナミンナイトリカバー\n50ML\nファミリーマート\n通常価格(税込)：198円\nキャンペーンポイント：1点につき\n＋60ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -1956,7 +1956,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "アリナミンナイトリカバーi\n50ML\nファミリーマート\n通常価格(税込)：198円\nキャンペーンポイント：1点につき\n＋60ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2000,7 +2000,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "佐藤製薬\nユンケルローヤルD3\n50ML\nファミリーマート\n通常価格(税込)：1,100円\nキャンペーンポイント：1点につき\n＋150ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2044,7 +2044,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "佐藤製薬\nユンケルローヤルF3\n50ML\nファミリーマート\n通常価格(税込)：1,650円\nキャンペーンポイント：1点につき\n＋150ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2088,7 +2088,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "佐藤製薬\nユンケルローヤルG\n50ML\nファミリーマート\n通常価格(税込)：385円\nキャンペーンポイント：1点につき\n＋100ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2132,7 +2132,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "コーワ\n液キャベコーワA\n45ML\nファミリーマート\n通常価格(税込)：437円\nキャンペーンポイント：1点につき\n＋50ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2176,7 +2176,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "コーワ\nカンゾコーワドリンク1000\n100ML\nファミリーマート\n通常価格(税込)：378円\nキャンペーンポイント：1点につき\n＋70ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2220,7 +2220,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "ファンケル\nウェルエイジ　プレミアム\n7粒\nファミリーマート\n通常価格(税込)：1,450円\nキャンペーンポイント：1点につき\n＋140ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2264,7 +2264,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "浅田飴\nガードドロップ青リンゴ味\n12錠\nファミリーマート\n通常価格(税込)：330円\nキャンペーンポイント：1点につき\n＋30ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2308,7 +2308,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "浅田飴\nガードドロップレモン味\n12錠\nファミリーマート\n通常価格(税込)：330円\nキャンペーンポイント：1点につき\n＋30ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2352,7 +2352,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "日新薬品工業\nソアレスローチ\n12錠\nファミリーマート\n通常価格(税込)：437円\nキャンペーンポイント：1点につき\n＋100ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2396,7 +2396,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "太田胃散おなかサポート\n9回分(36錠入り)\nファミリーマート\n通常価格(税込)：440円\nキャンペーンポイント：1点につき\n＋100ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2440,7 +2440,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "ルルのど飴ＤＸ　グレープ\n12粒\nファミリーマート\n通常価格(税込)：418円\nキャンペーンポイント：1点につき\n＋40ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2484,7 +2484,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "コーワ\nキューピーコーワヒーリングドリンク\n100ML\nファミリーマート\n通常価格(税込)：160円\nキャンペーンポイント：1点につき\n＋70ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2528,7 +2528,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "ハウスウェルネスフーズ\nウコンの力ドリンク\n100ML\nファミリーマート\n通常価格(税込)：247円\nキャンペーンポイント：1点につき\n＋20ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～2/15(月)",
     "confidence": "confirmed",
@@ -2572,7 +2572,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "ハウスウェルネスフーズ\nウコンの力スーパー\n120ML\nファミリーマート\n通常価格(税込)：365円\nキャンペーンポイント：1点につき\n＋30ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～2/15(月)",
     "confidence": "confirmed",
@@ -2616,7 +2616,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "ハウスウェルネスフーズ\nウコンの力超MAX\n120ML\nファミリーマート\n通常価格(税込)：581円\nキャンペーンポイント：1点につき\n＋50ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～2/15(月)",
     "confidence": "confirmed",
@@ -2660,7 +2660,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "ゼリア\nへパリーゼＷ粒タイプ\n2ﾂﾌﾞ\nファミリーマート\n通常価格(税込)：199円\nキャンペーンポイント：1点につき\n＋30ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/1(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2704,7 +2704,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "ゼリア\nヘパリーゼＷプレミアム粒\n3ﾂﾌﾞ\nファミリーマート\n通常価格(税込)：378円\nキャンペーンポイント：1点につき\n＋50ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/1(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2748,7 +2748,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "佐藤製薬\nユンケルローヤル200\n100ML\nファミリーマート\n通常価格(税込)：210円\nキャンペーンポイント：1点につき\n＋60ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：11/3(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2792,7 +2792,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "第一三共\nルル滋養内服液プレミアム\n45ML\nファミリーマート\n通常価格(税込)：1,210円\nキャンペーンポイント：1点につき\n＋100ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：11/3(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2836,7 +2836,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "ゼリア新薬\nヘパリーゼ胃腸ドリンク\n50ML\nファミリーマート\n通常価格(税込)：438円\nキャンペーンポイント：1点につき\n＋50ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：11/3(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2880,7 +2880,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "ポッカサッポロ\nマカの元気ドリンク\n100ML\nファミリーマート\n通常価格(税込)：216円\nキャンペーンポイント：1点につき\n＋20ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：11/3(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2924,7 +2924,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "ゼリア新薬\nヘパリーゼW\n100ML\nファミリーマート\n通常価格(税込)：298円\nキャンペーンポイント：1点につき\n＋40ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：11/3(火)～1/11(月)",
     "confidence": "confirmed",
@@ -2968,7 +2968,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "ゼリア新薬\nヘパリーゼＷシャイン\n100ML\nファミリーマート\n通常価格(税込)：298円\nキャンペーンポイント：1点につき\n＋40ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：11/3(火)～1/11(月)",
     "confidence": "confirmed",
@@ -3012,7 +3012,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "ゼリア新薬\nヘパリーゼＷハイパー\n100ML\nファミリーマート\n通常価格(税込)：410円\nキャンペーンポイント：1点につき\n＋50ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：11/3(火)～1/11(月)",
     "confidence": "confirmed",
@@ -3056,7 +3056,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "ゼリア新薬\nヘパリーゼＷプレミアム\n100ML\nファミリーマート\n通常価格(税込)：626円\nキャンペーンポイント：1点につき\n＋60ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：11/3(火)～1/11(月)",
     "confidence": "confirmed",
@@ -3100,7 +3100,7 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "ゼリア新薬\nヘパリーゼＷプレミアム極\n100ML\nファミリーマート\n通常価格(税込)：950円\nキャンペーンポイント：1点につき\n＋100ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：11/3(火)～1/11(月)",
     "confidence": "confirmed",
@@ -3144,14 +3144,14 @@
       "required": false,
       "url": null
     },
-    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+    "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
     "official_url": "https://www.family.co.jp/campaign/pointplus.html",
     "evidence_quote": "第一三共\nルル滋養内服液ゴールド\n30ML\nファミリーマート\n通常価格(税込)：748円\nキャンペーンポイント：1点につき\n＋70ポイント\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：9/29(火)～1/11(月)",
     "confidence": "confirmed",
     "source_id": "familymart-offers",
     "first_seen": "2026-12-27",
     "last_verified": "2026-12-27",
-    "status_override": null,
+    "status_override": "ended",
     "entry_evidence_quote": "「dポイントカード」「楽天ポイントカード」「Vポイントアプリ」のいずれか、\nまたは各ポイント連携済のファミペイのバーコードをスキャンして対象商品をご購入いただくと、キャンペーンポイントがたまります。",
     "id": "cp-06f7feee4b"
   }

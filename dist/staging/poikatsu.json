@@ -1,12 +1,12 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_version": "2026-12-27-1321",
-    "generated_at": "2026-12-27T13:21:25+09:00",
+    "data_version": "2026-12-27-1332",
+    "generated_at": "2026-12-27T13:32:49+09:00",
     "channel": "staging",
     "counts": {
-      "campaigns": 72,
-      "live_campaigns": 72,
+      "campaigns": 71,
+      "live_campaigns": 71,
       "stores": 82,
       "recurring": 1
     }
@@ -1508,7 +1508,7 @@
       "title": "菰野町プレミアム付デジタル商品券",
       "benefit": {
         "rate_max": null,
-        "rate_text": "5,000円で6,000円分（先着）",
+        "rate_text": "【販売終了】既購入分利用可〜12/31",
         "cap_per_use": null,
         "cap_total": null,
         "cap_unit": null
@@ -1530,7 +1530,7 @@
         "url": null,
         "end": "2026-12-15T23:59:59+09:00"
       },
-      "conditions": "三重県菰野町在住対象・本人確認要・販売12/15迄・一部チェーン除外",
+      "conditions": "三重県菰野町在住対象・販売12/15終了・既購入分利用12/31迄・6千円分/5千円・一部店外",
       "official_url": "https://paypay.ne.jp/event/mie-komono-town-gift-vouchers-20261001/",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -1898,47 +1898,6 @@
         "rakuten-point",
         "vpoint"
       ],
-      "title": "第一三共 ルル滋養内服液ゴールド 30ML +70P+ファミマ10円",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "1点につき+70P+10円相当",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "familymart"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-09-29T00:00:00+09:00",
-        "end": "2027-01-11T23:59:59+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
-      "official_url": "https://www.family.co.jp/campaign/pointplus.html",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-27",
-      "status_override": null,
-      "entry_evidence_quote": "「dポイントカード」「楽天ポイントカード」「Vポイントアプリ」のいずれか、\nまたは各ポイント連携済のファミペイのバーコードをスキャンして対象商品をご購入いただくと、キャンペーンポイントがたまります。",
-      "id": "cp-06f7feee4b"
-    },
-    {
-      "type": "bonus",
-      "brand_ids": [
-        "dpoint",
-        "famima-point",
-        "famipay",
-        "rakuten-point",
-        "vpoint"
-      ],
       "title": "コーワ 液キャベコーワA 45ML +50P+ファミマ10円",
       "benefit": {
         "rate_max": null,
@@ -1963,7 +1922,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2004,7 +1963,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2045,7 +2004,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2086,7 +2045,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2127,7 +2086,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2168,7 +2127,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2209,7 +2168,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2250,7 +2209,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2291,7 +2250,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2370,7 +2329,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2411,7 +2370,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2452,7 +2411,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2493,7 +2452,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2534,7 +2493,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2575,7 +2534,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2616,7 +2575,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2657,7 +2616,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2698,7 +2657,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2739,7 +2698,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2780,7 +2739,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2821,7 +2780,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2862,7 +2821,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2903,7 +2862,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -2944,7 +2903,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3025,7 +2984,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3066,7 +3025,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3107,7 +3066,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3148,7 +3107,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3189,7 +3148,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3230,7 +3189,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3311,7 +3270,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3352,7 +3311,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3393,7 +3352,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3434,7 +3393,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3475,7 +3434,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3491,7 +3450,7 @@
       "title": "南知多町プレミアム商品券",
       "benefit": {
         "rate_max": null,
-        "rate_text": "5,000円で7,000円分（抽選）",
+        "rate_text": "【申込購入終了】既購入分利用可〜1/31",
         "cap_per_use": null,
         "cap_total": null,
         "cap_unit": null
@@ -3513,7 +3472,7 @@
         "url": null,
         "end": "2026-09-30T23:59:59+09:00"
       },
-      "conditions": "愛知県南知多町在住12歳以上・本人確認要・購入11/30迄・一部チェーン除外",
+      "conditions": "南知多町在住12歳以上・申込9/30購入11/30終了・利用1/31迄・7千円分/5千円・一部店外",
       "official_url": "https://paypay.ne.jp/event/aichi-minamichita-town-gift-vouchers-20260901/",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3590,7 +3549,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3631,7 +3590,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3672,7 +3631,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3713,7 +3672,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3754,7 +3713,7 @@
         "required": false,
         "url": null
       },
-      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ・連携済ファミペイ(ファミペイ10円)",
+      "conditions": "dポイントカード・楽天ポイントカード・Vポイントアプリ(磁気カード不可)・連携済ファミペイ(10円)",
       "official_url": "https://www.family.co.jp/campaign/pointplus.html",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
@@ -3866,7 +3825,7 @@
         "url": null,
         "end": "2027-02-28T23:59:59+09:00"
       },
-      "conditions": "ウエルシアGアプリ提示等(他アプリ不可)・要応募・ウェルパーク等外",
+      "conditions": "ウエルシアGアプリ提示等(他アプリ不可)・要エントリー2/28迄・景品応募3/31迄・ウェルパーク等外",
       "official_url": "https://m.e-welcia.com/drug/202612_kao_st",
       "confidence": "confirmed",
       "last_verified": "2026-12-27",
