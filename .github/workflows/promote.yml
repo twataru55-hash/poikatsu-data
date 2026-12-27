@@ -1,0 +1,89 @@
+name: promote-live
+# 管理者による1回限りの本番昇格承認（通常の自動閾値30%・削除検知は一切変更しない）
+on:
+  workflow_dispatch:
+    inputs:
+      approved_staging_sha256:
+        description: "承認済み dist/staging/poikatsu.json の SHA-256（64桁小文字16進）"
+        required: true
+        type: string
+      approved_candidate_ids_sha256:
+        description: "承認済み全候補 ID リスト（ソート済みJSON）の SHA-256"
+        required: true
+        type: string
+      approved_new_ids_sha256:
+        description: "承認済み新規候補 ID リスト（ソート済みJSON）の SHA-256"
+        required: true
+        type: string
+      expected_live_version:
+        description: "現行 dist/live/poikatsu.json の meta.data_version"
+        required: true
+        type: string
+      expected_live_sha256:
+        description: "現行 dist/live/poikatsu.json の SHA-256"
+        required: true
+        type: string
+      reason:
+        description: "昇格承認の理由（監査記録に残る）"
+        required: true
+        type: string
+      issue_number:
+        description: "対応する [異常] Issue 番号（任意）"
+        required: false
+        type: string
+        default: ""
+      expires_at:
+        description: "承認の有効期限 ISO8601（任意、例: 2026-12-27T23:59:59+09:00）"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: poikatsu-data
+  cancel-in-progress: false
+
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: 承認済み staging の1回限り昇格検証・実行
+        env:
+          REQUIRE_ADMIN: "1"
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONPATH: scripts
+          APPROVED_STAGING_SHA256: ${{ inputs.approved_staging_sha256 }}
+          APPROVED_CANDIDATE_IDS_SHA256: ${{ inputs.approved_candidate_ids_sha256 }}
+          APPROVED_NEW_IDS_SHA256: ${{ inputs.approved_new_ids_sha256 }}
+          EXPECTED_LIVE_VERSION: ${{ inputs.expected_live_version }}
+          EXPECTED_LIVE_SHA256: ${{ inputs.expected_live_sha256 }}
+          APPROVAL_REASON: ${{ inputs.reason }}
+          ANOMALY_ISSUE_NUMBER: ${{ inputs.issue_number }}
+          APPROVAL_EXPIRES_AT: ${{ inputs.expires_at }}
+        run: python scripts/promote.py
+      - name: 監査記録と本番ファイルを fast-forward のみで保存
+        env:
+          EXPECTED_LIVE_VERSION: ${{ inputs.expected_live_version }}
+        run: |
+          set -eu
+          git config user.name "poikatsu-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git merge-base --is-ancestor origin/main HEAD
+          git add -- dist/live data/promotion_approvals.jsonl reports/runs.jsonl
+          git diff --cached --name-only
+          git commit -m "promote live from ${EXPECTED_LIVE_VERSION} (admin one-time approval)"
+          git push origin HEAD:main
