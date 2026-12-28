@@ -86,15 +86,15 @@
     "chars": 9340
   },
   "paypay-event--b0cb953a": {
-    "hash": "56580b34292c27d284d4a1b922f7da4d6515f5b24ca40d530e85d8c497ddbec2",
-    "fetched_at": "2026-10-13T09:00:35+09:00",
-    "chars": 6430,
+    "hash": "42a7ab12698954695ec804b557588514ead66ff100b7989d5a6fe2ebfc05fbff",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 6675,
     "extraction_revision": 3
   },
   "paypay-event--32a4be5b": {
-    "hash": "1f046151fe561bae6e4e59bca35261e732dfbaf5af5dd9655d963ee0f569fcb7",
-    "fetched_at": "2026-10-13T09:00:35+09:00",
-    "chars": 15009,
+    "hash": "0cdcd326ec0f9c07ac0c1344585882fae861eec8f441de7401672814d52bdd73",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 15143,
     "extraction_revision": 3
   },
   "paypay-event--5cdd6981": {
@@ -292,9 +292,10 @@
     "chars": 1863
   },
   "paypay-event--b1aa8b60": {
-    "hash": "609335e99a0ca15be32df59417c597611c29ff1c3683cc6ce0e75d08c5c13c80",
-    "fetched_at": "2026-10-03T14:29:46+09:00",
-    "chars": 3402
+    "hash": "6f7daaeea6056ac74cb719c6c3272768dbfcabda175ab00f3f8f870aa9f800f9",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 3616,
+    "extraction_revision": 3
   },
   "paypay-event--33aa1d9f": {
     "hash": "acdb8fc677274a12ab5e43df9b24641bad82bf1390e847d54633b770742926aa",
@@ -746,9 +747,9 @@
     "extraction_revision": 3
   },
   "ministop-offers--b584d014": {
-    "hash": "f5ff42bb7c4257b053928a8a297554790427cd8324e1f6d2771219ea97b53b96",
-    "fetched_at": "2026-10-26T08:59:22+09:00",
-    "chars": 4297,
+    "hash": "3959c710c5bfe42e13aa06984469b58857e4eb1b3f02a97887dc9a34e2f2718e",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 2387,
     "extraction_revision": 3
   },
   "tsuruha-offers--d2fb890c": {
@@ -830,9 +831,9 @@
     "chars": 322
   },
   "seven-offers--3c4248b8": {
-    "hash": "f4e5bf82472d68a13fac5a6fbfc5ac25ced4461d6b6acf0c2725e7cac98e4754",
-    "fetched_at": "2026-10-26T08:59:22+09:00",
-    "chars": 4967,
+    "hash": "244b6d8985420c37d3cde33bd5494839649d9ed7ed4644ce40ec1db6b0d34646",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 5272,
     "extraction_revision": 3
   },
   "ministop-offers--a2f3ad8b": {
@@ -858,9 +859,9 @@
     "chars": 4206
   },
   "familymart-offers--0d2abe98": {
-    "hash": "ce40e47a395972bb8dfa28abc797897897114d242e337481a502a24a4f28efa8",
-    "fetched_at": "2026-10-13T09:00:35+09:00",
-    "chars": 16915,
+    "hash": "34b24852a50e04999ad0385bb01b03c523f5363e02b4ee3dd4816ef042aa8014",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 22727,
     "extraction_revision": 3
   },
   "lawson-offers--c774fa32": {
@@ -946,9 +947,9 @@
     "chars": 9441
   },
   "familymart-offers--b0fc4e1f": {
-    "hash": "1b20cb207ef71c651adeb2e00d1e006a0433194b614d2860f2b92888ed4d75e6",
-    "fetched_at": "2026-10-17T17:20:54+09:00",
-    "chars": 2435,
+    "hash": "392d98ae95680ec01f28c138905ddb27435e53e531597e28d268a38025498a74",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 2537,
     "extraction_revision": 3
   },
   "dpoint-campaign--047a162c": {
@@ -1559,9 +1560,9 @@
     "chars": 3554
   },
   "rakuten-pay-campaign--7f034550": {
-    "hash": "20f04ec0187eac096544392845877613a6cc1536b4dc4c4a66359ccb2eb4008a",
-    "fetched_at": "2026-10-14T09:00:33+09:00",
-    "chars": 5387,
+    "hash": "0c77811cf10827d5784d8f52fcd713b458b9b852287201ae6f9120639ae152bc",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 5263,
     "extraction_revision": 3
   },
   "dpoint-campaign--e8a84c90": {
@@ -1772,9 +1773,9 @@
     "chars": 1967
   },
   "dpoint-campaign--1315656b": {
-    "hash": "77fe05bd447b6c91c086ea1f0f0a9ce8191d7423c129608c513ffd20bab91fb4",
-    "fetched_at": "2026-10-13T09:00:35+09:00",
-    "chars": 4040,
+    "hash": "23799466879fd238e0156468d62f7104394565e6ac841209153e7f594c28e07c",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 4030,
     "extraction_revision": 3
   },
   "dpoint-campaign--74289942": {
@@ -1992,9 +1993,9 @@
     "extraction_revision": 3
   },
   "dbarai-campaign--3c3721a3": {
-    "hash": "685cb780f433e4debc3576eed45766c7d225f6e360721b08def1d71cefa845ba",
-    "fetched_at": "2026-10-27T09:00:56+09:00",
-    "chars": 4595,
+    "hash": "36b1f13239cb2b198125fb8e3f274a3052378f40c630a60a9bed235c217a73a6",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 4594,
     "extraction_revision": 3
   },
   "rakuten-pointcard-campaign--68c91f64": {
@@ -2484,9 +2485,9 @@
     "extraction_revision": 3
   },
   "ministop-waon--eb52ac07": {
-    "hash": "b0862c148255a4e981127e3acedd32e78deccbfa461317ae03fa204cad7aece1",
-    "fetched_at": "2026-10-26T08:59:22+09:00",
-    "chars": 3695,
+    "hash": "cb8307d4181db5f53a19aea4e52ff44354939927b405a4c0e425a30dc72aff00",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 3543,
     "extraction_revision": 3
   },
   "iaeon-campaign--4f89a23b": {
@@ -2961,6 +2962,132 @@
     "hash": "d06e009b4f5f3401ed851bc95b061264c27220ed9129dc591f684e8f54bdec6f",
     "fetched_at": "2026-12-27T09:04:25+09:00",
     "chars": 5163,
+    "extraction_revision": 3
+  },
+  "familymart-offers--ef28ec99": {
+    "hash": "69e519c02958c18ffc7bcec4f08a2c36783a4c94dd5daf343d7fe5769ae362d1",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 720,
+    "extraction_revision": 3
+  },
+  "rakuten-pointcard-campaign--d226f63c": {
+    "hash": "d1ea63c65505e79278baf7720ff274140322245855553fe2261473d31a2dc804",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 3588,
+    "extraction_revision": 3
+  },
+  "lawson-offers--7be5b594": {
+    "hash": "8835fba24590ffad07562655fb97b33ebc5e48d425ea3eb8fb1278addf3fa080",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 942,
+    "extraction_revision": 3
+  },
+  "mcdonalds-offers--8b61745d": {
+    "hash": "3f3516112a6554c0de9e02a2ecbb66bb769bb6fd85d57e14ae0c858a9fa5a864",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 1428,
+    "extraction_revision": 3
+  },
+  "welcia-offers--0375f5f8": {
+    "hash": "7010ab53785654a6817f8354beeeb5ac673d67acecddea3eaf03f3f38ed7de98",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 5203,
+    "extraction_revision": 3
+  },
+  "aupay-campaign--3af3cd5b": {
+    "hash": "39d7445cf7401b8ebfacb74f7c8db7e60ca4a7da60e3af5983e6fdc956730252",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 2624,
+    "extraction_revision": 3
+  },
+  "vpoint-campaign--ff74722d": {
+    "hash": "b80b32d991c95865a9bd82c77c9a07032e902263f7f18f6318d98bf9436fbf88",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 264,
+    "extraction_revision": 3
+  },
+  "ministop-offers--2cb45a4c": {
+    "hash": "1a6cfff26be159a1472641cb6ebd6d17c078539da5a46c2aeb59638a77e74c5d",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 264,
+    "extraction_revision": 3
+  },
+  "dpoint-campaign--e808763d": {
+    "hash": "8c47e6bd39c150451cf50913bcf990852bf566125f86cec2af72f9113948c10c",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 5047,
+    "extraction_revision": 3
+  },
+  "seven-offers--56f01813": {
+    "hash": "67eee21822fc5c5f1dbf7b02cd7dcb470670a2f1c3eed11a3a30b98a874de071",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 1644,
+    "extraction_revision": 3
+  },
+  "rakuten-pay-campaign--865fcacf": {
+    "hash": "35cf489b1c67f63c5e803ceceb5fe0d6fcdb33697db46118a0d5e6743e04e1e5",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 3667,
+    "extraction_revision": 3
+  },
+  "rakuten-pointcard-campaign--b0e3ddfa": {
+    "hash": "da721ab6e982eed6cf2279c9033f8684d3f3d3fa45125768742f3737d03305ca",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 3986,
+    "extraction_revision": 3
+  },
+  "lawson-offers--8130a1a1": {
+    "hash": "ceb5e727924ca6972bc2a82b1fb6bcaaf8eced670d438b92394351b25db375a7",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 696,
+    "extraction_revision": 3
+  },
+  "tsuruha-offers--48c97cd9": {
+    "hash": "02ffa0b62b7279b766e613ccc9a5f1231984a6c01948bf5b550e5859146e4bd3",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 7231,
+    "extraction_revision": 3
+  },
+  "mcdonalds-offers--381c35b0": {
+    "hash": "7c1592ea94703ac2eaa604ab7890c2691a5bf9aa712a9c928153b10f8e6bf4ae",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 1471,
+    "extraction_revision": 3
+  },
+  "welcia-offers--e3c6495d": {
+    "hash": "4df0390ddebbdf60fe60a1eb5c9cbebd9fb73154b693c3f5d27cb7a8c2bd9630",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 4772,
+    "extraction_revision": 3
+  },
+  "dbarai-campaign--49d935ff": {
+    "hash": "1e1076889b28aed22d951345bbabdf2a69f91a64545a6b634fd453f72ce9e197",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 4318,
+    "extraction_revision": 3
+  },
+  "aupay-campaign--cef78058": {
+    "hash": "3629ee849f633d777ef45493d3d82e94aa7907818c964d4562190661952fc139",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 2673,
+    "extraction_revision": 3
+  },
+  "vpoint-campaign--b02ccc09": {
+    "hash": "ccf830965ffe5cce2e4050b838619759383a6fb8c3a65769f75e6b8494f176eb",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 264,
+    "extraction_revision": 3
+  },
+  "iaeon-campaign--178c71d7": {
+    "hash": "5d7a6791b223ec6406554970510e0da8a972bdde33914536edbf476640441e7a",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 4010,
+    "extraction_revision": 3
+  },
+  "dpoint-campaign--b0f65a14": {
+    "hash": "49ba5b968f1092e374aa618d92ca6651b1b0892ed08c9d9a68aa9bad97a50ccb",
+    "fetched_at": "2026-12-28T10:36:25+09:00",
+    "chars": 5426,
     "extraction_revision": 3
   }
 }

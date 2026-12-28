@@ -7850,5 +7850,313 @@
       "V12 公式で確認できていない（unconfirmed）",
       "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
     ]
+  },
+  "cp-8fe38df144": {
+    "issue": 1398,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-8e5e2b819d": {
+    "issue": 1399,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-edbb465e4a": {
+    "issue": 1400,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-5ad03871e4": {
+    "issue": 1401,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-f965e378fe": {
+    "issue": 1402,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-86812b20a3": {
+    "issue": 1403,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-ac0fa6f53b": {
+    "issue": 1404,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-3418feeef8": {
+    "issue": 1405,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-37e09314ae": {
+    "issue": 1406,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-bb5c6e69a1": {
+    "issue": 1407,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-8a07614cd9": {
+    "issue": 1408,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-09917463b0": {
+    "issue": 1409,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-eebd134a0c": {
+    "issue": 1410,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-a3dc4ea964": {
+    "issue": 1411,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-b5fc10f5d8": {
+    "issue": 1412,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-2585b82213": {
+    "issue": 1413,
+    "created": "2026-12-28",
+    "reasons": [
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ]
+  },
+  "cp-9fb682b59e": {
+    "issue": 1414,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ]
+  },
+  "cp-c2b1f87eb9": {
+    "issue": 1415,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ]
+  },
+  "cp-473c6669f7": {
+    "issue": 1416,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ]
+  },
+  "cp-c7edb8384b": {
+    "issue": 1417,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ]
+  },
+  "cp-ca6ea54fa5": {
+    "issue": 1418,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 終了日時が不明（period.end）",
+      "V05 エントリーURLが開けない: HTTP 405"
+    ]
+  },
+  "cp-03e94b328d": {
+    "issue": 1419,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-857455ade0": {
+    "issue": 1420,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-27bd307ce1": {
+    "issue": 1421,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ]
+  },
+  "cp-847311d9e9": {
+    "issue": 1422,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 終了日時が不明（period.end）"
+    ]
+  },
+  "cp-38c3605f88": {
+    "issue": 1423,
+    "created": "2026-12-28",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405"
+    ]
+  },
+  "cp-b8cd8151f4": {
+    "issue": 1424,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-5c97367b61": {
+    "issue": 1425,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-b55c54f2e0": {
+    "issue": 1426,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-b0ebab9ceb": {
+    "issue": 1427,
+    "created": "2026-12-28",
+    "reasons": [
+      "V10 期間上限が大きい（10000）ため確認が必要"
+    ]
+  },
+  "cp-5a308e08b2": {
+    "issue": 1428,
+    "created": "2026-12-28",
+    "reasons": [
+      "V10 期間上限が大きい（10000）ため確認が必要"
+    ]
+  },
+  "cp-567ee2fb67": {
+    "issue": 1429,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-644b04a377": {
+    "issue": 1430,
+    "created": "2026-12-28",
+    "reasons": [
+      "V10 還元率が大きい（30%）ため確認が必要"
+    ]
+  },
+  "cp-1e8f3dbadb": {
+    "issue": 1431,
+    "created": "2026-12-28",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-d99d9098d9": {
+    "issue": 1432,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-4355377e29": {
+    "issue": 1433,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-6990403e6b": {
+    "issue": 1434,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V07 同一企画の期間根拠に終了日が見つからない"
+    ]
+  },
+  "cp-d5554aa8bc": {
+    "issue": 1435,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ]
+  },
+  "cp-a90755d58c": {
+    "issue": 1436,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ]
+  },
+  "cp-4b7c620974": {
+    "issue": 1437,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ]
+  },
+  "cp-04b561f4a9": {
+    "issue": 1438,
+    "created": "2026-12-28",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-84bc72be65": {
+    "issue": 1439,
+    "created": "2026-12-28",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
   }
 }

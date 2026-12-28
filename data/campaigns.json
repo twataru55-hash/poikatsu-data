@@ -3075,5 +3075,208 @@
     "status_override": "ended",
     "entry_evidence_quote": "「dポイントカード」「楽天ポイントカード」「Vポイントアプリ」のいずれか、\nまたは各ポイント連携済のファミペイのバーコードをスキャンして対象商品をご購入いただくと、キャンペーンポイントがたまります。",
     "id": "cp-06f7feee4b"
+  },
+  {
+    "type": "reward",
+    "brand_ids": [
+      "dpoint"
+    ],
+    "title": "すき家 来店回数でdポイント最大15倍",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "来店回数に応じ最大15倍",
+      "cap_per_use": null,
+      "cap_total": null,
+      "cap_unit": null
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "sukiya"
+      ],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2026-04-01T00:00:00+09:00",
+      "end": "2026-12-31T23:59:00+09:00"
+    },
+    "entry": {
+      "required": false,
+      "url": null
+    },
+    "conditions": "dポイントカード提示・利用登録。税込200円以上。来店は1日1回、毎月リセット。宅配除外。",
+    "official_url": "https://dpoint.docomo.ne.jp/cp_7/zensho_260401_7301/index.html",
+    "evidence_quote": "1ヶ月の間に、すき家に来店すればするほど、ポイントの倍率がアップ！",
+    "confidence": "confirmed",
+    "source_id": "dpoint-campaign",
+    "first_seen": "2026-12-28",
+    "last_verified": "2026-12-28",
+    "status_override": null,
+    "period_evidence_quote": "毎月1日 0:00～末日 23:59\n※本キャンペーンは2026年4月1日（水）0:00より開始し、2026年12月31日（木）23:59で終了いたします。\n【対象店舗】\nすき家のdポイント取扱い店舗\n※営業日・営業時間は予告なく変更になる場合がございますので、\nすき家の店舗検索ページ\nでご確認をお願いいたします。\n【キャンペーン内容】\n毎月1日 0:00から末日 23:59までの期間における対象店舗への来店回数に応じて、以下のとおりdポイントの進呈倍率がアップします。\n・1回来店で1倍（通常ポイント1倍）\n・2回",
+    "entry_evidence_quote": "※エントリーは不要です。",
+    "id": "cp-a11ec9f70e"
+  },
+  {
+    "type": "lottery",
+    "brand_ids": [
+      "rakuten-point"
+    ],
+    "title": "アークランズ 抽選2027名楽天ポイント10倍",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "抽選2027名に楽天ポイント10倍",
+      "cap_per_use": null,
+      "cap_total": 300,
+      "cap_unit": "pt"
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "musashi",
+        "nicopet",
+        "vivahome"
+      ],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": "https://oubo.rakuten.co.jp/apply/pp/arclands/20270101?ekey=mp_on"
+    },
+    "conditions": "対象実店舗で楽天ポイントカード提示・利用登録。税抜2000円以上、1pt獲得。メルマガ購読。",
+    "official_url": "https://pointcard.rakuten.co.jp/campaign/arclands/20270101/",
+    "evidence_quote": "抽選で2,027名さまに楽天ポイントを通常の10倍分進呈",
+    "confidence": "confirmed",
+    "source_id": "rakuten-pointcard-campaign",
+    "first_seen": "2026-12-28",
+    "last_verified": "2026-12-28",
+    "status_override": null,
+    "period_evidence_quote": "2027年1月1日（金）0:00～2027年1月31日（日）23:59\nエントリー期間\n2026年12月25日（金）0:00～2027年1月31日（日）23:59\nエントリー\n必要\n特典\n抽選で2,027名さまに楽天ポイントを通常の10倍分進呈\nポイントは2027年5月31日（月）までご利用いただける期間限定ポイントにて進呈します。\n特典ポイントは、通常ポイント1倍分を除いた残りの9倍分です。\nお一人さまあたりの特典ポイントの上限は、300ポイントです。\n本キャンペーンのポイント進呈対象者は、同時期に行われている他",
+    "id": "cp-3dc52a02f1"
+  },
+  {
+    "type": "bonus",
+    "brand_ids": [
+      "waon-point"
+    ],
+    "title": "ウエルシア ヨーグルト40スタンプ750pt",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "40スタンプで750ポイント",
+      "cap_per_use": null,
+      "cap_total": 750,
+      "cap_unit": "pt"
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "welcia-group"
+      ],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2026-12-07T00:00:00+09:00",
+      "end": "2027-01-31T23:59:59+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": null
+    },
+    "conditions": "対象ヨーグルト購入。エントリーアプリ登録カード提示。他社アプリ不可、ウエルシアプラス等除外。応募2/28まで。",
+    "official_url": "https://m.e-welcia.com/drug/202612_meiji_st",
+    "evidence_quote": "40スタンプ：750ポイント もれなくもらえる",
+    "confidence": "confirmed",
+    "source_id": "welcia-offers",
+    "first_seen": "2026-12-28",
+    "last_verified": "2026-12-28",
+    "status_override": null,
+    "period_evidence_quote": "2026/12/7-2027/1/31\n景品応募期間\n2026/12/7-2027/2/28\nスタンプ条件\n対象期間中に、お会計時にエントリーしたウエルシアグループのアプリ「WAON POINTバーコード」画面もしくはウエルシアグループのアプリにご登録のイオンマークのついたクレジットカードまたはWAON POINTカードをご提示し、対象の商品をご購入いただくとスタンプが貯まります。\nコクミンアプリやiAEONなど他のアプリの「WAON POINTバーコード」を提示された場合、スタンプは進呈されませんのでご注意くださ",
+    "id": "cp-89443d3f0c"
+  },
+  {
+    "type": "lottery",
+    "brand_ids": [
+      "waon-point"
+    ],
+    "title": "ウエルシア ヨーグルト40スタンプWチャンス",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "抽選100名に1000ポイント",
+      "cap_per_use": null,
+      "cap_total": 1000,
+      "cap_unit": "pt"
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "welcia-group"
+      ],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2026-12-07T00:00:00+09:00",
+      "end": "2027-01-31T23:59:59+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": null
+    },
+    "conditions": "40スタンプ以上。エントリーアプリ登録カード提示。他社アプリ不可、ウエルシアプラス等除外。",
+    "official_url": "https://m.e-welcia.com/drug/202612_meiji_st",
+    "evidence_quote": "スタンプ40個以上貯まった方に抽選で100名様に1,000ポイント当たる",
+    "confidence": "confirmed",
+    "source_id": "welcia-offers",
+    "first_seen": "2026-12-28",
+    "last_verified": "2026-12-28",
+    "status_override": null,
+    "period_evidence_quote": "2026/12/7-2027/1/31\n景品応募期間\n2026/12/7-2027/2/28\nスタンプ条件\n対象期間中に、お会計時にエントリーしたウエルシアグループのアプリ「WAON POINTバーコード」画面もしくはウエルシアグループのアプリにご登録のイオンマークのついたクレジットカードまたはWAON POINTカードをご提示し、対象の商品をご購入いただくとスタンプが貯まります。\nコクミンアプリやiAEONなど他のアプリの「WAON POINTバーコード」を提示された場合、スタンプは進呈されませんのでご注意くださ",
+    "id": "cp-a463773768"
+  },
+  {
+    "type": "lottery",
+    "brand_ids": [
+      "waon-point"
+    ],
+    "title": "ウエルシア ココンシュペール購入くじ",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "抽選で50～300 WAON POINT",
+      "cap_per_use": null,
+      "cap_total": null,
+      "cap_unit": null
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "welcia-group"
+      ],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2026-12-07T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": null
+    },
+    "conditions": "2～4等は当日対象品購入。参加アプリ登録カード提示、他社アプリ不可。ウエルシアプラス等除外。",
+    "official_url": "https://m.e-welcia.com/drug/202612_kracie_kj",
+    "evidence_quote": "2等：300 WAON POINT",
+    "confidence": "confirmed",
+    "source_id": "welcia-offers",
+    "first_seen": "2026-12-28",
+    "last_verified": "2026-12-28",
+    "status_override": null,
+    "period_evidence_quote": "くじ引き期間：2026年12月07日(月)0時00分 ～ 2027年01月31日(日)23時59分\n購買対象期間：2026年12月07日(月)0時00分 ～ 2027年01月31日(日)23時59分\n本キャンペーンは予告なく終了する場合があります。あらかじめご了承ください。\n■賞品進呈時期\n・1等：当選日を基準に翌日から7日以内に進呈\n・2等以降：ご購入日を基準に翌日から7日以内に進呈\nポイントはくじ引きにご参加いただいたアプリに登録されているWAON POINTが貯まるカードに進呈されます。\n諸事情により進呈時期",
+    "id": "cp-e218befc76"
   }
 ]

@@ -1,0 +1,500 @@
+[
+  {
+    "id": "cp-8fe38df144",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミマ やきいも毎週金曜20円引き"
+  },
+  {
+    "id": "cp-a11ec9f70e",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "dpoint-campaign",
+    "title": "すき家 来店回数でdポイント最大15倍"
+  },
+  {
+    "id": "cp-8e5e2b819d",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 第3弾 カフェラテ240mlレギュラー"
+  },
+  {
+    "id": "cp-edbb465e4a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 第3弾 カフェラテ砂糖不使用240ml"
+  },
+  {
+    "id": "cp-5ad03871e4",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 第3弾 セブンカフェR"
+  },
+  {
+    "id": "cp-f965e378fe",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 第3弾 セブンプレミアムお茶600ml"
+  },
+  {
+    "id": "cp-86812b20a3",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 第4弾 2個入焼おにぎり"
+  },
+  {
+    "id": "cp-ac0fa6f53b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 第4弾 セブンカフェR"
+  },
+  {
+    "id": "cp-3418feeef8",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 第4弾 セブンプレミアムお茶600ml"
+  },
+  {
+    "id": "cp-37e09314ae",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 第5弾 森永塩キャラメル箱"
+  },
+  {
+    "id": "cp-bb5c6e69a1",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 第5弾 ハイソフトキャラメルミルク"
+  },
+  {
+    "id": "cp-8a07614cd9",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 第5弾 ミルクキャラメルあまおう苺"
+  },
+  {
+    "id": "cp-09917463b0",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 第5弾 チョコラングドシャ"
+  },
+  {
+    "id": "cp-eebd134a0c",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 第5弾 ホワイトラングドシャ"
+  },
+  {
+    "id": "cp-a3dc4ea964",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 第5弾 セブンカフェR"
+  },
+  {
+    "id": "cp-b5fc10f5d8",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 第5弾 セブンプレミアムお茶600ml"
+  },
+  {
+    "id": "cp-2585b82213",
+    "result": "hold",
+    "match": "changed",
+    "reasons": [
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ],
+    "source": "rakuten-pay-campaign",
+    "title": "富山県対象店舗 楽天ペイ最大10％還元"
+  },
+  {
+    "id": "cp-3dc52a02f1",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "rakuten-pointcard-campaign",
+    "title": "アークランズ 抽選2027名楽天ポイント10倍"
+  },
+  {
+    "id": "cp-9fb682b59e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ],
+    "source": "lawson-offers",
+    "title": "ローソン ガーナポップジョイ37g無料引換券"
+  },
+  {
+    "id": "cp-c2b1f87eb9",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ],
+    "source": "lawson-offers",
+    "title": "ローソン クランキーポップジョイ44g無料引換券"
+  },
+  {
+    "id": "cp-473c6669f7",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ],
+    "source": "lawson-offers",
+    "title": "ローソン クランキーストロベリー32g無料引換券"
+  },
+  {
+    "id": "cp-c7edb8384b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ],
+    "source": "lawson-offers",
+    "title": "ローソン クッキー＆クリーム37g無料引換券"
+  },
+  {
+    "id": "cp-89443d3f0c",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "welcia-offers",
+    "title": "ウエルシア ヨーグルト10スタンプ100pt"
+  },
+  {
+    "id": "cp-95b2d0e0cc",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "welcia-offers",
+    "title": "ウエルシア ヨーグルト20スタンプ250pt"
+  },
+  {
+    "id": "cp-c19f993b6f",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "welcia-offers",
+    "title": "ウエルシア ヨーグルト30スタンプ500pt"
+  },
+  {
+    "id": "cp-c2def88483",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "welcia-offers",
+    "title": "ウエルシア ヨーグルト40スタンプ750pt"
+  },
+  {
+    "id": "cp-a463773768",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "welcia-offers",
+    "title": "ウエルシア ヨーグルト40スタンプWチャンス"
+  },
+  {
+    "id": "cp-ca6ea54fa5",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 終了日時が不明（period.end）",
+      "V05 エントリーURLが開けない: HTTP 405"
+    ],
+    "source": "dbarai-campaign",
+    "title": "ジョイフル本田 毎月d払い5倍"
+  },
+  {
+    "id": "cp-03e94b328d",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "vpoint-campaign",
+    "title": "なか卯 Vポイント来店倍率最大15倍"
+  },
+  {
+    "id": "cp-857455ade0",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ 北海道ミルクソフト50円引き"
+  },
+  {
+    "id": "cp-27bd307ce1",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "ministop-waon",
+    "title": "ミニストップ 金土日AEON Pay店頭10倍"
+  },
+  {
+    "id": "cp-847311d9e9",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "paypay-event",
+    "title": "ワイモバイル PayPay利用で翌月ギガ増量"
+  },
+  {
+    "id": "cp-38c3605f88",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405"
+    ],
+    "source": "dpoint-campaign",
+    "title": "ジョーシン 年末年始dポイント最大5倍"
+  },
+  {
+    "id": "cp-b8cd8151f4",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン PayPay連携対象品半額クーポン"
+  },
+  {
+    "id": "cp-5c97367b61",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン おにぎり寿司購入PayPay5％券"
+  },
+  {
+    "id": "cp-b55c54f2e0",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン 毎月PayPay最大3％クーポン"
+  },
+  {
+    "id": "cp-b0ebab9ceb",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 期間上限が大きい（10000）ため確認が必要"
+    ],
+    "source": "rakuten-pay-campaign",
+    "title": "NEXCO中日本 楽天ペイ最大8％還元"
+  },
+  {
+    "id": "cp-5a308e08b2",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 期間上限が大きい（10000）ため確認が必要"
+    ],
+    "source": "rakuten-pointcard-campaign",
+    "title": "アルペン 抽選100名全額ポイントバック"
+  },
+  {
+    "id": "cp-567ee2fb67",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "lawson-offers",
+    "title": "ローソン 忍者めし鋼 金剛石ピーチ45g無料引換券"
+  },
+  {
+    "id": "cp-644b04a377",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 還元率が大きい（30%）ため確認が必要"
+    ],
+    "source": "tsuruha-offers",
+    "title": "ウィスパー 楽天ポイント最大30％還元"
+  },
+  {
+    "id": "cp-e218befc76",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "welcia-offers",
+    "title": "ウエルシア ココンシュペール購入くじ"
+  },
+  {
+    "id": "cp-1e8f3dbadb",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "dbarai-campaign",
+    "title": "山口県フジ d払い抽選最大10000pt"
+  },
+  {
+    "id": "cp-d99d9098d9",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "vpoint-campaign",
+    "title": "すき家 Vポイント来店倍率最大15倍"
+  },
+  {
+    "id": "cp-4355377e29",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ ヘモグロビンA1c対策112g無料券"
+  },
+  {
+    "id": "cp-6990403e6b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V07 同一企画の期間根拠に終了日が見つからない"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ 大粒ラムネ各対象種無料券"
+  },
+  {
+    "id": "cp-d5554aa8bc",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ 特水または冬みかん600ml無料券"
+  },
+  {
+    "id": "cp-a90755d58c",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ コロロ48g対象2種無料券"
+  },
+  {
+    "id": "cp-4b7c620974",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ R-1ヨーグルト112g無料券"
+  },
+  {
+    "id": "cp-04b561f4a9",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ ウィルキンソンエクストラ490ml無料券"
+  },
+  {
+    "id": "cp-84bc72be65",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "dpoint-campaign",
+    "title": "イオンシネマ dポイント抽選最大10000pt"
+  }
+]
