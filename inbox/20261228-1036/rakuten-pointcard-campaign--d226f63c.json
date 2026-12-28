@@ -1,0 +1,42 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "アークランズ 抽選2027名楽天ポイント10倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選2027名に楽天ポイント10倍",
+        "cap_per_use": null,
+        "cap_total": 300,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "vivahome",
+          "musashi",
+          "nicopet"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-01T00:00:00+09:00",
+        "end": "2027-01-31T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pp/arclands/20270101?ekey=mp_on"
+      },
+      "conditions": "対象実店舗で楽天ポイントカード提示・利用登録。税抜2000円以上、1pt獲得。メルマガ購読。",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/arclands/20270101/",
+      "evidence_quote": "抽選で2,027名さまに楽天ポイントを通常の10倍分進呈",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2027年1月1日（金）0:00～2027年1月31日（日）23:59\nエントリー期間\n2026年12月25日（金）0:00～2027年1月31日（日）23:59\nエントリー\n必要\n特典\n抽選で2,027名さまに楽天ポイントを通常の10倍分進呈\nポイントは2027年5月31日（月）までご利用いただける期間限定ポイントにて進呈します。\n特典ポイントは、通常ポイント1倍分を除いた残りの9倍分です。\nお一人さまあたりの特典ポイントの上限は、300ポイントです。\n本キャンペーンのポイント進呈対象者は、同時期に行われている他"
+    }
+  ]
+}

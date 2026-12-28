@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ジョーシン 年末年始dポイント最大5倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント最大5倍",
+        "cap_per_use": null,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "joshin"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-18T00:00:00+09:00",
+        "end": "2027-01-17T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://ent.campaign.docomo.ne.jp/?campaignId=266d7884ada79740a5612e196f1c3c57d6274a3c149cb5bb65e618ee59482bab"
+      },
+      "conditions": "dポイントカードとジョーシンカード併用・利用登録。1pt以上で2倍、累計150pt以上で5倍。通販除外。",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_7/joshin_261218_8013/index.html",
+      "evidence_quote": "期間中ジョーシンでお買物するとdポイント最大5倍！",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026年12月18日（金）～2027年1月17日（日）\n【対象店舗】\n全国のジョーシン店舗（Joshin Webショップを除く）\n【キャンペーン概要】\n期間中エントリーの上、dポイントを1ポイント以上（単品税抜200円以上）ためるお買物をされた方はdポイント2倍、dポイントを期間中合計150ポイント以上（税抜30,000円以上）ためるお買物をされた方はdポイントを5倍進呈いたします！\n※付与ポイントは期間・用途限定ポイント\n※キャンペーンサイトよりエントリーが必要 （エントリーとお買物の順序は問いません）\n※キャ"
+    }
+  ]
+}

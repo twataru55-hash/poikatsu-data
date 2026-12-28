@@ -1,0 +1,112 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "セブン PayPay連携対象品半額クーポン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象人気商品の半額クーポン",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-03T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "PayPay連携・1人1枚。詳細条件・個別券の利用期限は公式で確認。",
+      "official_url": "https://www.sej.co.jp/cmp/paypay2611.html",
+      "evidence_quote": "PayPayを連携すると半額クーポンもらえる ※条件あり、おひとり様1枚限定",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "実施期間\n2026年12月1日（火）～\n2027年1月3日（日）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "セブン おにぎり寿司購入PayPay5％券",
+      "benefit": {
+        "rate_max": 5,
+        "rate_text": "PayPayポイント最大5％",
+        "cap_per_use": null,
+        "cap_total": 50,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-02T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象おにぎり寿司をPayPay購入、税込700円以上で利用。1回限り50pt、たばこ除外。",
+      "official_url": "https://www.sej.co.jp/cmp/paypay2611.html",
+      "evidence_quote": "PayPay支払いで対象のおにぎり・寿司を買うと税込700円以上の支払いで使えるPayPayポイント最大5％戻ってくるPayPayクーポンもらえる",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "実施期間\n2026年11月2日（月）～\n2027年1月31日（日）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "セブン 毎月PayPay最大3％クーポン",
+      "benefit": {
+        "rate_max": 3,
+        "rate_text": "PayPayポイント最大3％",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-01T00:00:00+09:00",
+        "end": "2027-03-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象者・期間・条件は個別券で異なる。セブンアプリPayPay限定、7NOW・スマホレジ除外。",
+      "official_url": "https://www.sej.co.jp/cmp/paypay2611.html",
+      "evidence_quote": "PayPayポイント最大3％戻ってくるクーポン※条件・上限あり",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "実施期間\n2026年11月1日（日）～\n2027年3月31日（水）"
+    }
+  ]
+}

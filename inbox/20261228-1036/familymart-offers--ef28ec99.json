@@ -1,0 +1,38 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ファミマ やきいも毎週金曜20円引き",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象やきいも20円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-10-23T00:00:00+09:00",
+        "end": "2027-05-28T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "毎週金曜限定。沖縄除く取扱店。在庫限り。他の割引併用不可。",
+      "official_url": "https://www.family.co.jp/campaign/spot/2610_yakiimo.html",
+      "evidence_quote": "毎週金曜日限定で対象の「やきいも」が通常価格より20円引きとなります。",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026年10月23日（金）～2027年5月28日（金）\n※割引対象商品は売り場にてご確認ください。\n※味・食感については収穫時期や品種によって個体差があります。\n※在庫がなくなり次第終了となります。\n※ファミリーマートの通常価格（税込）からの値引きとなります。\n※他のセール・割引券・引換券との併用はできません。\n※在庫状況により、セール終了日は変更になる可能性がございます。"
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン 第3弾 カフェラテ240mlレギュラー",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "商品無料",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2026-12-29T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "セブンアプリ会員限定・100マイル交換券。数量限定。同一7iD。交換受付と利用期間は別。",
+      "official_url": "https://www.sej.co.jp/cmp/app_mlcp.html",
+      "evidence_quote": "カフェラテ\nレギュラー 240ml／砂糖不使用 240ml\n各180円＊\n（税込194.40円）\nおトク\n100\nマイル\nで交換\n先着\n2\n万\n枚\n商品画像\nレギュラーサイズ\nセブンカフェ R\n130円＊\n（税込140.40円）\nおトク\n75\nマイル\nで交換\n先着\n2\n万\n5\n千枚\n※税抜131円以上のセブンカフェは税抜130円引きとなります。\n商品画像\n対象のセブンプレミアム",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "【クーポン利用期間】\n12月16日（水）～12月29日（火）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン 第3弾 カフェラテ砂糖不使用240ml",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "商品無料",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2026-12-29T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "セブンアプリ会員限定・100マイル交換券。数量限定。同一7iD。交換受付と利用期間は別。",
+      "official_url": "https://www.sej.co.jp/cmp/app_mlcp.html",
+      "evidence_quote": "カフェラテ\nレギュラー 240ml／砂糖不使用 240ml\n各180円＊\n（税込194.40円）\nおトク\n100\nマイル\nで交換\n先着\n2\n万\n枚\n商品画像\nレギュラーサイズ\nセブンカフェ R\n130円＊\n（税込140.40円）\nおトク\n75\nマイル\nで交換\n先着\n2\n万\n5\n千枚\n※税抜131円以上のセブンカフェは税抜130円引きとなります。\n商品画像\n対象のセブンプレミアム",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "【クーポン利用期間】\n12月16日（水）～12月29日（火）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン 第3弾 セブンカフェR",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "レギュラーサイズ無料",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2026-12-29T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "セブンアプリ会員限定・75マイル交換券。数量限定。同一7iD。交換受付と利用期間は別。",
+      "official_url": "https://www.sej.co.jp/cmp/app_mlcp.html",
+      "evidence_quote": "セブンカフェ R\n130円＊\n（税込140.40円）\nおトク\n75\nマイル\nで交換\n先着\n2\n万\n5\n千枚\n※税抜131円以上のセブンカフェは税抜130円引きとなります。\n商品画像\n対象のセブンプレミアム お茶 600ml\n108円＊\n（税込116.64円）\nおトク\n60\nマイル\nで交換\n先着\n2\n万\n枚\n※商品パッケージ、規格、価格は、変更になる場合や、地域により異なる場合が",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "【クーポン利用期間】\n12月16日（水）～12月29日（火）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン 第3弾 セブンプレミアムお茶600ml",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象お茶1本無料",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2026-12-29T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "セブンアプリ会員限定・60マイル交換券。数量限定。同一7iD。交換受付と利用期間は別。",
+      "official_url": "https://www.sej.co.jp/cmp/app_mlcp.html",
+      "evidence_quote": "対象のセブンプレミアム お茶 600ml\n108円＊\n（税込116.64円）\nおトク\n60\nマイル\nで交換\n先着\n2\n万\n枚\n※商品パッケージ、規格、価格は、変更になる場合や、地域により異なる場合がございます。\nクーポンへの交換はこちらから\n※ご覧いただく際にログインを求められる場合があります。ログインにお困りの方は\nこちら\nをご覧ください。\n終了しました。\n第4弾\n【クーポン",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "【クーポン利用期間】\n12月16日（水）～12月29日（火）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン 第4弾 2個入焼おにぎり",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "商品無料",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-23T00:00:00+09:00",
+        "end": "2027-01-05T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "セブンアプリ会員限定・110マイル交換券。数量限定。同一7iD。交換受付と利用期間は別。",
+      "official_url": "https://www.sej.co.jp/cmp/app_mlcp.html",
+      "evidence_quote": "セブンプレミアム 2個入 焼おにぎり\n198円＊\n（税込213.84円）\nおトク\n110\nマイル\nで交換\n先着\n2\n万\n枚\n商品画像\nレギュラーサイズ\nセブンカフェ R\n130円＊\n（税込140.40円）\nおトク\n75\nマイル\nで交換\n先着\n2\n万\n5\n千枚\n※税抜131円以上のセブンカフェは税抜130円引きとなります。\n商品画像\n対象のセブンプレミアム お茶 600ml\n10",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "【クーポン利用期間】\n2026年12月23日（水）～\n2027年1月5日（火）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン 第4弾 セブンカフェR",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "レギュラーサイズ無料",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-23T00:00:00+09:00",
+        "end": "2027-01-05T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "セブンアプリ会員限定・75マイル交換券。数量限定。同一7iD。交換受付と利用期間は別。",
+      "official_url": "https://www.sej.co.jp/cmp/app_mlcp.html",
+      "evidence_quote": "セブンカフェ R\n130円＊\n（税込140.40円）\nおトク\n75\nマイル\nで交換\n先着\n2\n万\n5\n千枚\n※税抜131円以上のセブンカフェは税抜130円引きとなります。\n商品画像\n対象のセブンプレミアム お茶 600ml\n108円＊\n（税込116.64円）\nおトク\n60\nマイル\nで交換\n先着\n2\n万\n枚\n※商品パッケージ、規格、価格は、変更になる場合や、地域により異なる場合が",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "【クーポン利用期間】\n2026年12月23日（水）～\n2027年1月5日（火）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン 第4弾 セブンプレミアムお茶600ml",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象お茶1本無料",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-23T00:00:00+09:00",
+        "end": "2027-01-05T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "セブンアプリ会員限定・60マイル交換券。数量限定。同一7iD。交換受付と利用期間は別。",
+      "official_url": "https://www.sej.co.jp/cmp/app_mlcp.html",
+      "evidence_quote": "対象のセブンプレミアム お茶 600ml\n108円＊\n（税込116.64円）\nおトク\n60\nマイル\nで交換\n先着\n2\n万\n枚\n※商品パッケージ、規格、価格は、変更になる場合や、地域により異なる場合がございます。\nクーポンへの交換はこちらから\n※ご覧いただく際にログインを求められる場合があります。ログインにお困りの方は\nこちら\nをご覧ください。\n終了しました。",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "【クーポン利用期間】\n2026年12月23日（水）～\n2027年1月5日（火）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン 第5弾 森永塩キャラメル箱",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1品無料",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-30T00:00:00+09:00",
+        "end": "2027-01-12T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "セブンアプリ会員限定・85マイル交換券。数量限定。同一7iD。交換受付と利用期間は別。",
+      "official_url": "https://www.sej.co.jp/cmp/app_mlcp.html",
+      "evidence_quote": "いずれか1品無料\n森永製菓\n塩キャラメル 箱／\nハイソフト キャラメル ミルク／\nミルクキャラメルあまおう苺\n各151円＊\n（税込163.08円）\n※他の味の商品は対象外です。\nまたは\n商品画像\nいずれか1品151円引き\nセブンプレミアム\nチョコラングドシャ／\nホワイトラングドシャ\n各198円＊\n（税込213.84円）\nおトク\n85\nマイル\nで交換\n先着\n4\n万\n枚\n※セブンプ",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "【クーポン利用期間】\n2026年12月30日（水）～\n2027年1月12日（火）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン 第5弾 ハイソフトキャラメルミルク",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1品無料",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-30T00:00:00+09:00",
+        "end": "2027-01-12T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "セブンアプリ会員限定・85マイル交換券。数量限定。同一7iD。交換受付と利用期間は別。",
+      "official_url": "https://www.sej.co.jp/cmp/app_mlcp.html",
+      "evidence_quote": "いずれか1品無料\n森永製菓\n塩キャラメル 箱／\nハイソフト キャラメル ミルク／\nミルクキャラメルあまおう苺\n各151円＊\n（税込163.08円）\n※他の味の商品は対象外です。\nまたは\n商品画像\nいずれか1品151円引き\nセブンプレミアム\nチョコラングドシャ／\nホワイトラングドシャ\n各198円＊\n（税込213.84円）\nおトク\n85\nマイル\nで交換\n先着\n4\n万\n枚\n※セブンプ",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "【クーポン利用期間】\n2026年12月30日（水）～\n2027年1月12日（火）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン 第5弾 ミルクキャラメルあまおう苺",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1品無料",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-30T00:00:00+09:00",
+        "end": "2027-01-12T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "セブンアプリ会員限定・85マイル交換券。数量限定。同一7iD。交換受付と利用期間は別。",
+      "official_url": "https://www.sej.co.jp/cmp/app_mlcp.html",
+      "evidence_quote": "いずれか1品無料\n森永製菓\n塩キャラメル 箱／\nハイソフト キャラメル ミルク／\nミルクキャラメルあまおう苺\n各151円＊\n（税込163.08円）\n※他の味の商品は対象外です。\nまたは\n商品画像\nいずれか1品151円引き\nセブンプレミアム\nチョコラングドシャ／\nホワイトラングドシャ\n各198円＊\n（税込213.84円）\nおトク\n85\nマイル\nで交換\n先着\n4\n万\n枚\n※セブンプ",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "【クーポン利用期間】\n2026年12月30日（水）～\n2027年1月12日（火）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン 第5弾 チョコラングドシャ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "税抜151円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-30T00:00:00+09:00",
+        "end": "2027-01-12T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "セブンアプリ会員限定・85マイル交換券。数量限定。同一7iD。交換受付と利用期間は別。",
+      "official_url": "https://www.sej.co.jp/cmp/app_mlcp.html",
+      "evidence_quote": "いずれか1品151円引き\nセブンプレミアム\nチョコラングドシャ／\nホワイトラングドシャ\n各198円＊\n（税込213.84円）\nおトク\n85\nマイル\nで交換\n先着\n4\n万\n枚\n※セブンプレミアム チョコラングドシャ／ホワイトラングドシャは\n151円引き（税抜価格から）となります。\n商品画像\nレギュラーサイズ\nセブンカフェ R\n130円＊\n（税込140.40円）\nおトク\n75\nマイ",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "【クーポン利用期間】\n2026年12月30日（水）～\n2027年1月12日（火）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン 第5弾 ホワイトラングドシャ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "税抜151円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-30T00:00:00+09:00",
+        "end": "2027-01-12T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "セブンアプリ会員限定・85マイル交換券。数量限定。同一7iD。交換受付と利用期間は別。",
+      "official_url": "https://www.sej.co.jp/cmp/app_mlcp.html",
+      "evidence_quote": "いずれか1品151円引き\nセブンプレミアム\nチョコラングドシャ／\nホワイトラングドシャ\n各198円＊\n（税込213.84円）\nおトク\n85\nマイル\nで交換\n先着\n4\n万\n枚\n※セブンプレミアム チョコラングドシャ／ホワイトラングドシャは\n151円引き（税抜価格から）となります。\n商品画像\nレギュラーサイズ\nセブンカフェ R\n130円＊\n（税込140.40円）\nおトク\n75\nマイ",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "【クーポン利用期間】\n2026年12月30日（水）～\n2027年1月12日（火）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン 第5弾 セブンカフェR",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "レギュラーサイズ無料",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-30T00:00:00+09:00",
+        "end": "2027-01-12T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "セブンアプリ会員限定・75マイル交換券。数量限定。同一7iD。交換受付と利用期間は別。",
+      "official_url": "https://www.sej.co.jp/cmp/app_mlcp.html",
+      "evidence_quote": "セブンカフェ R\n130円＊\n（税込140.40円）\nおトク\n75\nマイル\nで交換\n先着\n2\n万\n5\n千枚\n※税抜131円以上のセブンカフェは税抜130円引きとなります。\n商品画像\n対象のセブンプレミアム お茶 600ml\n108円＊\n（税込116.64円）\nおトク\n60\nマイル\nで交換\n先着\n2\n万\n枚\n※商品パッケージ、規格、価格は、変更になる場合や、地域により異なる場合が",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "【クーポン利用期間】\n2026年12月30日（水）～\n2027年1月12日（火）"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン 第5弾 セブンプレミアムお茶600ml",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象お茶1本無料",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-30T00:00:00+09:00",
+        "end": "2027-01-12T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "セブンアプリ会員限定・60マイル交換券。数量限定。同一7iD。交換受付と利用期間は別。",
+      "official_url": "https://www.sej.co.jp/cmp/app_mlcp.html",
+      "evidence_quote": "対象のセブンプレミアム お茶 600ml\n108円＊\n（税込116.64円）\nおトク\n60\nマイル\nで交換\n先着\n2\n万\n枚\n※商品パッケージ、規格、価格は、変更になる場合や、地域により異なる場合がございます。\nクーポンへの交換はこちらから\n※ご覧いただく際にログインを求められる場合があります。ログインにお困りの方は\nこちら\nをご覧ください。\n第1弾\n【クーポン交換期間】\n12",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "【クーポン利用期間】\n2026年12月30日（水）～\n2027年1月12日（火）"
+    }
+  ]
+}

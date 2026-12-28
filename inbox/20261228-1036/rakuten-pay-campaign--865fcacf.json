@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "rakuten-pay"
+      ],
+      "title": "NEXCO中日本 楽天ペイ最大8％還元",
+      "benefit": {
+        "rate_max": 8,
+        "rate_text": "最大8％還元（通常還元含む）",
+        "cap_per_use": null,
+        "cap_total": 10000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "cnexco-sa-pa"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-25T00:00:00+09:00",
+        "end": "2027-01-11T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/rpay/2026/1225/cnexco?ekey=checked"
+      },
+      "conditions": "対象SA・PAでコードQR合計5000円以上。メルマガ購読。GS・コンビニ・自販機等除外。",
+      "official_url": "https://pay.rakuten.co.jp/campaign/2026/1225-cnexco/",
+      "evidence_quote": "楽天ポイントを期間中のお支払い合計金額に対して最大8％分進呈",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026年12月25日（金）0:00～2027年1月11日（月）23:59\nエントリー期間\n2026年12月24日（木）0:00～2027年1月11日（月）23:59\nエントリー\n必要\n特典\n楽天ポイントを期間中のお支払い合計金額に対して最大8％分進呈\nポイントは通常ポイントにて進呈します。\n特典ポイントは小数点以下を切り捨てにて進呈いたします。\nお一人さまあたりの特典ポイントの上限は、10,000ポイントです。\n本キャンペーンのポイント進呈対象者は、同時期に行われている他のキャンペーンの対象から除外、または景品総"
+    }
+  ]
+}

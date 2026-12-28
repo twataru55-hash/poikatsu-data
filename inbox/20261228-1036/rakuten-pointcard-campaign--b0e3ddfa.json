@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "アルペン 抽選100名全額ポイントバック",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選100名に全額ポイントバック",
+        "cap_per_use": null,
+        "cap_total": 10000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "alpen-group"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T09:00:00+09:00",
+        "end": "2026-12-31T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pp/alpen/20261201?ekey=mp_on"
+      },
+      "conditions": "対象店舗で楽天ポイントカード提示・利用登録。税抜200円以上・1pt以上獲得。メルマガ購読。",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/alpen/20261201/",
+      "evidence_quote": "抽選で100名さまに期間中のお買い物金額の全額をポイント進呈",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026年12月1日（火）9:00～2026年12月31日（木）23:59\nエントリー\n必要\n特典\n抽選で100名さまに期間中のお買い物金額の全額をポイント進呈\nポイントは通常ポイントにて進呈します。\nお買い物回数にかかわらず、抽選はお一人さま1回限りです。\nお一人さまあたりの特典ポイントの上限は、10,000ポイントです。\n本キャンペーンのポイント進呈対象者は、同時期に行われている他のキャンペーンの対象から除外、または景品総額が景品表示法上の範囲内に制限される場合があります。あらかじめご了承ください。\n特典ポイン"
+    }
+  ]
+}

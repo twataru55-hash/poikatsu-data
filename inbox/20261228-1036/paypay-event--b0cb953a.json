@@ -1,0 +1,37 @@
+{
+  "campaigns": [
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "ワイモバイル PayPay利用で翌月ギガ増量",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象支払い回数で最大10GB増量",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2025-11-01T00:00:00+09:00",
+        "end": null
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "シンプル3契約・本人確認・回線連携。税込200円以上の対象決済。翌月受取手続き必要。",
+      "official_url": "https://paypay.ne.jp/event/ymobile-giga-20251101/",
+      "evidence_quote": "PayPay加盟店にて、1か月間に1決済あたり200円以上の、以下の適用条件で定めるPayPayでの決済を行った回数と当該決済の翌月（特典受取月）に適用中の料金プランに応じて、特典受取月の月末まで利用できるデータ容量を料金プランのデータ容量に追加するキャンペーン",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

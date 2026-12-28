@@ -1,0 +1,37 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "d-barai"
+      ],
+      "title": "山口県フジ d払い抽選最大10000pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選405名に最大10000pt",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://ent.campaign.docomo.ne.jp/?campaignId=72e5e8d6b2f2c675ce86c7888d467adaabae680b6cdd461d1a2f8b7cae9456e0"
+      },
+      "conditions": "山口県フジ・フジグラン応援10店舗限定。コード決済1会計2000円以上。dカード以外除外。",
+      "official_url": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/dpay_the-fuji_261201_7989/index.html",
+      "evidence_quote": "抽選でdポイント（期間・用途限定）を最大10,000ポイント進呈いたします。",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}

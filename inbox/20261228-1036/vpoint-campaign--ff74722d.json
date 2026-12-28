@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "vpoint"
+      ],
+      "title": "なか卯 Vポイント来店倍率最大15倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "来店回数に応じ最大15倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "nakau"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "来店回数に応じて倍率アップ。エントリー要否は本文で不明。",
+      "official_url": "https://web.tsite.jp/app/push/zensho261201_nakau_cp/",
+      "evidence_quote": "なか卯でVポイント最大15倍♪",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "12/1（火）～12/31（木）\n【特典ポイント進呈時期】\n2027年1月下旬\nキャンペーン詳細\nVpoint\n個人に関わる情報の取扱いについて\nプライバシーセンター\nVポイントサイト利用規約\n各種規約\n利用者情報の外部送信について\nVポイントマーケティング株式会社\nCCCライフパートナーズ株式会社\nVポイント加盟店の募集\n© V POINT MARKETING Co.,Ltd."
+    }
+  ]
+}

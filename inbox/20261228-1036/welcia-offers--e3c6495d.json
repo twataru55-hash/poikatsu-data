@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "waon-point"
+      ],
+      "title": "ウエルシア ココンシュペール購入くじ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で50～300 WAON POINT",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "welcia-group"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-07T00:00:00+09:00",
+        "end": "2027-01-31T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "2～4等は当日対象品購入。参加アプリ登録カード提示、他社アプリ不可。ウエルシアプラス等除外。",
+      "official_url": "https://m.e-welcia.com/drug/202612_kracie_kj",
+      "evidence_quote": "2等：300 WAON POINT",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "くじ引き期間：2026年12月07日(月)0時00分 ～ 2027年01月31日(日)23時59分\n購買対象期間：2026年12月07日(月)0時00分 ～ 2027年01月31日(日)23時59分\n本キャンペーンは予告なく終了する場合があります。あらかじめご了承ください。\n■賞品進呈時期\n・1等：当選日を基準に翌日から7日以内に進呈\n・2等以降：ご購入日を基準に翌日から7日以内に進呈\nポイントはくじ引きにご参加いただいたアプリに登録されているWAON POINTが貯まるカードに進呈されます。\n諸事情により進呈時期"
+    }
+  ]
+}

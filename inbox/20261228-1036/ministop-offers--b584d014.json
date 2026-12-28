@@ -1,0 +1,208 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ミニストップ ヘモグロビンA1c対策112g無料券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1点無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "12/22～28にR-1 The GOLD112g対象品購入。レシート引換券。",
+      "official_url": "https://www.ministop.co.jp/campaign/1get.html",
+      "evidence_quote": "明治 R-1ドリンク The GOLD レギュラーまたは低糖 低カロリー(各112g)いずれか1本購入で、明治 ヘモグロビンA1c対策ドリンク(112g)無料引換券プレゼント！",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026/12/22(火)~\n2026/12/28(月)\n引換期間\n2026/12/22(火)~\n2027/1/4(月)\n対象商品詳細はこちら\n【対象商品】\n明治\nR-1ドリンク The GOLD\n・レギュラー\n・低糖 低カロリー(各112g)\n※いずれか1つ\n【引換対象商品】\n明治\nヘモグロビンA1c対策ドリンク(112g)\n※引換対象の商品1本につき、無料引換券1枚が使用できます。\n森永製菓 大粒ラムネRefresh＜レモンライム味＞(28g)1個購入で、森永製菓 対象の「大粒ラムネ」シリーズ商品無料引換券プレ"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ミニストップ 大粒ラムネ各対象種無料券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1点無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-29T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "12/22～28に大粒ラムネRefreshレモンライム28g購入。対象3種いずれか。",
+      "official_url": "https://www.ministop.co.jp/campaign/1get.html",
+      "evidence_quote": "森永製菓 大粒ラムネRefresh＜レモンライム味＞(28g)1個購入で、森永製菓 対象の「大粒ラムネ」シリーズ商品無料引換券プレゼント！",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026/12/22(火)~\n2026/12/28(月)\n引換期間\n2026/12/22(火)~\n2027/1/4(月)\n対象商品詳細はこちら\n【対象商品】\n明治\nR-1ドリンク The GOLD\n・レギュラー\n・低糖 低カロリー(各112g)\n※いずれか1つ\n【引換対象商品】\n明治\nヘモグロビンA1c対策ドリンク(112g)\n※引換対象の商品1本につき、無料引換券1枚が使用できます。\n森永製菓 大粒ラムネRefresh＜レモンライム味＞(28g)1個購入で、森永製菓 対象の「大粒ラムネ」シリーズ商品無料引換券プレ"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ミニストップ 特水または冬みかん600ml無料券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1点無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2026-12-28T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "発券終了。GREEN DA・KA・RA600ml購入時の券が必要。",
+      "official_url": "https://www.ministop.co.jp/campaign/1get.html",
+      "evidence_quote": "サントリー GREEN DA・KA・RA(600ml)1本購入で、サントリー 特水またはGREEN DA・KA・RA 限定冬みかん味(各600ml)無料引換券プレゼント！",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026/12/22(火)~\n2026/12/28(月)\n引換期間\n2026/12/22(火)~\n2027/1/4(月)\n対象商品詳細はこちら\n【対象商品】\n明治\nR-1ドリンク The GOLD\n・レギュラー\n・低糖 低カロリー(各112g)\n※いずれか1つ\n【引換対象商品】\n明治\nヘモグロビンA1c対策ドリンク(112g)\n※引換対象の商品1本につき、無料引換券1枚が使用できます。\n森永製菓 大粒ラムネRefresh＜レモンライム味＞(28g)1個購入で、森永製菓 対象の「大粒ラムネ」シリーズ商品無料引換券プレ"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ミニストップ コロロ48g対象2種無料券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1点無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2026-12-28T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "発券終了。対象コロロ48g購入時の券。いずれか1個。",
+      "official_url": "https://www.ministop.co.jp/campaign/1get.html",
+      "evidence_quote": "UHA味覚糖 コロロ シャインマスカットまたは巨峰(各48g)いずれか1個購入で、UHA味覚糖 コロロ シャインマスカットまたは巨峰(各48g)無料引換券プレゼント！",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026/12/22(火)~\n2026/12/28(月)\n引換期間\n2026/12/22(火)~\n2027/1/4(月)\n対象商品詳細はこちら\n【対象商品】\n明治\nR-1ドリンク The GOLD\n・レギュラー\n・低糖 低カロリー(各112g)\n※いずれか1つ\n【引換対象商品】\n明治\nヘモグロビンA1c対策ドリンク(112g)\n※引換対象の商品1本につき、無料引換券1枚が使用できます。\n森永製菓 大粒ラムネRefresh＜レモンライム味＞(28g)1個購入で、森永製菓 対象の「大粒ラムネ」シリーズ商品無料引換券プレ"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ミニストップ R-1ヨーグルト112g無料券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1点無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2026-12-28T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "発券終了。対象R-1 The GREEK112g購入時の券が必要。",
+      "official_url": "https://www.ministop.co.jp/campaign/1get.html",
+      "evidence_quote": "明治 R-1 The GREEK 加糖プレーンまたはブルーベリーミックス(各112g)いずれか1個購入で、明治 R-1ヨーグルト(112g)無料引換券プレゼント！",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026/12/22(火)~\n2026/12/28(月)\n引換期間\n2026/12/22(火)~\n2027/1/4(月)\n対象商品詳細はこちら\n【対象商品】\n明治\nR-1ドリンク The GOLD\n・レギュラー\n・低糖 低カロリー(各112g)\n※いずれか1つ\n【引換対象商品】\n明治\nヘモグロビンA1c対策ドリンク(112g)\n※引換対象の商品1本につき、無料引換券1枚が使用できます。\n森永製菓 大粒ラムネRefresh＜レモンライム味＞(28g)1個購入で、森永製菓 対象の「大粒ラムネ」シリーズ商品無料引換券プレ"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ミニストップ ウィルキンソンエクストラ490ml無料券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1点無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "発券終了。対象ウィルキンソン500ml購入時の券が必要。",
+      "official_url": "https://www.ministop.co.jp/campaign/1get.html",
+      "evidence_quote": "アサヒ飲料 ウィルキンソンタンサン クラフトグレープまたはオレンジ&カシス(各500ml)いずれか1本購入で、アサヒ飲料 ウィルキンソンタンサン エクストラ(490ml)無料引換券プレゼント！",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026/12/22(火)~\n2026/12/28(月)\n引換期間\n2026/12/22(火)~\n2027/1/4(月)\n対象商品詳細はこちら\n【対象商品】\n明治\nR-1ドリンク The GOLD\n・レギュラー\n・低糖 低カロリー(各112g)\n※いずれか1つ\n【引換対象商品】\n明治\nヘモグロビンA1c対策ドリンク(112g)\n※引換対象の商品1本につき、無料引換券1枚が使用できます。\n森永製菓 大粒ラムネRefresh＜レモンライム味＞(28g)1個購入で、森永製菓 対象の「大粒ラムネ」シリーズ商品無料引換券プレ"
+    }
+  ]
+}

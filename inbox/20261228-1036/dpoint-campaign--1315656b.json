@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "すき家 来店回数でdポイント最大15倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "来店回数に応じ最大15倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "sukiya"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-04-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:00+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "dポイントカード提示・利用登録。税込200円以上。来店は1日1回、毎月リセット。宅配除外。",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_7/zensho_260401_7301/index.html",
+      "evidence_quote": "1ヶ月の間に、すき家に来店すればするほど、ポイントの倍率がアップ！",
+      "entry_evidence_quote": "※エントリーは不要です。",
+      "confidence": "confirmed",
+      "period_evidence_quote": "毎月1日 0:00～末日 23:59\n※本キャンペーンは2026年4月1日（水）0:00より開始し、2026年12月31日（木）23:59で終了いたします。\n【対象店舗】\nすき家のdポイント取扱い店舗\n※営業日・営業時間は予告なく変更になる場合がございますので、\nすき家の店舗検索ページ\nでご確認をお願いいたします。\n【キャンペーン内容】\n毎月1日 0:00から末日 23:59までの期間における対象店舗への来店回数に応じて、以下のとおりdポイントの進呈倍率がアップします。\n・1回来店で1倍（通常ポイント1倍）\n・2回"
+    }
+  ]
+}

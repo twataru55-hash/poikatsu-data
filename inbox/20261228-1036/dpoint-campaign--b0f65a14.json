@@ -1,0 +1,38 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "イオンシネマ dポイント抽選最大10000pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で最大10000ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-11T00:00:00+09:00",
+        "end": "2027-01-28T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://ent.campaign.docomo.ne.jp/?campaignId=054e1c6abc8275b3cbe597c206e911f1f2353138dfe321266f52c425d4276c71"
+      },
+      "conditions": "イオンシネマ対象売場限定。dポイントカード提示・利用登録、累計10pt以上獲得。飲食注文で確率優遇。",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_7/aeoncinema_261211_7984/index.html",
+      "evidence_quote": "1等10,000ポイント（50名） 2等1,000ポイント（1,000名） 3等100ポイント（15,000名）",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed",
+      "period_evidence_quote": "2026年12月11日（金）～2027年1月28日（木）\n【キャンペーン概要】\n期間中にキャンペーンサイトからエントリーの上イオンシネマの対象店舗でお会計の際にdポイントカードを提示し、合計10ポイント以上ためた方のなかから、抽選で50名さまに最大10,000ポイント進呈します。\nさらに劇場飲食売店内でモバイルオーダーをすると当選確率100倍となります。\n＜当選ポイント・当選者数内訳＞\n1等10,000ポイント：50名さま\n2等1,000ポイント：1,000名さま\n3等100ポイント：15,000名さま\n【対象条件"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "ウィスパー 楽天ポイント最大30％還元",
+      "benefit": {
+        "rate_max": 30,
+        "rate_text": "対象商品最大30％還元",
+        "cap_per_use": null,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "tsuruha",
+          "seiyu-livin",
+          "drug-yutaka",
+          "musashi",
+          "vivahome"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pp/mtu/pg/whisper/20261101"
+      },
+      "conditions": "対象店で楽天ポイントカード提示・利用登録。税込500円以上10％、2000円以上30％。メルマガ購読。",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/mtu/pg-20261101/whisper/",
+      "evidence_quote": "キャンペーン期間中にエントリーのうえ期間中合計500円（税込）以上購入すると楽天ポイントを最大10％還元、期間中合計2,000円（税込）以上購入すると楽天ポイントを最大30％還元",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026年11月1日（日）0:00～2026年12月31日（木）23:59\nエントリー期間\n2026年10月26日（月）10:00～2026年12月31日（木）23:59\n特典\nキャンペーン期間中にエントリーのうえ期間中合計500円（税込）以上購入すると楽天ポイントを最大10％還元、期間中合計2,000円（税込）以上購入すると楽天ポイントを最大30％還元\n値引きやクーポン、各店舗で使えるポイントをご利用の際に、店舗によって楽天ポイント進呈の対象となる金額が、各種ご利用前・ご利用後で異なります。本ページ内の\n適用条件"
+    }
+  ]
+}

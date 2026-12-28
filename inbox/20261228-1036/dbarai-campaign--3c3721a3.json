@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "d-barai"
+      ],
+      "title": "ジョイフル本田 毎月d払い5倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント5倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "joyfulhonda-group"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2022-07-15T00:00:00+09:00",
+        "end": null
+      },
+      "entry": {
+        "required": true,
+        "url": "https://ent.campaign.docomo.ne.jp/?campaignId=CPM27113"
+      },
+      "conditions": "毎月エントリー・税込5000円以上コード決済。対象店限定、リフォーム除外。月上限1000pt。",
+      "official_url": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/dpay_joyfulhonda_250401_6223/index.html",
+      "evidence_quote": "毎月5,000円（税込）以上のd払いでポイント5倍進呈",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "毎月1日0：00～末日23：59\n※毎月エントリーが必要となります。\n■キャンペーン期間\n2022年7月15日（金）0：00～終了未定\n■キャンペーン内容\n期間中にキャンペーンサイトからエントリー（※1）いただき、両社が運営する対象店舗にて、d払い（コード決済）（※2）でキャンペーン期間中に合計5,000円（税込）以上をお買物いただいたお客さまに、通常の還元ポイント（200円（税込）につき1ポイント）に加えて4倍分（※3）のdポイント（期間・用途限定）をキャンペーンポイントとして進呈します。\n※1 エントリーとご購"
+    }
+  ]
+}

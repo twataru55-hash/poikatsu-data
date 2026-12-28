@@ -1,0 +1,184 @@
+{
+  "campaigns": [
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "waon-point"
+      ],
+      "title": "ウエルシア ヨーグルト10スタンプ100pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10スタンプで100ポイント",
+        "cap_per_use": null,
+        "cap_total": 750,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "welcia-group"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-07T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "対象ヨーグルト購入。エントリーアプリ登録カード提示。他社アプリ不可、ウエルシアプラス等除外。応募2/28まで。",
+      "official_url": "https://m.e-welcia.com/drug/202612_meiji_st",
+      "evidence_quote": "10スタンプ：100ポイント もれなくもらえる",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026/12/7-2027/1/31\n景品応募期間\n2026/12/7-2027/2/28\nスタンプ条件\n対象期間中に、お会計時にエントリーしたウエルシアグループのアプリ「WAON POINTバーコード」画面もしくはウエルシアグループのアプリにご登録のイオンマークのついたクレジットカードまたはWAON POINTカードをご提示し、対象の商品をご購入いただくとスタンプが貯まります。\nコクミンアプリやiAEONなど他のアプリの「WAON POINTバーコード」を提示された場合、スタンプは進呈されませんのでご注意くださ"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "waon-point"
+      ],
+      "title": "ウエルシア ヨーグルト20スタンプ250pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "20スタンプで250ポイント",
+        "cap_per_use": null,
+        "cap_total": 750,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "welcia-group"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-07T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "対象ヨーグルト購入。エントリーアプリ登録カード提示。他社アプリ不可、ウエルシアプラス等除外。応募2/28まで。",
+      "official_url": "https://m.e-welcia.com/drug/202612_meiji_st",
+      "evidence_quote": "20スタンプ：250ポイント もれなくもらえる",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026/12/7-2027/1/31\n景品応募期間\n2026/12/7-2027/2/28\nスタンプ条件\n対象期間中に、お会計時にエントリーしたウエルシアグループのアプリ「WAON POINTバーコード」画面もしくはウエルシアグループのアプリにご登録のイオンマークのついたクレジットカードまたはWAON POINTカードをご提示し、対象の商品をご購入いただくとスタンプが貯まります。\nコクミンアプリやiAEONなど他のアプリの「WAON POINTバーコード」を提示された場合、スタンプは進呈されませんのでご注意くださ"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "waon-point"
+      ],
+      "title": "ウエルシア ヨーグルト30スタンプ500pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30スタンプで500ポイント",
+        "cap_per_use": null,
+        "cap_total": 750,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "welcia-group"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-07T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "対象ヨーグルト購入。エントリーアプリ登録カード提示。他社アプリ不可、ウエルシアプラス等除外。応募2/28まで。",
+      "official_url": "https://m.e-welcia.com/drug/202612_meiji_st",
+      "evidence_quote": "30スタンプ：500ポイント もれなくもらえる",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026/12/7-2027/1/31\n景品応募期間\n2026/12/7-2027/2/28\nスタンプ条件\n対象期間中に、お会計時にエントリーしたウエルシアグループのアプリ「WAON POINTバーコード」画面もしくはウエルシアグループのアプリにご登録のイオンマークのついたクレジットカードまたはWAON POINTカードをご提示し、対象の商品をご購入いただくとスタンプが貯まります。\nコクミンアプリやiAEONなど他のアプリの「WAON POINTバーコード」を提示された場合、スタンプは進呈されませんのでご注意くださ"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "waon-point"
+      ],
+      "title": "ウエルシア ヨーグルト40スタンプ750pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "40スタンプで750ポイント",
+        "cap_per_use": null,
+        "cap_total": 750,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "welcia-group"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-07T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "対象ヨーグルト購入。エントリーアプリ登録カード提示。他社アプリ不可、ウエルシアプラス等除外。応募2/28まで。",
+      "official_url": "https://m.e-welcia.com/drug/202612_meiji_st",
+      "evidence_quote": "40スタンプ：750ポイント もれなくもらえる",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026/12/7-2027/1/31\n景品応募期間\n2026/12/7-2027/2/28\nスタンプ条件\n対象期間中に、お会計時にエントリーしたウエルシアグループのアプリ「WAON POINTバーコード」画面もしくはウエルシアグループのアプリにご登録のイオンマークのついたクレジットカードまたはWAON POINTカードをご提示し、対象の商品をご購入いただくとスタンプが貯まります。\nコクミンアプリやiAEONなど他のアプリの「WAON POINTバーコード」を提示された場合、スタンプは進呈されませんのでご注意くださ"
+    },
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "waon-point"
+      ],
+      "title": "ウエルシア ヨーグルト40スタンプWチャンス",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選100名に1000ポイント",
+        "cap_per_use": null,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "welcia-group"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-07T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "40スタンプ以上。エントリーアプリ登録カード提示。他社アプリ不可、ウエルシアプラス等除外。",
+      "official_url": "https://m.e-welcia.com/drug/202612_meiji_st",
+      "evidence_quote": "スタンプ40個以上貯まった方に抽選で100名様に1,000ポイント当たる",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026/12/7-2027/1/31\n景品応募期間\n2026/12/7-2027/2/28\nスタンプ条件\n対象期間中に、お会計時にエントリーしたウエルシアグループのアプリ「WAON POINTバーコード」画面もしくはウエルシアグループのアプリにご登録のイオンマークのついたクレジットカードまたはWAON POINTカードをご提示し、対象の商品をご購入いただくとスタンプが貯まります。\nコクミンアプリやiAEONなど他のアプリの「WAON POINTバーコード」を提示された場合、スタンプは進呈されませんのでご注意くださ"
+    }
+  ]
+}

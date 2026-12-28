@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "brand_ids": [
+        "rakuten-pay"
+      ],
+      "title": "富山県対象店舗 楽天ペイ最大10％還元",
+      "benefit": {
+        "rate_max": 10,
+        "rate_text": "最大10％、モバイル契約者追加10％",
+        "cap_per_use": null,
+        "cap_total": 1500,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "16"
+        ],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-10-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:00+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "富山県対象店のコードQR・セルフ払い。12/31指定プラン契約者は追加10％。共通上限1500pt。",
+      "official_url": "https://pay.rakuten.co.jp/campaign/2026/1001-toyama/",
+      "evidence_quote": "楽天ポイントを期間中のお支払い合計金額に対して最大10％分進呈",
+      "entry_evidence_quote": "エントリー不要",
+      "confidence": "confirmed",
+      "period_evidence_quote": "2026年10月1日（木）0:00～2026年12月31日（木）23:59\n特典\n【楽天ペイ利用特典】\n楽天ポイントを期間中のお支払い合計金額に対して最大10％分進呈\n【楽天モバイルご契約者限定特典】\n楽天ポイントを期間中のお支払い合計金額に対してさらに最大＋10％分進呈\nポイントは2027年5月31日（月）までご利用いただける期間限定ポイントにて進呈します。\nお一人さまあたりの特典ポイントの上限は1,500ポイントです。\n特典ポイントは小数点以下を切り捨てにて進呈いたします。\n楽天モバイルご契約者限定特典の適用に"
+    }
+  ]
+}
