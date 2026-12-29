@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "waon"
+      ],
+      "title": "JMB WAON 冬のマイルチャレンジ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で最大10,000マイル",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-21T00:00:00+09:00",
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "要マイル→WAON交換3000マイル以上・各種JMB WAON電子マネー払い合計1万円以上",
+      "official_url": "https://www.waon.net/campaign/2612_jmbwaoncp/",
+      "evidence_quote": "期間中、マイル⇒WAONへの交換（3,000マイル以上）\n& 各種JMB WAONで10,000円（税込）以上\nご利用いただいた方の中から\n1等 抽選で100名さまに10,000マイル、2等 抽選で2,600名さまに1,000マイル プレゼント！",
+      "period_evidence_quote": "2026年12月21日(月)～2027年2月28日(日)の期間です。",
+      "entry_evidence_quote": "自動エントリーのため、応募は不要です。是非この機会にキャンペーンにご参加ください。",
+      "confidence": "confirmed"
+    }
+  ]
+}

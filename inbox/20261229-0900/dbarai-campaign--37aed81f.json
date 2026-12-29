@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "d-barai",
+        "dpoint"
+      ],
+      "title": "モユク サッポロ×d払いキャンペーン",
+      "benefit": {
+        "rate_max": 100,
+        "rate_text": "抽選で最大100%還元",
+        "cap_per_use": 30000,
+        "cap_total": 30000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "モユク サッポロ対象店舗限定・d払い(コード決済)対象支払方法のみ・一部対象外",
+      "official_url": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/dpay_moyuk_261201_7970/index.html",
+      "evidence_quote": "1等：決済金額の100％還元\n2等：決済金額の50％還元\n3等：決済金額の10％還元\n4等：決済金額の1％還元\n※1回あたりの上限：30,000ポイント\n※期間中上限：30,000ポイント",
+      "period_evidence_quote": "【キャンペーン期間】\n2026年12月1日（火）午前0：00～2026年12月31日（木）午後11：59",
+      "entry_evidence_quote": "エントリー不要！抽選でもれなく当たる！",
+      "confidence": "unconfirmed"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "aeon-pay",
+        "waon-point"
+      ],
+      "title": "ミニストップ 毎週金土日AEON Payコード決済で10倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "WAON POINT基本の10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "毎週金土日・店頭AEON Payコード決済(WAONタッチ除外)・MINISOF等対象外",
+      "official_url": "https://www.ministop.co.jp/campaign/2504aeonpay-cp.html",
+      "evidence_quote": "ミニストップ対象店舗にて、毎週、金・土・日曜日はAEON Payのコード決済ご利用でWAON POINTを基本の10倍進呈いたします",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": "※ご応募は不要です。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "aeon-pay",
+        "waon-point"
+      ],
+      "title": "ミニストップ モバイルオーダー金土日AEON Payで20倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "WAON POINT基本の20倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "毎週金土日・モバイルオーダー(WEB/アプリ)AEON Payコード決済限定・一部店舗対象外",
+      "official_url": "https://www.ministop.co.jp/campaign/2504aeonpay-cp.html",
+      "evidence_quote": "ミニストップのモバイルオーダー(WEB版・アプリ版)にて毎週、金・土・日曜日はAEON Payのコード決済ご利用でWAON POINTを基本の20倍進呈いたします",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": "※ご応募は不要です。",
+      "confidence": "confirmed"
+    }
+  ]
+}

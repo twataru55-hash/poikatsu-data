@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "d-barai"
+      ],
+      "title": "よみうりランド限定 d払い最大100%還元キャンペーン",
+      "benefit": {
+        "rate_max": 100,
+        "rate_text": "抽選で最大100%還元+Wチャンス",
+        "cap_per_use": 30000,
+        "cap_total": 30000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-05T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "よみうりランド対象店舗限定・d払い(コード決済)対象支払方法のみ・累計3千円以上でWチャンス",
+      "official_url": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/dpay_yomiuriland_261205_7964/index.html",
+      "evidence_quote": "キャンペーン期間中に、対象店舗にて「d払い」でお支払いされたお客さまに対して、抽選でdポイント（期間・用途限定）を最大100％還元いたします。\n還元率は以下のいずれかとなります。 1等賞 100％ 2等賞 50％ 3等賞 10％ 4等賞 0.5％",
+      "period_evidence_quote": "■キャンペーン期間\n2026年12月5日（土）～ 2027年1月11日（月）",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}

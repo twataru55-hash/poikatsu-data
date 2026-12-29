@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "紀の川市内商工会デジタル商品券事業（紀の川市）",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "5,000円で6,500円分（販売終了）",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "30"
+        ],
+        "municipality": "紀の川市"
+      },
+      "period": {
+        "start": null,
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "販売上限到達で終了済・利用12/31迄・要PayPay本人確認・一部店舗除外",
+      "official_url": "https://paypay.ne.jp/event/wakayama-kinokawa-city-gift-vouchers-20260701/",
+      "evidence_quote": "1口6,500円分のPayPay商品券が5,000円で購入できます。おひとり様10口まで。",
+      "period_evidence_quote": "2次販売（販売終了）\n販売期間：\n2026年10月9日（金）10:00〜2026年12月28日（月）\n利用期間：\n購入後〜2026年12月31日（木）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

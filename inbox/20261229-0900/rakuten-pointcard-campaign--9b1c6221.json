@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "【N organic】対象店舗で楽天ポイント最大20%還元",
+      "benefit": {
+        "rate_max": 20,
+        "rate_text": "最大20%楽天ポイント還元",
+        "cap_per_use": null,
+        "cap_total": 6000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pp/mtu/2026/1201/sirok?ekey=mp_on",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "conditions": "サンドラッグ・ドラッグトップス限定・要エントリ・楽天ポイントカード(アプリ含む)提示・税込4千円以上・調剤除外",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/mtu/sirok-20261201/",
+      "evidence_quote": "【N organic】対象店舗で楽天ポイントカードを提示してN organicの対象商品を期間中合計4,000円（税込）以上購入すると楽天ポイント最大20％還元※対象商品の一例です。※店舗により取り扱いがない場合があります。",
+      "period_evidence_quote": "〈キャンペーン期間〉\n2026/12/1(火)0:00～12/31(木)23:59",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}

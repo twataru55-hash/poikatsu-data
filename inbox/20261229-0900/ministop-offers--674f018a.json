@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "【ミニストップアプリ会員限定】スタンプキャンペーン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "達成回数ごとにおトクなクーポン",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ミニストップアプリ会員バーコードスキャン・1日1個(上限15個)・クーポン利用1/10迄・一部対象外商品あり",
+      "official_url": "https://www.ministop.co.jp/campaign/post_313.html",
+      "evidence_quote": "ミニストップアプリ会員バーコードをスキャンのうえ、1会計100円(税込)お買い上げごとに1日1スタンプを進呈いたします。\n達成回数ごとにおトクなクーポンをプレゼント！",
+      "period_evidence_quote": "＜キャンペーン期間＞\n2026年12月1日(火)～2026年12月31日(木)\n進呈クーポン利用期限は2027年1月10日(日)まで",
+      "entry_evidence_quote": "ミニストップアプリ会員バーコードをスキャンのうえ、1会計100円(税込)お買い上げごとに1日1スタンプを進呈いたします。",
+      "confidence": "confirmed"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "ビバホーム・ムサシ等 抽選で1,000名に楽天ポイント500pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で500ポイント",
+        "cap_per_use": null,
+        "cap_total": 500,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "vivahome",
+          "musashi",
+          "nicopet"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pp/arclands/20261201?ekey=mp_on",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "conditions": "要エントリー・楽天ポイントカード(アプリ含む)提示で税抜2,000円以上・他系列店も対象",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/arclands/20261201/",
+      "evidence_quote": "【ビバホーム ホームセンタームサシ】ACPOポイントと楽天ポイントが両方使える！貯まる！ 対象店舗にて楽天ポイントカードを提示して1回あたり2,000円（税抜）以上お会計で抽選で1,000名さまに楽天ポイント500ポイントが当たる！",
+      "period_evidence_quote": "2026年12月1日（火）0:00〜2026年12月31日（木）23:59\nエントリー期間\n2026年11月30日（月）0:00〜2026年12月31日（木）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

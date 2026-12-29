@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "メガネのヨネザワ 毎月第2金曜日コンタクトの日dポイント5倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント5倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "yonezawa"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "毎月第2金曜日のみ。dポイントカード等提示、店頭でコンタクト購入、利用者情報登録要。モバイル一部対象外",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_7/yonezawa_250801_6584/index.html",
+      "evidence_quote": "キャンペーン期間中の第2金曜日に、対象店舗でお会計の際にレジにてdポイントカード／dカード／dカード GOLD U／dカード GOLD／dカード PLATINUM／dカード プリペイド（以下「dポイントカード」といいます）をご提示いただき、コンタクトをご購入（店頭支払い）いただいた方に、dポイントを5倍進呈します。",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": "キャンペーン期間中の第2金曜日に、対象店舗でお会計の際にレジにてdポイントカード／dカード／dカード GOLD U／dカード GOLD／dカード PLATINUM／dカード プリペイド（以下「dポイントカード」といいます）をご提示いただき、コンタクトをご購入（店頭支払い）いただいた方に、dポイントを5倍進呈します。",
+      "confidence": "confirmed"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "au-pay",
+        "ponta"
+      ],
+      "title": "au PAY 超チャンス！キャンペーン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で最大100,000Pontaポイント",
+        "cap_per_use": null,
+        "cap_total": 100000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-16T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://camp.auone.jp/campaign/b6809f07dab328b961196aeb",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "conditions": "要エントリー・コード支払いとネット支払い/auかんたん決済両方利用で合計1万円以上",
+      "official_url": "https://camp.auone.jp/campaign/b6809f07dab328b961196aeb",
+      "evidence_quote": "キャンペーン期間中に画面下部のエントリーボタンからエントリーし、①au PAY（コード支払い）と②au PAY（ネット支払い）or au PAY（auかんたん決済）の①②両方利用、且両決済合計10,000円（税込）以上ご利用いただいたお客さまの中から、抽選で最大全額相当のPontaポイントを還元いたします。",
+      "period_evidence_quote": "キャンペーン対象期間\n2026年11月16日(月) 0:00 ～ 2026年12月31日(木) 23:59まで",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

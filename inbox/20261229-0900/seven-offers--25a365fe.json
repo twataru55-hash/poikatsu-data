@@ -1,0 +1,109 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "マウントレーニア・リプトン40円引きおかわりクーポン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品40円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2026-12-29T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/22終了・利用12/29迄・沖縄県除く全国・1本につき1枚使用可",
+      "official_url": "https://www.sej.co.jp/cmp/okwr.html",
+      "evidence_quote": "対象のマウントレーニア・リプトンを\n1本買うたびに、\n次回使える対象の\nマウントレーニア・リプトン\n40円引き\nレシートクーポンが\n1枚もらえます。",
+      "period_evidence_quote": "クーポン発券期間\n12月16日（水）～\n12月22日（火）\n終了しました。\nクーポン利用期間\n12月16日（水）～\n12月29日（火）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ユンケル ローヤルF3 500円引きおかわりクーポン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品500円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-10T00:00:00+09:00",
+        "end": "2027-01-20T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券〜1/13(購入毎発券)・利用〜1/20・7NOW等一部対象外",
+      "official_url": "https://www.sej.co.jp/cmp/okwr.html",
+      "evidence_quote": "対象のユンケルを\n1本買うたびに、\n次回使える対象のユンケル\n500円引き\nレシートクーポンが1枚もらえます。",
+      "period_evidence_quote": "クーポン発券期間\n2026年12月10日（木）～\n2027年1月13日（水）\nクーポン利用期間\n2026年12月10日（木）～\n2027年1月20日（水）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "リポビタンシリーズ20%引きおかわりクーポン",
+      "benefit": {
+        "rate_max": 20,
+        "rate_text": "対象商品20%引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-19T00:00:00+09:00",
+        "end": "2026-12-30T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/23終了・利用12/30迄・7NOW等一部対象外",
+      "official_url": "https://www.sej.co.jp/cmp/okwr.html",
+      "evidence_quote": "対象のリポビタンシリーズを\n1本買うたびに、\n次回使える対象のリポビタン\n20%引き\nレシートクーポンが1枚もらえます。",
+      "period_evidence_quote": "クーポン発券期間\n11月19日（木）～\n12月23日（水）\n終了しました。\nクーポン利用期間\n11月19日（木）～\n12月30日（水）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

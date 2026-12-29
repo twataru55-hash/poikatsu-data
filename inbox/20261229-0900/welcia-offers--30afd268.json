@@ -1,0 +1,44 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "waon-point"
+      ],
+      "title": "ヘアカラーポイントくじ（ウエルシアグループ）",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で50〜30,000 WAON POINT",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "welcia-group"
+        ],
+        "excluded_store_ids": [
+          "welpark"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-02T00:00:00+09:00",
+        "end": "2027-01-03T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "アプリWAON POINTバーコード等提示・3〜5等は当日対象品税込300円以上購入要・ウェルパーク等対象外",
+      "official_url": "https://m.e-welcia.com/drug/202611hair-color_point_kj",
+      "evidence_quote": "3等以降の当選ポイントを受け取るには、ウエルシアグループの店舗で当選日中に対象商品300円(税込)以上のご購入が必要です。\nご購入の際はウエルシアグループアプリのWAON POINTバーコード、もしくはアプリにご登録のWAON POINTカードやイオンマークのカードをご提示ください。",
+      "period_evidence_quote": "くじ引き期間：2026年11月02日(月)0時00分 ～  2027年01月03日(日)23時59分\n購買対象期間：2026年11月02日(月)0時00分 ～  2027年01月03日(日)23時59分",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

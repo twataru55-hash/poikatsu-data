@@ -1,0 +1,44 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "waon-point"
+      ],
+      "title": "ニベアメン・8×4メン スタンプラリー",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "2スタンプ200pt/4スタンプ600pt等",
+        "cap_per_use": null,
+        "cap_total": 2400,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "welcia-group"
+        ],
+        "excluded_store_ids": [
+          "welpark"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-02T00:00:00+09:00",
+        "end": "2027-01-03T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://m.e-welcia.com/drug/202611_kao_st",
+        "end": "2027-01-03T23:59:59+09:00"
+      },
+      "conditions": "要エントリ・アプリWAON POINTバーコード等提示・税込700円毎・ウェルパーク等対象外",
+      "official_url": "https://m.e-welcia.com/drug/202611_kao_st",
+      "evidence_quote": "2スタンプ：200ポイントもれなくもらえる\n4スタンプ：600ポイントもれなくもらえる\n期間中、複数回ご応募されても合計2,400ポイントを上限にポイントを進呈いたします。(Wチャンス賞は除く)",
+      "period_evidence_quote": "対象期間\n2026/11/2-2027/1/3\n景品応募期間\n2026/11/2-2027/1/31",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

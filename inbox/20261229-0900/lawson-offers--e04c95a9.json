@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "飲料1本もらえるキャンペーン（三ツ矢 冬の贅沢スイート）",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象飲料1本無料引換券",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/15〜12/21(終了)・お持ち帰り限定・ローソンストア100/Lミニマート/スマホレジ除外",
+      "official_url": "https://www.lawson.co.jp/recommend/sale/detail/1535451_3677.html",
+      "evidence_quote": "●下記対象商品を購入すると、無料クーポンがレシートについてきます。\nレシート無料券　発券期間　12/15(火)〜12/21(月)",
+      "period_evidence_quote": "●引換券対象商品\nレシート無料券　引換期間　12/22(火)〜2027/1/4(月)\nアサヒ　三ツ矢　冬の贅沢スイート　500ml",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

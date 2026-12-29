@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "トクニナルド パーティーセット（￥500おトク）",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "￥500おトク",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "mcdonalds"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "空港・SA・遊園地等一部店舗およびデリバリー対象外・セットA/Bが対象",
+      "official_url": "https://www.mcdonalds.co.jp/campaign/winter-nuggets/",
+      "evidence_quote": "今だけ￥500おトク！12/16(水)から12/31(木)まで「トクニナルド パーティーセット」シリーズが期間限定で登場！",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

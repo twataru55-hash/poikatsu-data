@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "にしわきPayプレミアム2026（兵庫県西脇市）",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "5,000円で7,500円分（1人4口まで）",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "28"
+        ],
+        "municipality": "西脇市"
+      },
+      "period": {
+        "start": null,
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://nishiwaki-premium-2026.com",
+        "end": "2026-06-30T19:00:00+09:00"
+      },
+      "conditions": "西脇市在住者限定・要事前申込(終了)・購入9/30迄・一部店舗除外",
+      "official_url": "https://paypay.ne.jp/event/hyogo-nishiwaki-city-gift-vouchers-20260601/",
+      "evidence_quote": "申し込みのうえ商品券コードを取得した兵庫県西脇市にお住まいの方は、PayPayアプリから2,500円分のプレミアムが付いた7,500円分のにしわきPayプレミアム2026（PayPay商品券）を5,000円で購入可能となります。",
+      "period_evidence_quote": "申込期間：\n2026年6月1日（月）9:00〜6月30日（火）19:00\n申込開始時間は変更になる可能性があります。\n当選発表：\n2026年7月21日（火）を予定\n2026年7月21日（火）以降、順次申し込みされた方へメールで通知\n購入期間：\n当選発表後〜2026年9月30日（水）23:59\n利用期間：\n購入後〜2026年12月31日（木）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

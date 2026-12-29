@@ -1,0 +1,154 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "セブンカフェスムージー半額クーポン（12月対象）",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品半額",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-09T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "12/1〜1/3に連携PayPayで税込700円以上購入で発券(1回迄)・冷蔵対象外",
+      "official_url": "https://paypay.ne.jp/event/seven-eleven-20261101/",
+      "evidence_quote": "12月の対象商品。セブンカフェスムージーいずれか1杯が半額。クーポン利用対象はセブンカフェスムージー各種。店内の専用マシンで作るセブンカフェスムージーが対象。冷蔵のスムージーは対象外。セブン-イレブンアプリに連携したPayPayで一度に税抜636円または税込700円以上お支払いするともらえるクーポン。12/1〜1/3に条件達成した方が対象。利用期限は2027/1/9（土）",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "セブンプレミアム焼き菓子半額クーポン（1月対象）",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品半額",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-04T00:00:00+09:00",
+        "end": "2027-02-06T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "1/4〜1/31に連携PayPayで税込700円以上購入で発券(1回迄)・一部対象外",
+      "official_url": "https://paypay.ne.jp/event/seven-eleven-20261101/",
+      "evidence_quote": "セブンプレミアム焼き菓子いずれか1個が半額。クーポン利用対象はセブンプレミアム焼き菓子各種。「お店で焼いたチョコクッキー」などセブンカフェベーカリー焼き菓子は対象外。冷蔵ケースで販売されているスイーツは対象外。セブン-イレブンアプリに連携したPayPayで一度に税抜636円または税込700円以上お支払いするともらえるクーポン。1/4〜1/31に条件達成した方が対象。利用期限は2027/2/6（土）",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "paypay",
+        "paypay-point"
+      ],
+      "title": "13週連続！PayPayおにぎり祭（最大5%クーポン）",
+      "benefit": {
+        "rate_max": 5,
+        "rate_text": "最大5%PayPayポイント還元クーポン",
+        "cap_per_use": 50,
+        "cap_total": 50,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-02T00:00:00+09:00",
+        "end": "2027-03-07T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "税抜400円以下おにぎり・寿司をPayPay購入で後日クーポン付与・税込700円以上",
+      "official_url": "https://paypay.ne.jp/event/seven-eleven-20261101/",
+      "evidence_quote": "後日もらえる。セブン-イレブンで使えるクーポン。最大5％PayPayポイント戻ってくる。税込700円以上の支払いが対象。利用回数1回まで。上限50pt／回および期間",
+      "period_evidence_quote": "11/2〜11/8\n11/30〜12/13\n11/9〜11/15\n12/7〜12/20\n11/16〜11/22\n12/14〜12/27\n11/23〜11/29\n12/21〜1/3\n11/30〜12/6\n12/28〜1/10\n12/7〜12/13\n1/4〜1/17\n12/14〜12/20\n1/11〜1/24\n12/21〜12/27\n1/18〜1/31\n12/28〜1/3\n1/25〜2/7\n1/4〜1/10\n2/1〜2/14\n1/11〜1/17\n2/8〜2/21\n1/18〜1/24\n2/15〜2/28\n1/25〜1/31\n2/22〜3/7",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "paypay",
+        "paypay-point"
+      ],
+      "title": "セブン-イレブンPayPayクーポン（毎月最大3%）",
+      "benefit": {
+        "rate_max": 3,
+        "rate_text": "PayPayポイント最大3%戻ってくる",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-01T00:00:00+09:00",
+        "end": "2027-03-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "PayPayアプリまたは連携PayPay払い・事前にクーポン獲得が必要",
+      "official_url": "https://paypay.ne.jp/event/seven-eleven-20261101/",
+      "evidence_quote": "PayPayポイント最大3％戻ってくるクーポン。条件・上限あり",
+      "period_evidence_quote": "2026/11/1（日）〜2027/3/31（水）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

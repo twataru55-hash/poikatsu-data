@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "vpoint"
+      ],
+      "title": "Joshin 12月Vポイント山分けキャンペーン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "500万pt(+2回以上100万pt)山分け",
+        "cap_per_use": null,
+        "cap_total": 200,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "joshin"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "Tカード/モバイルVカード等＋ジョーシンカード提示・単品税別200円以上・webショップ除外",
+      "official_url": "https://cpn.tsite.jp/page/pg910038713005",
+      "evidence_quote": "上記①②をご提示いただいた方全員を対象に、500万ポイントを山分け進呈いたします。\nさらに、期間中に2回以上ご利用いただくと、追加で100万ポイント山分けキャンペーンの対象となります！",
+      "period_evidence_quote": "■キャンペーン対象日\n2026年12月1日（火）～12月31日（木）",
+      "entry_evidence_quote": "※本キャンペーンについてエントリーは不要です。",
+      "confidence": "confirmed"
+    }
+  ]
+}

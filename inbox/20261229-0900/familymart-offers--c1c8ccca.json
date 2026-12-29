@@ -1,0 +1,79 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "famipay"
+      ],
+      "title": "ファミマの無限クリーム80円引きファミペイクーポン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品80円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミペイ会員限定・毎日先着45,000枚・併用不可・一部店舗除外",
+      "official_url": "https://www.family.co.jp/campaign/spot/2612_famipay-game_coupon_cp.html",
+      "evidence_quote": "期間中、毎日先着45,000枚限定で、対象商品いずれか1点につかえる80円引きファミペイクーポンを全ファミペイ会員様へ配信します。",
+      "period_evidence_quote": "クーポン配信期間\n2026年12月26日（土）0:00～2027年1月11日（月）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "famipay",
+        "famima-point"
+      ],
+      "title": "ファミマルスイーツ チルドデザート最大100円引き抽選ゲーム",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で20〜100円割引券等",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "レシートQRをファミペイ読取で挑戦(1日1回)・ゲーム〜1/12・クーポン〜1/18・常温菓子除外",
+      "official_url": "https://www.family.co.jp/campaign/spot/2612_famipay-game_coupon_cp.html",
+      "evidence_quote": "ファミペイに「ギフトコード」を入力、もしくは「QRコード」を読み取ると、対象商品に使える最大100円引きファミペイクーポンがあたるゲームへの挑戦権がもらえます。\n※お会計時のファミペイアプリ提示有無、決済方法の指定はございません。",
+      "period_evidence_quote": "レシート発券期間／ゲーム挑戦権獲得期間\n2026年12月26日（土） 0:00 ～ 2027年1月11日（月） 23:59\nゲーム挑戦期間\n2026年12月26日（土） 0:00 ～ 2027年1月12日（火） 23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

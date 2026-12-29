@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "くらよしデジタル商品券（鳥取県倉吉市）",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "5,000円で6,000円分（販売終了）",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "31"
+        ],
+        "municipality": "倉吉市"
+      },
+      "period": {
+        "start": "2026-08-05T10:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "倉吉市在住12歳以上限定・販売上限到達で終了済・利用〜1/31・要PayPay本人確認・一部除外",
+      "official_url": "https://paypay.ne.jp/event/tottori-kurayoshi-city-gift-vouchers-20260805/",
+      "evidence_quote": "1口6,000円分のPayPay商品券が5,000円で購入できます。おひとり様10口まで。",
+      "period_evidence_quote": "第6弾\n販売期間：\n2026年8月5日（水）10:00〜2027年1月31日（日）23:59\n販売口数上限につき販売は終了しました\n利用期間：\n2026年8月5日（水）10:00〜2027年1月31日（日）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}
