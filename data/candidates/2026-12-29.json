@@ -1,0 +1,321 @@
+[
+  {
+    "id": "cp-b0a8a8d71b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "dpoint-campaign",
+    "title": "メガネのヨネザワ 毎月第2金曜日コンタクトの日dポイント5倍"
+  },
+  {
+    "id": "cp-3bfedcf136",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V04 エントリーURLのドメインが公式と一致しない: https://nishiwaki-premium-2026.com",
+      "V05 エントリーURLが開けない: HTTP 403"
+    ],
+    "source": "paypay-local",
+    "title": "にしわきPayプレミアム2026（兵庫県西脇市）"
+  },
+  {
+    "id": "cp-98875c42a0",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "paypay-event",
+    "title": "セブンカフェスムージー半額クーポン（12月対象）"
+  },
+  {
+    "id": "cp-3f88fcb164",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "paypay-event",
+    "title": "セブンプレミアム焼き菓子半額クーポン（1月対象）"
+  },
+  {
+    "id": "cp-1c9cb3a9e4",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "paypay-event",
+    "title": "13週連続！PayPayおにぎり祭（最大5%クーポン）"
+  },
+  {
+    "id": "cp-149828acb6",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "paypay-event",
+    "title": "セブン-イレブンPayPayクーポン（毎月最大3%）"
+  },
+  {
+    "id": "cp-3cdf037915",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "マウントレーニア・リプトン40円引きおかわりクーポン"
+  },
+  {
+    "id": "cp-f7240f4f33",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "ユンケル ローヤルF3 500円引きおかわりクーポン"
+  },
+  {
+    "id": "cp-ec8ca862b4",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V10 還元率が大きい（20%）ため確認が必要"
+    ],
+    "source": "seven-offers",
+    "title": "リポビタンシリーズ20%引きおかわりクーポン"
+  },
+  {
+    "id": "cp-e19c34dbf3",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "welcia-offers",
+    "title": "ニベアメン・8×4メン スタンプラリー"
+  },
+  {
+    "id": "cp-7ae4d80a69",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 還元率が大きい（100%）ため確認が必要",
+      "V10 期間上限が大きい（30000）ため確認が必要",
+      "V12 公式で確認できていない（unconfirmed）",
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ],
+    "source": "dbarai-campaign",
+    "title": "モユク サッポロ×d払いキャンペーン"
+  },
+  {
+    "id": "cp-db54a2fc4c",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "rakuten-pointcard-campaign",
+    "title": "ビバホーム・ムサシ等 抽選で1,000名に楽天ポイント500pt"
+  },
+  {
+    "id": "cp-251fd7beca",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "lawson-offers",
+    "title": "アイス50円引レシート値引券キャンペーン"
+  },
+  {
+    "id": "cp-96a64ce672",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ministop-offers",
+    "title": "【ミニストップアプリ会員限定】スタンプキャンペーン"
+  },
+  {
+    "id": "cp-65dd57093a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "mcdonalds-offers",
+    "title": "トクニナルド パーティーセット（￥500おトク）"
+  },
+  {
+    "id": "cp-5d0c63b640",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "ministop-waon",
+    "title": "ミニストップ 毎週金土日AEON Payコード決済で10倍"
+  },
+  {
+    "id": "cp-e34fb09127",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "ministop-waon",
+    "title": "ミニストップ モバイルオーダー金土日AEON Payで20倍"
+  },
+  {
+    "id": "cp-8fd7e25495",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 開始日時が不明（period.start）"
+    ],
+    "source": "paypay-local",
+    "title": "紀の川市内商工会デジタル商品券事業（紀の川市）"
+  },
+  {
+    "id": "cp-29b869a162",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 還元率が大きい（20%）ため確認が必要",
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ],
+    "source": "paypay-event",
+    "title": "サンスターオーラルケア商品（医薬品除く）最大20%還元"
+  },
+  {
+    "id": "cp-ca8f4efb4e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン-イレブンアプリ 12月買うほどランクアップチャレンジ"
+  },
+  {
+    "id": "cp-116659ea11",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "welcia-offers",
+    "title": "ヘアカラーポイントくじ（ウエルシアグループ）"
+  },
+  {
+    "id": "cp-e26170cd14",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V10 還元率が大きい（100%）ため確認が必要",
+      "V10 期間上限が大きい（30000）ため確認が必要",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "dbarai-campaign",
+    "title": "よみうりランド限定 d払い最大100%還元キャンペーン"
+  },
+  {
+    "id": "cp-738e90e2e4",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 還元率が大きい（20%）ため確認が必要",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "rakuten-pointcard-campaign",
+    "title": "【N organic】対象店舗で楽天ポイント最大20%還元"
+  },
+  {
+    "id": "cp-f5ca71fb43",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 期間上限が大きい（100000）ため確認が必要"
+    ],
+    "source": "aupay-campaign",
+    "title": "au PAY 超チャンス！キャンペーン"
+  },
+  {
+    "id": "cp-1b30895b31",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "vpoint-campaign",
+    "title": "Joshin 12月Vポイント山分けキャンペーン"
+  },
+  {
+    "id": "cp-eb229522e8",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "lawson-offers",
+    "title": "飲料1本もらえるキャンペーン（三ツ矢 冬の贅沢スイート）"
+  },
+  {
+    "id": "cp-5d0c63b640",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ 毎週金土日AEON Payコード決済で10倍"
+  },
+  {
+    "id": "cp-e34fb09127",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ モバイルオーダー金土日AEON Payで20倍"
+  },
+  {
+    "id": "cp-981f1d120c",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "paypay-local",
+    "title": "くらよしデジタル商品券（鳥取県倉吉市）"
+  },
+  {
+    "id": "cp-9d06dbd972",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミマの無限クリーム80円引きファミペイクーポン"
+  },
+  {
+    "id": "cp-ac020f60f6",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミマルスイーツ チルドデザート最大100円引き抽選ゲーム"
+  }
+]

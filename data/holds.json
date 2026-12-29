@@ -8127,5 +8127,195 @@
       "V05 エントリーURLが開けない: HTTP 405",
       "V12 公式で確認できていない（unconfirmed）"
     ]
+  },
+  "cp-b0a8a8d71b": {
+    "issue": 1440,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ]
+  },
+  "cp-3bfedcf136": {
+    "issue": 1441,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V04 エントリーURLのドメインが公式と一致しない: https://nishiwaki-premium-2026.com",
+      "V05 エントリーURLが開けない: HTTP 403"
+    ]
+  },
+  "cp-98875c42a0": {
+    "issue": 1442,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-3f88fcb164": {
+    "issue": 1443,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-1c9cb3a9e4": {
+    "issue": 1444,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-149828acb6": {
+    "issue": 1445,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-3cdf037915": {
+    "issue": 1446,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-f7240f4f33": {
+    "issue": 1447,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-ec8ca862b4": {
+    "issue": 1448,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V10 還元率が大きい（20%）ため確認が必要"
+    ]
+  },
+  "cp-7ae4d80a69": {
+    "issue": 1449,
+    "created": "2026-12-29",
+    "reasons": [
+      "V10 還元率が大きい（100%）ため確認が必要",
+      "V10 期間上限が大きい（30000）ため確認が必要",
+      "V12 公式で確認できていない（unconfirmed）",
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ]
+  },
+  "cp-251fd7beca": {
+    "issue": 1450,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-65dd57093a": {
+    "issue": 1451,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-5d0c63b640": {
+    "issue": 1452,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ]
+  },
+  "cp-e34fb09127": {
+    "issue": 1453,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ]
+  },
+  "cp-8fd7e25495": {
+    "issue": 1454,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 開始日時が不明（period.start）"
+    ]
+  },
+  "cp-29b869a162": {
+    "issue": 1455,
+    "created": "2026-12-29",
+    "reasons": [
+      "V10 還元率が大きい（20%）ため確認が必要",
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ]
+  },
+  "cp-ca8f4efb4e": {
+    "issue": 1456,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-116659ea11": {
+    "issue": 1457,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-e26170cd14": {
+    "issue": 1458,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V10 還元率が大きい（100%）ため確認が必要",
+      "V10 期間上限が大きい（30000）ため確認が必要",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-738e90e2e4": {
+    "issue": 1459,
+    "created": "2026-12-29",
+    "reasons": [
+      "V10 還元率が大きい（20%）ため確認が必要",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-f5ca71fb43": {
+    "issue": 1460,
+    "created": "2026-12-29",
+    "reasons": [
+      "V10 期間上限が大きい（100000）ため確認が必要"
+    ]
+  },
+  "cp-eb229522e8": {
+    "issue": 1461,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-981f1d120c": {
+    "issue": 1462,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-9d06dbd972": {
+    "issue": 1463,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-ac020f60f6": {
+    "issue": 1464,
+    "created": "2026-12-29",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
   }
 }

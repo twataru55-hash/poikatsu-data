@@ -3278,5 +3278,172 @@
     "status_override": null,
     "period_evidence_quote": "くじ引き期間：2026年12月07日(月)0時00分 ～ 2027年01月31日(日)23時59分\n購買対象期間：2026年12月07日(月)0時00分 ～ 2027年01月31日(日)23時59分\n本キャンペーンは予告なく終了する場合があります。あらかじめご了承ください。\n■賞品進呈時期\n・1等：当選日を基準に翌日から7日以内に進呈\n・2等以降：ご購入日を基準に翌日から7日以内に進呈\nポイントはくじ引きにご参加いただいたアプリに登録されているWAON POINTが貯まるカードに進呈されます。\n諸事情により進呈時期",
     "id": "cp-e218befc76"
+  },
+  {
+    "type": "reward",
+    "brand_ids": [
+      "waon-point"
+    ],
+    "title": "ニベアメン・8×4メン スタンプラリー",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "2スタンプ200pt/4スタンプ600pt等",
+      "cap_per_use": null,
+      "cap_total": 2400,
+      "cap_unit": "pt"
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "welcia-group"
+      ],
+      "prefecture_codes": [],
+      "municipality": null,
+      "excluded_store_ids": [
+        "welpark"
+      ]
+    },
+    "period": {
+      "start": "2026-11-02T00:00:00+09:00",
+      "end": "2027-01-03T23:59:59+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": "https://m.e-welcia.com/drug/202611_kao_st",
+      "end": "2027-01-03T23:59:59+09:00"
+    },
+    "conditions": "要エントリ・アプリWAON POINTバーコード等提示・税込700円毎・ウェルパーク等対象外",
+    "official_url": "https://m.e-welcia.com/drug/202611_kao_st",
+    "evidence_quote": "2スタンプ：200ポイントもれなくもらえる\n4スタンプ：600ポイントもれなくもらえる\n期間中、複数回ご応募されても合計2,400ポイントを上限にポイントを進呈いたします。(Wチャンス賞は除く)",
+    "confidence": "confirmed",
+    "source_id": "welcia-offers",
+    "first_seen": "2026-12-29",
+    "last_verified": "2026-12-29",
+    "status_override": null,
+    "period_evidence_quote": "対象期間\n2026/11/2-2027/1/3\n景品応募期間\n2026/11/2-2027/1/31",
+    "id": "cp-e19c34dbf3"
+  },
+  {
+    "type": "lottery",
+    "brand_ids": [
+      "rakuten-point"
+    ],
+    "title": "ビバホーム・ムサシ等 抽選で1,000名に楽天ポイント500pt",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "抽選で500ポイント",
+      "cap_per_use": null,
+      "cap_total": 500,
+      "cap_unit": "pt"
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "musashi",
+        "nicopet",
+        "vivahome"
+      ],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2026-12-01T00:00:00+09:00",
+      "end": "2026-12-31T23:59:59+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": "https://oubo.rakuten.co.jp/apply/pp/arclands/20261201?ekey=mp_on",
+      "end": "2026-12-31T23:59:59+09:00"
+    },
+    "conditions": "要エントリー・楽天ポイントカード(アプリ含む)提示で税抜2,000円以上・他系列店も対象",
+    "official_url": "https://pointcard.rakuten.co.jp/campaign/arclands/20261201/",
+    "evidence_quote": "【ビバホーム ホームセンタームサシ】ACPOポイントと楽天ポイントが両方使える！貯まる！ 対象店舗にて楽天ポイントカードを提示して1回あたり2,000円（税抜）以上お会計で抽選で1,000名さまに楽天ポイント500ポイントが当たる！",
+    "confidence": "confirmed",
+    "source_id": "rakuten-pointcard-campaign",
+    "first_seen": "2026-12-29",
+    "last_verified": "2026-12-29",
+    "status_override": null,
+    "period_evidence_quote": "2026年12月1日（火）0:00〜2026年12月31日（木）23:59\nエントリー期間\n2026年11月30日（月）0:00〜2026年12月31日（木）23:59",
+    "id": "cp-db54a2fc4c"
+  },
+  {
+    "type": "coupon",
+    "brand_ids": [],
+    "title": "【ミニストップアプリ会員限定】スタンプキャンペーン",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "達成回数ごとにおトクなクーポン",
+      "cap_per_use": null,
+      "cap_total": null,
+      "cap_unit": null
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "ministop"
+      ],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2026-12-01T00:00:00+09:00",
+      "end": "2026-12-31T23:59:59+09:00"
+    },
+    "entry": {
+      "required": false,
+      "url": null
+    },
+    "conditions": "ミニストップアプリ会員バーコードスキャン・1日1個(上限15個)・クーポン利用1/10迄・一部対象外商品あり",
+    "official_url": "https://www.ministop.co.jp/campaign/post_313.html",
+    "evidence_quote": "ミニストップアプリ会員バーコードをスキャンのうえ、1会計100円(税込)お買い上げごとに1日1スタンプを進呈いたします。\n達成回数ごとにおトクなクーポンをプレゼント！",
+    "confidence": "confirmed",
+    "source_id": "ministop-offers",
+    "first_seen": "2026-12-29",
+    "last_verified": "2026-12-29",
+    "status_override": null,
+    "period_evidence_quote": "＜キャンペーン期間＞\n2026年12月1日(火)～2026年12月31日(木)\n進呈クーポン利用期限は2027年1月10日(日)まで",
+    "entry_evidence_quote": "ミニストップアプリ会員バーコードをスキャンのうえ、1会計100円(税込)お買い上げごとに1日1スタンプを進呈いたします。",
+    "id": "cp-96a64ce672"
+  },
+  {
+    "type": "bonus",
+    "brand_ids": [
+      "vpoint"
+    ],
+    "title": "Joshin 12月Vポイント山分けキャンペーン",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "500万pt(+2回以上100万pt)山分け",
+      "cap_per_use": null,
+      "cap_total": 200,
+      "cap_unit": "pt"
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "joshin"
+      ],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2026-12-01T00:00:00+09:00",
+      "end": "2026-12-31T23:59:59+09:00"
+    },
+    "entry": {
+      "required": false,
+      "url": null
+    },
+    "conditions": "Tカード/モバイルVカード等＋ジョーシンカード提示・単品税別200円以上・webショップ除外",
+    "official_url": "https://cpn.tsite.jp/page/pg910038713005",
+    "evidence_quote": "上記①②をご提示いただいた方全員を対象に、500万ポイントを山分け進呈いたします。\nさらに、期間中に2回以上ご利用いただくと、追加で100万ポイント山分けキャンペーンの対象となります！",
+    "confidence": "confirmed",
+    "source_id": "vpoint-campaign",
+    "first_seen": "2026-12-29",
+    "last_verified": "2026-12-29",
+    "status_override": null,
+    "period_evidence_quote": "■キャンペーン対象日\n2026年12月1日（火）～12月31日（木）",
+    "entry_evidence_quote": "※本キャンペーンについてエントリーは不要です。",
+    "id": "cp-1b30895b31"
   }
 ]
