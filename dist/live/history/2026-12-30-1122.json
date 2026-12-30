@@ -1,12 +1,12 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_version": "2026-12-28-1109",
-    "generated_at": "2026-12-28T11:09:02+09:00",
+    "data_version": "2026-12-30-1122",
+    "generated_at": "2026-12-30T11:22:24+09:00",
     "channel": "live",
     "counts": {
-      "campaigns": 76,
-      "live_campaigns": 75,
+      "campaigns": 78,
+      "live_campaigns": 77,
       "stores": 82,
       "recurring": 1
     }
@@ -1046,312 +1046,10 @@
       },
       "benefit_text": "対象カード・電子マネー等、対象外商品あり",
       "official_url": "https://www.ministop.co.jp/campaign/10aeon_pay_waon_point10.html",
-      "last_verified": "2026-12-28"
+      "last_verified": "2026-12-30"
     }
   ],
   "campaigns": [
-    {
-      "type": "bonus",
-      "brand_ids": [
-        "ponta"
-      ],
-      "title": "ナタデココヨーグルトデザート 10Pボーナス",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "ボーナスポイント10P",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "lawson-store100"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-12-16T00:00:00+09:00",
-        "end": "2026-12-29T23:59:59+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
-      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-27",
-      "status_override": null,
-      "period_evidence_quote": "展開期間：2026年12月16日～12月29日",
-      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
-      "id": "cp-1f728f1e5c"
-    },
-    {
-      "type": "bonus",
-      "brand_ids": [
-        "ponta"
-      ],
-      "title": "燻工房 ももハム切り落とし 10Pボーナス",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "ボーナスポイント10P",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "lawson-store100"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-12-02T00:00:00+09:00",
-        "end": "2026-12-29T23:59:59+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
-      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-27",
-      "status_override": null,
-      "period_evidence_quote": "展開期間：2026年12月2日～12月29日",
-      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
-      "id": "cp-21233f0dd4"
-    },
-    {
-      "type": "bonus",
-      "brand_ids": [
-        "ponta"
-      ],
-      "title": "みかんゼリー 10Pボーナス",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "ボーナスポイント10P",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "lawson-store100"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-12-16T00:00:00+09:00",
-        "end": "2026-12-29T23:59:59+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
-      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-27",
-      "status_override": null,
-      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
-      "id": "cp-213ba1d57f"
-    },
-    {
-      "type": "bonus",
-      "brand_ids": [
-        "ponta"
-      ],
-      "title": "燻工房 ロースハム切り落とし 10Pボーナス",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "ボーナスポイント10P",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "lawson-store100"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-12-02T00:00:00+09:00",
-        "end": "2026-12-29T23:59:59+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
-      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-27",
-      "status_override": null,
-      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
-      "id": "cp-4d348060fc"
-    },
-    {
-      "type": "bonus",
-      "brand_ids": [
-        "ponta"
-      ],
-      "title": "白桃ゼリー 10Pボーナス",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "ボーナスポイント10P",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "lawson-store100"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-12-16T00:00:00+09:00",
-        "end": "2026-12-29T23:59:59+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
-      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-27",
-      "status_override": null,
-      "period_evidence_quote": "展開期間：2026年12月16日～12月29日",
-      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
-      "id": "cp-5cc88f778c"
-    },
-    {
-      "type": "bonus",
-      "brand_ids": [
-        "ponta"
-      ],
-      "title": "ミックスゼリー 10Pボーナス",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "ボーナスポイント10P",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "lawson-store100"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-12-16T00:00:00+09:00",
-        "end": "2026-12-29T23:59:59+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
-      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-27",
-      "status_override": null,
-      "period_evidence_quote": "展開期間：2026年12月16日～12月29日",
-      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
-      "id": "cp-c11db218c7"
-    },
-    {
-      "type": "bonus",
-      "brand_ids": [
-        "ponta"
-      ],
-      "title": "肉だんご 10Pボーナス",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "ボーナスポイント10P",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "lawson-store100"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-12-02T00:00:00+09:00",
-        "end": "2026-12-29T23:59:59+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
-      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-27",
-      "status_override": null,
-      "period_evidence_quote": "展開期間：2026年12月2日～12月29日",
-      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
-      "id": "cp-dcd966ca30"
-    },
-    {
-      "type": "bonus",
-      "brand_ids": [
-        "ponta"
-      ],
-      "title": "杏仁豆腐みかん 10Pボーナス",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "ボーナスポイント10P",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "lawson-store100"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-12-16T00:00:00+09:00",
-        "end": "2026-12-29T23:59:59+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "Pontaカードまたはdポイントカード提示・一部未取扱店舗あり",
-      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-27",
-      "status_override": null,
-      "period_evidence_quote": "展開期間：2026年12月16日～12月29日",
-      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
-      "id": "cp-ecd249ed80"
-    },
     {
       "type": "local",
       "brand_ids": [
@@ -1505,6 +1203,82 @@
     {
       "type": "bonus",
       "brand_ids": [
+        "vpoint"
+      ],
+      "title": "Joshin 12月Vポイント山分けキャンペーン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "500万pt(+2回以上100万pt)山分け",
+        "cap_per_use": null,
+        "cap_total": 200,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "joshin"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "Tカード/モバイルVカード等＋ジョーシンカード提示・単品税別200円以上・webショップ除外",
+      "official_url": "https://cpn.tsite.jp/page/pg910038713005",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-29",
+      "status_override": null,
+      "period_evidence_quote": "■キャンペーン対象日\n2026年12月1日（火）～12月31日（木）",
+      "entry_evidence_quote": "※本キャンペーンについてエントリーは不要です。",
+      "id": "cp-1b30895b31"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "vpoint"
+      ],
+      "title": "DRUGユタカ 花王超ポイント還元祭",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "最大600pt/回（税込3,000円以上）",
+        "cap_per_use": 600,
+        "cap_total": 1800,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "drug-yutaka"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "conditions": "要エントリー。花王対象品(一部除く)、Vポイントカード等提示。調剤店除く",
+      "official_url": "https://cpn.tsite.jp/detail/en910038410005",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-30",
+      "status_override": null,
+      "period_evidence_quote": "2026年12月1日（火）00:00～2026年12月31日（木）23:59",
+      "id": "cp-6133b1acf1"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
         "rakuten-pay"
       ],
       "title": "楽天ペイようこそ＆おかえり 11月度500pt",
@@ -1575,6 +1349,120 @@
       "status_override": null,
       "period_evidence_quote": "販売期間：\n2026年10月1日（木）12:00〜2026年12月15日（火）\n利用期間：\n2026年10月1日（木）〜2026年12月31日（木）",
       "id": "cp-7d70b58b71"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "【ミニストップアプリ会員限定】スタンプキャンペーン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "達成回数ごとにおトクなクーポン",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "ミニストップアプリ会員バーコードスキャン・1日1個(上限15個)・クーポン利用1/10迄・一部対象外商品あり",
+      "official_url": "https://www.ministop.co.jp/campaign/post_313.html",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-29",
+      "status_override": null,
+      "period_evidence_quote": "＜キャンペーン期間＞\n2026年12月1日(火)～2026年12月31日(木)\n進呈クーポン利用期限は2027年1月10日(日)まで",
+      "entry_evidence_quote": "ミニストップアプリ会員バーコードをスキャンのうえ、1会計100円(税込)お買い上げごとに1日1スタンプを進呈いたします。",
+      "id": "cp-96a64ce672"
+    },
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "ビバホーム・ムサシ等 抽選で1,000名に楽天ポイント500pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で500ポイント",
+        "cap_per_use": null,
+        "cap_total": 500,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "musashi",
+          "nicopet",
+          "vivahome"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pp/arclands/20261201?ekey=mp_on",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "conditions": "要エントリー・楽天ポイントカード(アプリ含む)提示で税抜2,000円以上・他系列店も対象",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/arclands/20261201/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-29",
+      "status_override": null,
+      "period_evidence_quote": "2026年12月1日（火）0:00〜2026年12月31日（木）23:59\nエントリー期間\n2026年11月30日（月）0:00〜2026年12月31日（木）23:59",
+      "id": "cp-db54a2fc4c"
+    },
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "ツルハグループ 抽選で総額1,000万pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で1,000pt",
+        "cap_per_use": null,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "tsuruha"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pp/tsuruha/20261201?ekey=mp_on",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "conditions": "要エントリー。ツルハグループ対象7社、カード等提示1回税抜3千円以上",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/tsuruha/20261201/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-30",
+      "status_override": null,
+      "period_evidence_quote": "2026年12月1日（火）0:00～2026年12月31日（木）23:59",
+      "id": "cp-ea3237c082"
     },
     {
       "type": "lottery",
@@ -1686,6 +1574,47 @@
       "status_override": null,
       "period_evidence_quote": "対象期間\r\n2026/10/5-2027/1/3",
       "id": "cp-838f14e6b4"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "waon-point"
+      ],
+      "title": "ニベアメン・8×4メン スタンプラリー",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "2スタンプ200pt/4スタンプ600pt等",
+        "cap_per_use": null,
+        "cap_total": 2400,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "welcia-group"
+        ],
+        "prefecture_codes": [],
+        "municipality": null,
+        "excluded_store_ids": [
+          "welpark"
+        ]
+      },
+      "period": {
+        "start": "2026-11-02T00:00:00+09:00",
+        "end": "2027-01-03T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://m.e-welcia.com/drug/202611_kao_st",
+        "end": "2027-01-03T23:59:59+09:00"
+      },
+      "conditions": "要エントリ・アプリWAON POINTバーコード等提示・税込700円毎・ウェルパーク等対象外",
+      "official_url": "https://m.e-welcia.com/drug/202611_kao_st",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-29",
+      "status_override": null,
+      "period_evidence_quote": "対象期間\n2026/11/2-2027/1/3\n景品応募期間\n2026/11/2-2027/1/31",
+      "id": "cp-e19c34dbf3"
     },
     {
       "type": "bonus",
@@ -2661,6 +2590,45 @@
       "status_override": null,
       "entry_evidence_quote": "「dポイントカード」「楽天ポイントカード」「Vポイントアプリ」のいずれか、\nまたは各ポイント連携済のファミペイのバーコードをスキャンして対象商品をご購入いただくと、キャンペーンポイントがたまります。",
       "id": "cp-b20f94f561"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "au-pay",
+        "ponta"
+      ],
+      "title": "はるやま au PAYでPontaポイント最大10%還元",
+      "benefit": {
+        "rate_max": 10,
+        "rate_text": "最大10％（20pt／200円）還元",
+        "cap_per_use": 1000,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "haruyama"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-13T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "コード支払い1回税込3,000円以上。アリオ八尾/葛西・ファイテン・オンライン除く",
+      "official_url": "https://media.aupay.wallet.auone.jp/lp/campaign/202611_haruyama",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-30",
+      "status_override": null,
+      "period_evidence_quote": "キャンペーン期間：2026/11/13（金）▶2027/1/11（月・祝）",
+      "entry_evidence_quote": "期間中、「はるやま」の対象店舗で、1回3,000円（税込）以上をau PAY（コード支払い）で決済すると200円（税込）ごとにポイント還元 Pontaポイント最大10％還元！",
+      "id": "cp-b65cab0e37"
     },
     {
       "type": "bonus",
@@ -3707,6 +3675,42 @@
     {
       "type": "bonus",
       "brand_ids": [
+        "rakuten-pay"
+      ],
+      "title": "楽天ペイへようこそ＆おかえりキャンペーン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "もれなく500pt（1回限り）",
+        "cap_per_use": null,
+        "cap_total": 500,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-08-01T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pay/welcomeinvitation/20261201",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "conditions": "要エントリー。初利用・久しぶり対象、コード・QR・セルフ払い合計2500円以上",
+      "official_url": "https://pay.rakuten.co.jp/campaign/welcome-invitation/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-30",
+      "status_override": null,
+      "period_evidence_quote": "2026年8月1日（土）0:00～2027年1月31日（日）23:59",
+      "id": "cp-dc22a72870"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
         "dpoint",
         "famima-point",
         "famipay",
@@ -4020,6 +4024,82 @@
       "status_override": null,
       "period_evidence_quote": "対象期間\n2026/12/7-2027/2/28\n景品応募期間\n2026/12/7-2027/3/31",
       "id": "cp-333202cc4c"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "ENEOS モバイルEneKey初回発行・連携で200pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "もれなく200pt",
+        "cap_per_use": null,
+        "cap_total": 200,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "eneos"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pp/eneos/20261201/enekey?ekey=mp_on",
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "conditions": "要エントリー。モバイルEneKey初発行＆楽天ポイント連携。他連携歴不可",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/eneos/20261201/enekey/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-30",
+      "status_override": null,
+      "period_evidence_quote": "2026年12月1日（火）0:00～2027年2月28日（日）23:59",
+      "id": "cp-9e8bd9788c"
+    },
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "ENEOS はじめて楽天ポイント提示で抽選1,000pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で1,000pt",
+        "cap_per_use": null,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "eneos"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pp/eneos/20261201/enekey?ekey=mp_on",
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "conditions": "要エントリー。ENEOS初提示で1回税抜600円以上。アプリ・楽天カード可",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/eneos/20261201/enekey/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-30",
+      "status_override": null,
+      "period_evidence_quote": "2026年12月1日（火）0:00～2027年2月28日（日）23:59",
+      "id": "cp-d9e7fb4493"
     },
     {
       "type": "reward",
