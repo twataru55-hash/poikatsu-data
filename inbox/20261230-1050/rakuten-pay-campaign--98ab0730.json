@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "rakuten-pay"
+      ],
+      "title": "かねひで 楽天ペイ抽選で商品券1,000円分",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選でかねひで商品券1,000円分",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "タウンプラザかねひで・ジップマート限定。コード・QR払い1回3千円以上",
+      "official_url": "https://pay.rakuten.co.jp/campaign/2026/1201-kanehideshj/",
+      "evidence_quote": "抽選で500名さまにかねひで商品券1,000円分を進呈",
+      "period_evidence_quote": "〈特典1 キャンペーン期間〉2026/12/1(火)0:00～12/31(木)23:59",
+      "entry_evidence_quote": "エントリー不要",
+      "confidence": "unconfirmed"
+    }
+  ]
+}

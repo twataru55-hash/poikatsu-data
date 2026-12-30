@@ -1,0 +1,42 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "rakuten-pay"
+      ],
+      "title": "楽天ペイ 異なる3つのお店で抽選1万ポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で10,000pt",
+        "cap_per_use": null,
+        "cap_total": 10000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null,
+        "excluded_store_ids": [
+          "familymart"
+        ]
+      },
+      "period": {
+        "start": "2026-12-01T10:00:00+09:00",
+        "end": "2027-01-05T09:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/kaimawari/202612?ekey=checked",
+        "end": "2027-01-05T09:59:00+09:00"
+      },
+      "conditions": "要エントリー。異なる3店以上合計500円以上。ファミマ等対象外",
+      "official_url": "https://pay.rakuten.co.jp/campaign/kaimawari/",
+      "evidence_quote": "抽選で100名さまに楽天ポイントを10,000ポイント進呈",
+      "period_evidence_quote": "2026年12月1日（火）10:00～2027年1月5日（火）9:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

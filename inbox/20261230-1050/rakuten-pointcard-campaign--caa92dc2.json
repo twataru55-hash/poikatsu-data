@@ -1,0 +1,78 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "ENEOS はじめて楽天ポイント提示で抽選1,000pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で1,000pt",
+        "cap_per_use": null,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "eneos"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pp/eneos/20261201/enekey?ekey=mp_on",
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "conditions": "要エントリー。ENEOS初提示で1回税抜600円以上。アプリ・楽天カード可",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/eneos/20261201/enekey/",
+      "evidence_quote": "抽選で1,000名さまに楽天ポイントを1,000ポイント進呈",
+      "period_evidence_quote": "2026年12月1日（火）0:00～2027年2月28日（日）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "ENEOS モバイルEneKey初回発行・連携で200pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "もれなく200pt",
+        "cap_per_use": null,
+        "cap_total": 200,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "eneos"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pp/eneos/20261201/enekey?ekey=mp_on",
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "conditions": "要エントリー。モバイルEneKey初発行＆楽天ポイント連携。他連携歴不可",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/eneos/20261201/enekey/",
+      "evidence_quote": "楽天ポイントを200ポイント進呈",
+      "period_evidence_quote": "2026年12月1日（火）0:00～2027年2月28日（日）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

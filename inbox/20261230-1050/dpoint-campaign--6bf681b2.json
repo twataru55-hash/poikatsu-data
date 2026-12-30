@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "マツキヨココカラ 富士フイルム+500pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1点ごとに+500pt",
+        "cap_per_use": null,
+        "cap_total": 10000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "matsukiyo-cocokara"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2027-01-15T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "dポイントカード等提示・要利用者情報登録。関空一部店・オンライン除く",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_6/mustbuy/fujifilm_metabarrier_2612_MI0194/index.html",
+      "evidence_quote": "対象商品を1点購入ごとに+500ポイント進呈。\n※お一人あたりの進呈上限：10,000ポイント",
+      "period_evidence_quote": "2026年12月16日（水）～2027年1月15日（金）",
+      "entry_evidence_quote": "エントリーは不要です。",
+      "confidence": "confirmed"
+    }
+  ]
+}

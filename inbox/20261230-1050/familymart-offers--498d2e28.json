@@ -1,0 +1,424 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ファミペイ キレートレモンゼリー2種30円引き",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-25T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミマのアプリファミペイ限定。1会計最大5枚(1点1枚)。何度でも可",
+      "official_url": "https://www.family.co.jp/campaign/spot/famipay_again_cp.html",
+      "evidence_quote": "クーポン利用期間\n12月22日（火）～\n2027年1月25日（月）\nいずれか1個\n30\n円引き\nキレートレモン\nMUKUMIゼリー\nクエン酸2700ゼリー",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ファミペイ キレートレモン2種30円引き",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-25T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミマのアプリファミペイ限定。1会計最大5枚(1点1枚)。何度でも可",
+      "official_url": "https://www.family.co.jp/campaign/spot/famipay_again_cp.html",
+      "evidence_quote": "クーポン利用期間\n12月22日（火）～\n2027年1月25日（月）\nいずれか1個\n30\n円引き\nキレートレモン\nキレートレモン クエン酸2700\nキレートレモン MUKUMI",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ファミペイ マルちゃん対象5品50円引き",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミマのアプリファミペイ限定。赤いきつね・緑のたぬき5種。何度でも可",
+      "official_url": "https://www.family.co.jp/campaign/spot/famipay_again_cp.html",
+      "evidence_quote": "クーポン利用期間\n12月15日（火）～\n2027年1月4日（月）\nいずれか1個\n50\n円引き\nマルちゃん\n緑のたぬき天そば 小えび三昧天ぷら",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ファミペイ アリナミンV&V NEW 150円引き",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品150円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミマのアプリファミペイ限定。1会計最大5枚(1点1枚)。何度でも可",
+      "official_url": "https://www.family.co.jp/campaign/spot/famipay_again_cp.html",
+      "evidence_quote": "クーポン利用期間\n12月15日（火）～\n2027年1月18日（月）\n150\n円引き\nアリナミンV&V NEW",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ファミペイ 日清完全メシ対象4品100円引き",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミマのアプリファミペイ限定。対象4品。1点1枚(1会計最大5枚)",
+      "official_url": "https://www.family.co.jp/campaign/spot/famipay_again_cp.html",
+      "evidence_quote": "クーポン利用期間\n12月15日（火）～\n2027年1月4日（月）\nいずれか1個\n100\n円引き\n日清\n完全メシ",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ファミペイ チョコラBB対象4品100円引き",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミマのアプリファミペイ限定。Feチャージ/Fナイトウェル/ローヤル2/ハイパー",
+      "official_url": "https://www.family.co.jp/campaign/spot/famipay_again_cp.html",
+      "evidence_quote": "クーポン利用期間\n12月15日（火）～\n2027年1月11日（月）\nいずれか1個\n100\n円引き\nチョコラＢＢ\nFeチャージ",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ファミペイ チョコラBB対象2品150円引き",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品150円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミマのアプリファミペイ限定。リッチ・セラミド/ゴールドリッチR2",
+      "official_url": "https://www.family.co.jp/campaign/spot/famipay_again_cp.html",
+      "evidence_quote": "クーポン利用期間\n12月15日（火）～\n2027年1月11日（月）\nいずれか1個\n150\n円引き\nチョコラBB\nリッチ・セラミド",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ファミペイ 日清焼そばU.F.O.3品50円引き",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミマのアプリファミペイ限定。U.F.O./大盛/爆盛バーレル。何度でも可",
+      "official_url": "https://www.family.co.jp/campaign/spot/famipay_again_cp.html",
+      "evidence_quote": "クーポン利用期間\n12月15日（火）～\n2027年1月4日（月）\nいずれか1個\n50\n円引き\n日清焼そばU.F.O.",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ファミペイ 1日分のビタミンゼリー4品40円引き",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品40円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミマのアプリファミペイ限定。対象4品。1点1枚(1会計最大5枚)",
+      "official_url": "https://www.family.co.jp/campaign/spot/famipay_again_cp.html",
+      "evidence_quote": "クーポン利用期間\n12月8日（火）～\n2027年1月11日（月）\nいずれか1個\n40\n円引き\n1日分のビタミンゼリー",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ファミペイ ころじゃが2種30円引き",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミマのアプリファミペイ限定。うま塩味・ハーブソルト対象",
+      "official_url": "https://www.family.co.jp/campaign/spot/famipay_again_cp.html",
+      "evidence_quote": "クーポン利用期間\n12月8日（火）～\n2027年1月4日（月）\n30\n円引き\nころじゃが（うま塩味）",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ファミペイ C1000対象4品30円引き",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミマのアプリファミペイ限定。対象4品。1点1枚(1会計最大5枚)",
+      "official_url": "https://www.family.co.jp/campaign/spot/famipay_again_cp.html",
+      "evidence_quote": "クーポン利用期間\n12月8日（火）～\n2027年1月11日（月）\nいずれか1個\n30\n円引き\nC1000",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ファミペイ PLUSカルピス3品30円引き",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミマのアプリファミペイ限定。睡眠・腸活ケア/免疫サポート等3品",
+      "official_url": "https://www.family.co.jp/campaign/spot/famipay_again_cp.html",
+      "evidence_quote": "クーポン利用期間\n12月8日（火）～\n2027年1月11日（月）\nいずれか1個\n30\n円引き\nPLUSカルピス",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

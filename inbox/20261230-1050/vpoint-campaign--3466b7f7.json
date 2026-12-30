@@ -1,0 +1,44 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "vpoint"
+      ],
+      "title": "Vポイント街のお店 最大100%ポイントバック",
+      "benefit": {
+        "rate_max": 100,
+        "rate_text": "抽選で最大100％ポイントバック",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null,
+        "excluded_store_ids": [
+          "familymart",
+          "welcia-group",
+          "eneos"
+        ]
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "conditions": "要エントリー。モバイルVカード・Tカード提示(対象会計上限10万円)。一部店除く",
+      "official_url": "https://cpn.tsite.jp/detail/en910039708012",
+      "evidence_quote": "期間中にエントリーかつ対象店舗でモバイルVカードまたはTカードを提示すると、抽選で最大100%ポイントバック！",
+      "period_evidence_quote": "2026年12月1日（火）～2026年12月31日（木）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

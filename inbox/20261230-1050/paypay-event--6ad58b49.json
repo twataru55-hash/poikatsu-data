@@ -1,0 +1,76 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "paypay",
+        "paypay-point"
+      ],
+      "title": "ジーユーでPayPayスクラッチくじ",
+      "benefit": {
+        "rate_max": 100,
+        "rate_text": "抽選で最大100％（2等5％・3等0.5％）",
+        "cap_per_use": 100000,
+        "cap_total": 100000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-25T00:00:00+09:00",
+        "end": "2027-01-07T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ジーユー店舗・オンライン限定。税込3,000円以上、対象PayPay決済のみ",
+      "official_url": "https://paypay.ne.jp/event/gu-20261225/",
+      "evidence_quote": "ジーユー店舗・オンラインストアでPayPayで税込3,000円以上お支払いして抽選で当たるとPayPayスクラッチくじ1等最大全額戻ってくる！お支払い金額の1等100％ 2等5％ 3等0.5％戻ってくる 2回に1回の確率で当たる！",
+      "period_evidence_quote": "2026年12月25日（金）0:00～2027年1月7日（木）23:59",
+      "entry_evidence_quote": "キャンペーン期間中にジーユーの店舗またはオンラインストアでPayPayで3,000円以上お支払いいただくと、2回に1回の確率（※1）で以下のいずれかが当たる抽選を実施します。",
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "paypay",
+        "paypay-point"
+      ],
+      "title": "ジーユー ソフトバンク限定PayPayクーポン",
+      "benefit": {
+        "rate_max": 10,
+        "rate_text": "最大10％戻ってくる",
+        "cap_per_use": 200,
+        "cap_total": 200,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "conditions": "ジーユー店舗・オンライン限定。ソフトバンク限定、要クーポン獲得(1回)",
+      "official_url": "https://paypay.ne.jp/event/gu-20261225/",
+      "evidence_quote": "最大\n10％\n戻ってくる\nスーパーPayPay\nクーポン\n有効期間：12月1日（火）〜12月31日（木）\n付与上限：200ポイント／回および期間",
+      "period_evidence_quote": "有効期間：12月1日（火）〜12月31日（木）",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}

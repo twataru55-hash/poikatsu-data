@@ -1,0 +1,42 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "au-pay",
+        "ponta"
+      ],
+      "title": "はるやま au PAYでPontaポイント最大10%還元",
+      "benefit": {
+        "rate_max": 10,
+        "rate_text": "最大10％（20pt／200円）還元",
+        "cap_per_use": 1000,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "haruyama"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-13T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "コード支払い1回税込3,000円以上。アリオ八尾/葛西・ファイテン・オンライン除く",
+      "official_url": "https://media.aupay.wallet.auone.jp/lp/campaign/202611_haruyama",
+      "evidence_quote": "期間中、「はるやま」の対象店舗で、1回3,000円（税込）以上をau PAY（コード支払い）で決済すると200円（税込）ごとにポイント還元 Pontaポイント最大10％還元！",
+      "period_evidence_quote": "キャンペーン期間：2026/11/13（金）▶2027/1/11（月・祝）",
+      "entry_evidence_quote": "期間中、「はるやま」の対象店舗で、1回3,000円（税込）以上をau PAY（コード支払い）で決済すると200円（税込）ごとにポイント還元 Pontaポイント最大10％還元！",
+      "confidence": "confirmed"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "髙島屋グループ 第1弾 抽選で最大3,000pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で最大3,000pt",
+        "cap_per_use": null,
+        "cap_total": 3000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://ent.campaign.docomo.ne.jp/?campaignId=f5bba9bc5de339146d7d195e95b0420413b14226000514df887af9542f8d0f0a",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "conditions": "髙島屋対象店限定(JR名古屋・いよてつ等除く)。dポイントカード提示100pt以上",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_7/takashimaya_261216_7968/index.html",
+      "evidence_quote": "第1弾期間：2026年12月16日（水）～12月31日（木） 抽選で最大3,000ポイントGET！ 1等 3,000ポイント×50名さま 2等 100ポイント×1,500名さま",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "髙島屋グループ 第2弾 抽選で最大3,000pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で最大3,000pt",
+        "cap_per_use": null,
+        "cap_total": 3000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-03T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://ent.campaign.docomo.ne.jp/?campaignId=f5bba9bc5de339146d7d195e95b0420413b14226000514df887af9542f8d0f0a",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "conditions": "髙島屋対象店限定(博多リバレイン・JU米子は1/2〜)。カード提示100pt以上",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_7/takashimaya_261216_7968/index.html",
+      "evidence_quote": "STEP3 第2弾の期間中に、dポイント100ポイント以上ためる 第2弾期間：2027年1月3日（日）～1月18日（月） ※博多リバレインモール by TAKASHIMAYA・JU米子髙島屋は1月2日（土）より営業・キャンペーン対象です。 抽選で最大3,000ポイントGET！ 1等 3,000ポイント×50名さま 2等 100ポイント×1,500名さま",
+      "period_evidence_quote": "第2弾：2027年1月3日（日）～2027年1月18日（月）",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "髙島屋グループ 第1・2弾参加でもれなく100pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "もれなく100pt",
+        "cap_per_use": null,
+        "cap_total": 100,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://ent.campaign.docomo.ne.jp/?campaignId=f5bba9bc5de339146d7d195e95b0420413b14226000514df887af9542f8d0f0a",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "conditions": "髙島屋対象店限定(一部除外)。第1・2弾各100pt以上獲得で進呈",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_7/takashimaya_261216_7968/index.html",
+      "evidence_quote": "さらに、第1弾・第2弾の両方でキャンペーン条件を達成された方には、もれなく100ポイントを進呈します。",
+      "period_evidence_quote": "第1弾：2026年12月16日（水）～2026年12月31日（木）\n第2弾：2027年1月3日（日）～2027年1月18日（月）",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}

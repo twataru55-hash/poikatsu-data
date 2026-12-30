@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "au-pay",
+        "ponta"
+      ],
+      "title": "ホームセンターアグロ × au PAY",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で最大10,000Pontaポイント",
+        "cap_per_use": null,
+        "cap_total": 10000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-19T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ホームセンターアグロ対象店限定(畑篠山店除く)。コード支払合計2千円以上",
+      "official_url": "https://aupay-cp.auone.jp/202611_agro",
+      "evidence_quote": "期間中、「ホームセンターアグロ」の対象店舗で合計2,000円（税込）以上をau PAY（コード支払い）で決済をすると、抽選で250名様に最大10,000Pontaポイントプレゼント！",
+      "period_evidence_quote": "2026年11月19日(木)～12月31日(木)",
+      "entry_evidence_quote": "期間中、「ホームセンターアグロ」の対象店舗で合計2,000円（税込）以上をau PAY（コード支払い）で決済をすると、抽選で250名様に最大10,000Pontaポイントプレゼント！",
+      "confidence": "unconfirmed"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "vpoint"
+      ],
+      "title": "DRUGユタカ 花王超ポイント還元祭",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "最大600pt/回（税込3,000円以上）",
+        "cap_per_use": 600,
+        "cap_total": 1800,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "drug-yutaka"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "conditions": "要エントリー。花王対象品(一部除く)、Vポイントカード等提示。調剤店除く",
+      "official_url": "https://cpn.tsite.jp/detail/en910038410005",
+      "evidence_quote": "※1会計あたり、対象商品を税込3,000円以上お買い上げ頂くと600ポイント、税込2,000円以上で200ポイント、税込1,500円以上で100ポイントを付与いたします。",
+      "period_evidence_quote": "2026年12月1日（火）00:00～2026年12月31日（木）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

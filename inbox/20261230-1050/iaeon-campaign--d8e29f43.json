@@ -1,0 +1,43 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "aeon-pay",
+        "waon-point"
+      ],
+      "title": "AEON Pay決済感謝デールーレット",
+      "benefit": {
+        "rate_max": 100,
+        "rate_text": "抽選で最大全額（2等5％・3等1pt）",
+        "cap_per_use": 50000,
+        "cap_total": 50000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "aeon",
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "毎月20・30日、iAEON/イオンウォレットのAEON Pay。フジグラン除く",
+      "official_url": "https://www.aeon.com/aeonapp/campaign/kansyadayroulette/",
+      "evidence_quote": "期間中に対象店舗でAEON Payのご利用で、抽選で最大全額ポイントバック！",
+      "period_evidence_quote": "毎月20日・30日",
+      "entry_evidence_quote": "・ご応募は不要です。",
+      "confidence": "confirmed"
+    }
+  ]
+}

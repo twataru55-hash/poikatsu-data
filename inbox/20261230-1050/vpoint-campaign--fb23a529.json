@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "vpoint"
+      ],
+      "title": "KFC ID連携キャンペーン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選でVポイント330pt",
+        "cap_per_use": null,
+        "cap_total": 330,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "kfc"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-12T10:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "購入前KFCアプリV会員連携＆会員証提示で税抜200円以上購入。一部店除く",
+      "official_url": "https://cpn.tsite.jp/page/pg910040546004",
+      "evidence_quote": "抽選で30,000名様にVポイント330ポイントをプレゼント！",
+      "period_evidence_quote": "2026/11/12 10:00:00 ~ 12/31 23:59:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

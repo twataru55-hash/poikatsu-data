@@ -1,0 +1,252 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン新年祭 揚げ物・中華まん等クーポン抽選",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で100〜200円引きクーポン",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-01T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "対象商品購入で次回使える値引きクーポン抽選。数量限定",
+      "official_url": "https://www.sej.co.jp/cmp/7fuku2612.html",
+      "evidence_quote": "数量限定！期間中、対象商品を買ってシールをめくると、次回から使える対象の揚げ物・中華まん・セブンカフェベーカリー値引きクーポンが必ず当たります。",
+      "period_evidence_quote": "2027年1月1日（金）～ 1月31日（日）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "lottery",
+      "brand_ids": [],
+      "title": "セブン お正月三が日限定 お年玉抽選",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で15,000円・最大115円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-01T00:00:00+09:00",
+        "end": "2027-01-03T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2027-01-03T23:59:59+09:00"
+      },
+      "conditions": "セブン‐イレブンアプリで抽選参加。大吉1.5万円/中吉115円引/他5円引",
+      "official_url": "https://www.sej.co.jp/cmp/7fuku2612.html",
+      "evidence_quote": "期間中、セブン‐イレブンアプリを開いて抽選に参加すると、大吉 毎⽇77名様にお年玉15,000円、中吉 毎日1,000名様に115円引きお買い物クーポン、大吉・中吉以外の方全員に5円引きお買い物クーポンが当たります。",
+      "period_evidence_quote": "2027年1月1日（金）～1月3日（日）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンアプリ限定 お菓子1品無料クーポン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のお菓子1品無料",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-01T00:00:00+09:00",
+        "end": "2027-01-03T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "セブン‐イレブンアプリ会員限定。1月1〜3日の各当日限り有効",
+      "official_url": "https://www.sej.co.jp/cmp/7fuku2612.html",
+      "evidence_quote": "セブン‐イレブンアプリ会員にもれなく、1月1日（金）・1月2日（土）・1月3日（日）に当日限り使える対象のお菓子1品無料クーポンを配信します。",
+      "period_evidence_quote": "2027年1月1日（金）～1月3日（日）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "paypay",
+        "paypay-point"
+      ],
+      "title": "セブン‐イレブンPayPayジャンボ",
+      "benefit": {
+        "rate_max": 100,
+        "rate_text": "抽選で最大100％（1〜3等）",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-03T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "セブン‐イレブンアプリからPayPayで税込700円以上支払い。条件あり",
+      "official_url": "https://www.sej.co.jp/cmp/7fuku2612.html",
+      "evidence_quote": "セブン‐イレブンでアプリから税込700円以上PayPayで支払うと、抽選で最大全額戻ってくる。",
+      "period_evidence_quote": "12月26日（土）～2027年1月3日（日）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド15%引き",
+      "benefit": {
+        "rate_max": 15,
+        "rate_text": "標準価格（税抜）から15％引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "対象のセブンプレミアムゴールド惣菜・食パン・冷凍食品・アイス",
+      "official_url": "https://www.sej.co.jp/cmp/7fuku2612.html",
+      "evidence_quote": "期間中、対象のセブンプレミアムゴールドのお惣菜・食パン・冷凍食品・アイスクリームがセブン‐イレブン標準価格（税抜）から15%引きになります。",
+      "period_evidence_quote": "12月26日（土）～2027年1月4日（月）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン スイーツまとめ買いセール",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "2個50円引き・3個100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-28T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "対象のスイーツを一度に2個または3個購入（組合せ自由）",
+      "official_url": "https://www.sej.co.jp/cmp/7fuku2612.html",
+      "evidence_quote": "期間中、対象のスイーツを一度に2個（組合せ自由）買うと50円引き、一度に3個（組合せ自由）買うと100円引きとなります。",
+      "period_evidence_quote": "12月28日（月）～2027年1月4日（月）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン ハーゲンダッツ2個100円引き",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-28T00:00:00+09:00",
+        "end": "2027-01-03T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "対象のハーゲンダッツを一度に2個購入（組合せ自由）",
+      "official_url": "https://www.sej.co.jp/cmp/7fuku2612.html",
+      "evidence_quote": "期間中、対象のハーゲンダッツを1度に2個（組合せ自由）買うと、100円引きとなります。",
+      "period_evidence_quote": "12月28日（月）～2027年1月3日（日）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

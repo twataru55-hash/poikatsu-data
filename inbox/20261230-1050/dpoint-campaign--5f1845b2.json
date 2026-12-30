@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "北田辺味道館・まねき屋宝塚店 土曜dポイント2倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント2倍（通常1倍＋特典1倍）",
+        "cap_per_use": null,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "北田辺味道館・まねき屋宝塚店限定。毎週土曜、dポイントカード等提示",
+      "official_url": "https://www.docomo.ne.jp/campaign_event/kansai/misugiya_261202/",
+      "evidence_quote": "期間中の毎週土曜日に北田辺味道館・まねき屋宝塚店で、お会計の際にdポイントカード（※）をご提示いただき、dポイント（通常ポイント）が1ポイント以上たまるお買物をしていただくとdポイントを2倍（通常ポイント：1倍、キャンペーンポイント（期間・用途限定ポイント）：1倍）進呈します。",
+      "period_evidence_quote": "2026年12月1日（火）～2026年12月31日（木）",
+      "entry_evidence_quote": "エントリーは不要です。",
+      "confidence": "unconfirmed"
+    }
+  ]
+}

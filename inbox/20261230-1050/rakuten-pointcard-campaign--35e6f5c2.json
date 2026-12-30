@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "タリーズコーヒー 楽天ポイント2倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "楽天ポイント2倍（通常1倍＋特典1倍）",
+        "cap_per_use": null,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pp/tullys/20261201?ekey=mp_on",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "conditions": "タリーズ対象店限定(一部除外)。楽天ポイントカード提示or公式アプリ連携200円以上",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/tullys/20261201/",
+      "evidence_quote": "楽天ポイントを通常の2倍分進呈",
+      "period_evidence_quote": "2026年12月1日（火）0:00～2026年12月31日（木）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}
