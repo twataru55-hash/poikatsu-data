@@ -1,0 +1,544 @@
+[
+  {
+    "id": "cp-038673f4a8",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 還元率が大きい（100%）ため確認が必要",
+      "V10 期間上限が大きい（100000）ため確認が必要",
+      "V12 公式で確認できていない（unconfirmed）",
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "paypay-event",
+    "title": "ジーユーでPayPayスクラッチくじ"
+  },
+  {
+    "id": "cp-934c5266d4",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "paypay-event",
+    "title": "ジーユー ソフトバンク限定PayPayクーポン"
+  },
+  {
+    "id": "cp-11ddec033f",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン新年祭 揚げ物・中華まん等クーポン抽選"
+  },
+  {
+    "id": "cp-f66916c9f8",
+    "result": "discard",
+    "match": "new",
+    "reasons": [
+      "V01 形式エラー: brand_ids: [] should be non-empty"
+    ],
+    "source": "seven-offers",
+    "title": "セブン お正月三が日限定 お年玉抽選"
+  },
+  {
+    "id": "cp-37a54ec35b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンアプリ限定 お菓子1品無料クーポン"
+  },
+  {
+    "id": "cp-33016b4f92",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V10 還元率が大きい（100%）ため確認が必要"
+    ],
+    "source": "seven-offers",
+    "title": "セブン‐イレブンPayPayジャンボ"
+  },
+  {
+    "id": "cp-92109c2736",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド15%引き"
+  },
+  {
+    "id": "cp-7cae5babaa",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン スイーツまとめ買いセール"
+  },
+  {
+    "id": "cp-6373c6525c",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブン ハーゲンダッツ2個100円引き"
+  },
+  {
+    "id": "cp-0c3bc2b6e3",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 期間上限が大きい（10000）ため確認が必要",
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ],
+    "source": "dpoint-campaign",
+    "title": "マツキヨココカラ 富士フイルム+500pt"
+  },
+  {
+    "id": "cp-152b391967",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "rakuten-pay-campaign",
+    "title": "かねひで 楽天ペイ抽選で商品券1,000円分"
+  },
+  {
+    "id": "cp-d9e7fb4493",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "rakuten-pointcard-campaign",
+    "title": "ENEOS はじめて楽天ポイント提示で抽選1,000pt"
+  },
+  {
+    "id": "cp-9e8bd9788c",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "rakuten-pointcard-campaign",
+    "title": "ENEOS モバイルEneKey初回発行・連携で200pt"
+  },
+  {
+    "id": "cp-c03be1d948",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 期間上限が大きい（10000）ため確認が必要",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "aupay-campaign",
+    "title": "ホームセンターアグロ × au PAY"
+  },
+  {
+    "id": "cp-f388a828a7",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 還元率が大きい（100%）ため確認が必要"
+    ],
+    "source": "vpoint-campaign",
+    "title": "Vポイント街のお店 最大100%ポイントバック"
+  },
+  {
+    "id": "cp-341f388795",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミマ 対象おむすび・パン＋飲料セット250円"
+  },
+  {
+    "id": "cp-4527519ff2",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "lawson-offers",
+    "title": "ローソン クリアアサヒ3本同時購入で30円引"
+  },
+  {
+    "id": "cp-e7e273f4af",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ ウィルキンソンエクストラ無料引換券"
+  },
+  {
+    "id": "cp-33eb5eeb38",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ 明治ヘモグロビンA1c対策無料引換券"
+  },
+  {
+    "id": "cp-89749b616f",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ 大粒ラムネシリーズ無料引換券"
+  },
+  {
+    "id": "cp-a87dd306cc",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ 明治R-1ドリンク等無料引換券"
+  },
+  {
+    "id": "cp-edad42fdf6",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ 森永アロエヨーグルト無料引換券"
+  },
+  {
+    "id": "cp-f1022347c8",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ ロッテクランキー無料引換券"
+  },
+  {
+    "id": "cp-86d967460b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "ponta-campaign",
+    "title": "ローソンストア100 ボーナスポイント商品"
+  },
+  {
+    "id": "cp-2baab3ee79",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）",
+      "V07 根拠の近くに還元率 100 が見つからない",
+      "V10 還元率が大きい（100%）ため確認が必要",
+      "V10 期間上限が大きい（50000）ため確認が必要"
+    ],
+    "source": "iaeon-campaign",
+    "title": "AEON Pay決済感謝デールーレット"
+  },
+  {
+    "id": "cp-8cfe68a163",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンカフェ セレクトブレンド30円引き"
+  },
+  {
+    "id": "cp-92500fc401",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V08 応募締切が終了日より後",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "dpoint-campaign",
+    "title": "髙島屋グループ 第1弾 抽選で最大3,000pt"
+  },
+  {
+    "id": "cp-129f2c17cb",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "dpoint-campaign",
+    "title": "髙島屋グループ 第2弾 抽選で最大3,000pt"
+  },
+  {
+    "id": "cp-8d81df89ea",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V05 エントリーURLが開けない: HTTP 405",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "dpoint-campaign",
+    "title": "髙島屋グループ 第1・2弾参加でもれなく100pt"
+  },
+  {
+    "id": "cp-dc22a72870",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "rakuten-pay-campaign",
+    "title": "楽天ペイへようこそ＆おかえりキャンペーン"
+  },
+  {
+    "id": "cp-f73ce575e8",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "rakuten-pointcard-campaign",
+    "title": "タリーズコーヒー 楽天ポイント2倍"
+  },
+  {
+    "id": "cp-b65cab0e37",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "aupay-campaign",
+    "title": "はるやま au PAYでPontaポイント最大10%還元"
+  },
+  {
+    "id": "cp-6133b1acf1",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "vpoint-campaign",
+    "title": "DRUGユタカ 花王超ポイント還元祭"
+  },
+  {
+    "id": "cp-17a045bcbd",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミペイ キレートレモンゼリー2種30円引き"
+  },
+  {
+    "id": "cp-7f635b484a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミペイ キレートレモン2種30円引き"
+  },
+  {
+    "id": "cp-5f58786e85",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミペイ マルちゃん対象5品50円引き"
+  },
+  {
+    "id": "cp-6da169603e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミペイ アリナミンV&V NEW 150円引き"
+  },
+  {
+    "id": "cp-868114769c",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミペイ 日清完全メシ対象4品100円引き"
+  },
+  {
+    "id": "cp-b01c4d3c55",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミペイ チョコラBB対象4品100円引き"
+  },
+  {
+    "id": "cp-a8b154b53d",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミペイ チョコラBB対象2品150円引き"
+  },
+  {
+    "id": "cp-d5dfca41ea",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミペイ 日清焼そばU.F.O.3品50円引き"
+  },
+  {
+    "id": "cp-9d6dd2b0a3",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミペイ 1日分のビタミンゼリー4品40円引き"
+  },
+  {
+    "id": "cp-0da997d715",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミペイ ころじゃが2種30円引き"
+  },
+  {
+    "id": "cp-f9a0e14bd2",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミペイ C1000対象4品30円引き"
+  },
+  {
+    "id": "cp-c0869b0627",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ファミペイ PLUSカルピス3品30円引き"
+  },
+  {
+    "id": "cp-79155217a4",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "lawson-offers",
+    "title": "ローソン 贅沢搾りプレミアム2本同時で30円引"
+  },
+  {
+    "id": "cp-495e127e54",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ金土日 AEON Payコード決済10倍"
+  },
+  {
+    "id": "cp-7287383672",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ金土日 モバイルオーダーAEON Pay20倍"
+  },
+  {
+    "id": "cp-ae6ffb7646",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "paypay-event",
+    "title": "PayPayステップ"
+  },
+  {
+    "id": "cp-fed02b1b51",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V12 公式で確認できていない（unconfirmed）",
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ],
+    "source": "dpoint-campaign",
+    "title": "北田辺味道館・まねき屋宝塚店 土曜dポイント2倍"
+  },
+  {
+    "id": "cp-7441ad72d9",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 期間上限が大きい（10000）ため確認が必要"
+    ],
+    "source": "rakuten-pay-campaign",
+    "title": "楽天ペイ 異なる3つのお店で抽選1万ポイント"
+  },
+  {
+    "id": "cp-ea3237c082",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "rakuten-pointcard-campaign",
+    "title": "ツルハグループ 抽選で総額1,000万pt"
+  },
+  {
+    "id": "cp-ce16fa6a8a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V07 同一企画の期間根拠に終了日が見つからない"
+    ],
+    "source": "vpoint-campaign",
+    "title": "KFC ID連携キャンペーン"
+  }
+]
