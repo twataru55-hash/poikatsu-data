@@ -1,0 +1,1865 @@
+[
+  {
+    "id": "cp-a28daf9d7c",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "paypay-local",
+    "title": "入間市プレミアム付きデジタル商品券"
+  },
+  {
+    "id": "cp-0a9d07f7d8",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "iaeon-campaign",
+    "title": "AEON Pay 1.5％還元"
+  },
+  {
+    "id": "cp-126ec3b8c8",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V07 同一企画の期間根拠に終了日が見つからない",
+      "V10 期間上限が大きい（100000）ため確認が必要"
+    ],
+    "source": "vpoint-campaign",
+    "title": "ENEOS全額分ポイントバック抽選"
+  },
+  {
+    "id": "cp-825e576457",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "lawson-offers",
+    "title": "弁当・麺類・グラタン・ドリア63円引券"
+  },
+  {
+    "id": "cp-6bfc000422",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金のハンバーグ"
+  },
+  {
+    "id": "cp-cd72997e80",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金のとろっと味玉"
+  },
+  {
+    "id": "cp-d55f63a0c0",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金の角切りメンマ"
+  },
+  {
+    "id": "cp-5e8ae8deb3",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金のビーフシチュー"
+  },
+  {
+    "id": "cp-d40324da62",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金の海老チリソース"
+  },
+  {
+    "id": "cp-59f26c644a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金の豚角煮"
+  },
+  {
+    "id": "cp-80d9005caf",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金のチーズハンバーグ"
+  },
+  {
+    "id": "cp-623d0a06ad",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金の厚切りチャーシュー"
+  },
+  {
+    "id": "cp-c96cbba6a0",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金のビーフカレー"
+  },
+  {
+    "id": "cp-cb51adae4f",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金のウインナー"
+  },
+  {
+    "id": "cp-11fc6e1bb3",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金の濃厚豚骨魚介スープ"
+  },
+  {
+    "id": "cp-b107a30b30",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金のつけ麺"
+  },
+  {
+    "id": "cp-a209d4f691",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金の食パン4枚入"
+  },
+  {
+    "id": "cp-3dd604d184",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金の食パン2枚入"
+  },
+  {
+    "id": "cp-80a1da5292",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金のマルゲリータ"
+  },
+  {
+    "id": "cp-e6c730be5a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金のボロネーゼ"
+  },
+  {
+    "id": "cp-a55741dfc0",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金の蟹トマトクリーム"
+  },
+  {
+    "id": "cp-fefe596156",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金のきのこクリーム生パスタ"
+  },
+  {
+    "id": "cp-77a06f6cae",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金のサーモンクリーム生パスタ"
+  },
+  {
+    "id": "cp-0ab3f1c63e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金の濃厚つけめん"
+  },
+  {
+    "id": "cp-faaf08f29b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金のアイス ワッフルコーン マダガスカルバニラ"
+  },
+  {
+    "id": "cp-fa61fdc95f",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "セブンプレミアムゴールド 金のアイス あずき最中"
+  },
+  {
+    "id": "cp-6b173f6332",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "mcdonalds-offers",
+    "title": "390ペア（サンキューペア）"
+  },
+  {
+    "id": "cp-a99d911b45",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ],
+    "source": "paypay-local",
+    "title": "プレミアム付き荒川区内共通デジタルお買い物券"
+  },
+  {
+    "id": "cp-684741b9f7",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "iaeon-campaign",
+    "title": "iAEONお買い物ポイント抽選"
+  },
+  {
+    "id": "cp-2d9fd3a510",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "明治おいしい牛乳900ml"
+  },
+  {
+    "id": "cp-70fb762d7b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "明治おいしい牛乳450ml"
+  },
+  {
+    "id": "cp-8f5e66610e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "榮太樓 和菓子屋のこだわりぜんざい 130G"
+  },
+  {
+    "id": "cp-20d01ca0fd",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "榮太樓 和菓子屋のこだわりぜんざい 130G ポイント還元"
+  },
+  {
+    "id": "cp-e1389274bd",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "明治 メルティーキッスパーティーアソート袋 121G"
+  },
+  {
+    "id": "cp-3c8f51bdd1",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "白鶴　大吟醸 720ML"
+  },
+  {
+    "id": "cp-24680726bc",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "白鶴　大吟醸 720ML ポイント還元"
+  },
+  {
+    "id": "cp-bcdf4d5c81",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "月桂冠 つきパック 900ML"
+  },
+  {
+    "id": "cp-76205e617e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "白鶴まるパック 900ML"
+  },
+  {
+    "id": "cp-f8a709ccb4",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "白鶴まるパック 900ML ポイント還元"
+  },
+  {
+    "id": "cp-9d0ab31cc3",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "月桂冠 つきパック 2000ML"
+  },
+  {
+    "id": "cp-1d8908ef5e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "白鶴まるパック 2000ML"
+  },
+  {
+    "id": "cp-0ce7170367",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "白鶴まるパック 2000ML ポイント還元"
+  },
+  {
+    "id": "cp-0f38089f18",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "清洲桜 信長鬼ころしパック 2000ML"
+  },
+  {
+    "id": "cp-de343864fd",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "清洲桜 信長鬼ころしパック 2000ML ポイント還元"
+  },
+  {
+    "id": "cp-42e69acd3b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "清洲桜 信長鬼ころしパック 1000ML"
+  },
+  {
+    "id": "cp-8613847c19",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "清洲桜 信長鬼ころしパック 1000ML ポイント還元"
+  },
+  {
+    "id": "cp-921f110d79",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "アサヒ ワンダ　金の微糖 185g"
+  },
+  {
+    "id": "cp-8f09e18e3c",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "アサヒ ワンダ　金の微糖 185g ポイント還元"
+  },
+  {
+    "id": "cp-ce42f8bb03",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "アサヒ ワンダ　モーニングショット 185g"
+  },
+  {
+    "id": "cp-20d01ca0fd",
+    "result": "same",
+    "source": "familymart-offers"
+  },
+  {
+    "id": "cp-3b0b89fcf8",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "アサヒ カルピスウォーター 500ML"
+  },
+  {
+    "id": "cp-20d01ca0fd",
+    "result": "same",
+    "source": "familymart-offers"
+  },
+  {
+    "id": "cp-2773033148",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 カップヌードル 78G"
+  },
+  {
+    "id": "cp-dbe8c2e9cc",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 カップヌードル　カレー 87G"
+  },
+  {
+    "id": "cp-fe102b4d3e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 カップヌードル　シーフード 75G"
+  },
+  {
+    "id": "cp-42c24831f8",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 カップヌードル　チリトマト 76G"
+  },
+  {
+    "id": "cp-9be03b96a2",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 カップヌードル　トムヤムクン 75G"
+  },
+  {
+    "id": "cp-71d64b2cec",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "エスビー食品 町中華　ニュータンタンメシ 165G"
+  },
+  {
+    "id": "cp-28e3782d4f",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "エスビー食品 町中華　ルース飯 175G"
+  },
+  {
+    "id": "cp-b16724afac",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "エスビー食品 町中華　スタカレー 165G"
+  },
+  {
+    "id": "cp-184ecb9249",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "エスビー食品 ご当地ラー飯　宮崎辛麺式 200G"
+  },
+  {
+    "id": "cp-ac79b0f1a0",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "明治 まるごと野菜　完熟トマトのミネストローネ 200G"
+  },
+  {
+    "id": "cp-6403dfa57e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "明治 まるごと野菜　じっくり煮込んだポトフ 200G"
+  },
+  {
+    "id": "cp-44b485346c",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ハウス 北海道シチュー　クリーム 250G"
+  },
+  {
+    "id": "cp-36708aef32",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "大塚食品 和のボンカレー　こだわりだしの和風カレー 210G"
+  },
+  {
+    "id": "cp-0ed1b50cc1",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "大塚食品 ボンカレーゴールド中辛 180G"
+  },
+  {
+    "id": "cp-df851dc9ab",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ハウス レトルトジャワカレー　中辛 200G"
+  },
+  {
+    "id": "cp-b029705a52",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "明治 まるごと野菜　7種の彩り野菜カレー 190G"
+  },
+  {
+    "id": "cp-679159ed5f",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "グリコ ビーフカレーLEE大盛り辛さ×20倍 230G"
+  },
+  {
+    "id": "cp-b7e361747b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ハウス でか盛りカレー 400G"
+  },
+  {
+    "id": "cp-f2885a5351",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "グリコ クレアおばさんのコーンチャウダー 180G"
+  },
+  {
+    "id": "cp-76d3f91549",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ブレンディ フォーミー　ブラック 10P"
+  },
+  {
+    "id": "cp-0af3415826",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ちょっと贅沢な珈琲店ブラックインボックス16本 16P"
+  },
+  {
+    "id": "cp-98ce3a0eca",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ブレンディ カフェラトリー　マカダミアホワイトショコララテ 6P"
+  },
+  {
+    "id": "cp-da5f182b86",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ブレンディ カフェラトリースティック　アールグレイティーラテ 6P"
+  },
+  {
+    "id": "cp-3aa05cf792",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ちょっと贅沢な珈琲店　スティックブラック　ブレイク 8P"
+  },
+  {
+    "id": "cp-1bdbcd0d5b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ブレンディマイボトルスティックいいこと毎日ブレンド 6P"
+  },
+  {
+    "id": "cp-6412bef3dc",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ブレンディマイボトルスティックいいこと毎日紅茶6本 6P"
+  },
+  {
+    "id": "cp-b4017ae3cf",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "味の素 白がゆ 250G"
+  },
+  {
+    "id": "cp-695b9bdb9e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "味の素 梅がゆ 250G"
+  },
+  {
+    "id": "cp-b17dba15bb",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "味の素 玉子がゆ 250G"
+  },
+  {
+    "id": "cp-aee51fd2c5",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "味の素 紅鮭がゆ 250G"
+  },
+  {
+    "id": "cp-3810f7a2e4",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "味の素 ごちかゆ　だし香る　4種具材の生姜鶏がゆ 220G"
+  },
+  {
+    "id": "cp-95fe69ebad",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "味の素 ごちかゆ　豆とキノコの完熟トマトがゆ 220G"
+  },
+  {
+    "id": "cp-f39b23a90a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "キリンビール 氷結無糖レモン4％ 350ML"
+  },
+  {
+    "id": "cp-f8abae5c74",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "キリンビール 氷結無糖レモン7％ 350ML"
+  },
+  {
+    "id": "cp-425cb1c706",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "キリンビール 氷結無糖グレープフルーツ7％ 350ML"
+  },
+  {
+    "id": "cp-a616739caf",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "キリンビール 氷結シチリア産レモン 350ML"
+  },
+  {
+    "id": "cp-419811416f",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "キリンビール 氷結グレープフルーツ 350ML"
+  },
+  {
+    "id": "cp-b90c88303d",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "キリンビール 氷結無糖レモン4％ 500ML"
+  },
+  {
+    "id": "cp-8fcbfa3b7b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "キリンビール 氷結無糖レモン7％ 500ML"
+  },
+  {
+    "id": "cp-176660768f",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "キリンビール 氷結無糖グレープフルーツ7％ 500ML"
+  },
+  {
+    "id": "cp-498df8a04e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "キリンビール 氷結シチリア産レモン 500ML"
+  },
+  {
+    "id": "cp-3bb5393e82",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "キリンビール 氷結グレープフルーツ 500ML"
+  },
+  {
+    "id": "cp-fa3611c680",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "アサヒビール ドライゼロ 350ML"
+  },
+  {
+    "id": "cp-107bd72e23",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "アサヒビール アサヒゼロ 350ML"
+  },
+  {
+    "id": "cp-d6b7d8a182",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "アサヒビール ドライゼロ 500ML"
+  },
+  {
+    "id": "cp-2d63e0993c",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "アサヒビール アサヒゼロ 500ML"
+  },
+  {
+    "id": "cp-18bcece2b3",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "森永製菓 バニラモナカジャンボ 150ML"
+  },
+  {
+    "id": "cp-73f4eda11f",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "森永製菓 板チョコアイス 70ML"
+  },
+  {
+    "id": "cp-8dd89bc488",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "森永乳業 ピノ 10ML*6"
+  },
+  {
+    "id": "cp-f4f97a68de",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "森永乳業 パルムチョコレートバー 80ML"
+  },
+  {
+    "id": "cp-57f25eeb38",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "明治 ブルガリアフローズンヨーグルトデザート　冬限定 80ML"
+  },
+  {
+    "id": "cp-21266e2b5e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "明治 エッセルスーパーカップ超バニラ 200ML"
+  },
+  {
+    "id": "cp-27ed80d448",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "グリコ ジャイアントコーン 140ML"
+  },
+  {
+    "id": "cp-f0cdfe0161",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ロッテ モナ王バニラ 160ML"
+  },
+  {
+    "id": "cp-1713c35f07",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "森永製菓 チョコモナカジャンボ 150ML"
+  },
+  {
+    "id": "cp-317edbb9d4",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ハーゲンダッツ ミニカップ バニラ 110ML"
+  },
+  {
+    "id": "cp-7578efd78a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ハーゲンダッツ ミニカップ ストロベリー 110ML"
+  },
+  {
+    "id": "cp-3b43c10a5e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ハーゲンダッツ ミニカップ グリーンティー 110ML"
+  },
+  {
+    "id": "cp-7537d4d3d4",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "ハーゲンダッツ ミニカップ クッキー＆クリーム 110ML"
+  },
+  {
+    "id": "cp-b5a966636f",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "コカ・コーラ 1.5L"
+  },
+  {
+    "id": "cp-22a148d448",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "キーコーヒー ドリップオン トラジャブレンド ペルタリアン 5P"
+  },
+  {
+    "id": "cp-7ab2d6dad2",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "キーコーヒー ドリップオン トラジャブレンド ペルタリアン 5P ポイント還元"
+  },
+  {
+    "id": "cp-d1015188fb",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "キーコーヒー ドリップオン バラエティパック 5P"
+  },
+  {
+    "id": "cp-7ab2d6dad2",
+    "result": "same",
+    "source": "familymart-offers"
+  },
+  {
+    "id": "cp-d5a0d770b2",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "キーコーヒー DOORS+ ドリップオンカフェインレス深いコクのブレンド 5P"
+  },
+  {
+    "id": "cp-7ab2d6dad2",
+    "result": "same",
+    "source": "familymart-offers"
+  },
+  {
+    "id": "cp-3120d0208e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "黄桜 辛口一献カップ 200ML"
+  },
+  {
+    "id": "cp-3c5be4d180",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "コノスル　マルベック ビシクレタ リミテッド・エディション 750ML"
+  },
+  {
+    "id": "cp-db1c9c4f4d",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "コノスル　マルベック ビシクレタ リミテッド・エディション 750ML"
+  },
+  {
+    "id": "cp-316c12770f",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "スマイル コノスル シャルドネ ビシクレタ 750ML"
+  },
+  {
+    "id": "cp-ba6961edd1",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "スマイル コノスル シャルドネ ビシクレタ 750ML ポイント還元"
+  },
+  {
+    "id": "cp-758d060f5d",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "スマイル コノスル カベルネ・ソーヴィニヨン ビシクレタ 750ML"
+  },
+  {
+    "id": "cp-7ab2d6dad2",
+    "result": "same",
+    "source": "familymart-offers"
+  },
+  {
+    "id": "cp-61266bca28",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "メルシャン フロンテラ　カベルネ・ソーヴィニヨン 750ML"
+  },
+  {
+    "id": "cp-e1bf4279dc",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "メルシャン フロンテラ　シャルドネ 750ML"
+  },
+  {
+    "id": "cp-2e4020b6ca",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "スマイル コノスル オーガニック カベルネ＆カルメネール＆シラー 375ML"
+  },
+  {
+    "id": "cp-f3630b4b66",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "スマイル コノスル オーガニック カベルネ＆カルメネール＆シラー 375ML"
+  },
+  {
+    "id": "cp-f505799f1b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "スマイル コノスル オーガニック シャルドネ 375ML"
+  },
+  {
+    "id": "cp-7ab2d6dad2",
+    "result": "same",
+    "source": "familymart-offers"
+  },
+  {
+    "id": "cp-8a11b1b175",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "佐藤製薬 ユンケル滋養液ゴールドMX 50ML"
+  },
+  {
+    "id": "cp-4a89d29810",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "佐藤製薬 ユンケル滋養液ゴールドMX 50ML ポイント還元"
+  },
+  {
+    "id": "cp-933e0f44c2",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "マルマン マカ10000プレミアム 8粒"
+  },
+  {
+    "id": "cp-7ab2d6dad2",
+    "result": "same",
+    "source": "familymart-offers"
+  },
+  {
+    "id": "cp-9db6453b52",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "大塚食品 マッチ 500ML"
+  },
+  {
+    "id": "cp-33c200a302",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "大塚食品 マッチ 500ML ポイント還元"
+  },
+  {
+    "id": "cp-46bb2a64f5",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "佐藤製薬 ユンケル滋養液ゴールド 50ML"
+  },
+  {
+    "id": "cp-7c73f4c6c9",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "佐藤製薬 ユンケル滋養液ゴールド 50ML ポイント還元"
+  },
+  {
+    "id": "cp-e2bcab670b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "エスビー食品 生風味からし明太子 53.4G"
+  },
+  {
+    "id": "cp-fc4e4632c3",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "マ・マー トマトの果肉たっぷりのミートソース 260G"
+  },
+  {
+    "id": "cp-71343014ab",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "マ・マー トマトの果肉たっぷりのナポリタン 260G"
+  },
+  {
+    "id": "cp-4b92ded8ad",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "エスビー食品 よくばリッチ　にんにくトマト 180G"
+  },
+  {
+    "id": "cp-ce27a185a2",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 北のどん兵衛　きつねうどん 94G"
+  },
+  {
+    "id": "cp-6ab47e5063",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 北のどん兵衛　天ぷらそば 100G"
+  },
+  {
+    "id": "cp-4e3e2a251f",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛きつねうどん[東] 96G"
+  },
+  {
+    "id": "cp-3c8bc693b4",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛天ぷらそば[東] 100G"
+  },
+  {
+    "id": "cp-969215c440",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛きつねうどん[西] 95G"
+  },
+  {
+    "id": "cp-161005349a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛天ぷらそば [西] 100G"
+  },
+  {
+    "id": "cp-d53fa804fa",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛鬼かき揚げうどん 96G"
+  },
+  {
+    "id": "cp-e833fb44a7",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛特盛きつねうどん[東] 131G"
+  },
+  {
+    "id": "cp-4a79435d88",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛特盛天ぷらそば[東] 143G"
+  },
+  {
+    "id": "cp-cea869ce46",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛特盛きつねうどん[西] 130G"
+  },
+  {
+    "id": "cp-7e0d07e62d",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛特盛天ぷらそば[西] 142G"
+  },
+  {
+    "id": "cp-903b20694b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛特盛鬼かき揚げうどん 136G"
+  },
+  {
+    "id": "cp-70618f6b82",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛　かき揚げそば 101G"
+  },
+  {
+    "id": "cp-8568ca0a06",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛　きつねうどん 93G"
+  },
+  {
+    "id": "cp-12310ffce9",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛　肉うどん 86G"
+  },
+  {
+    "id": "cp-0d1afd4893",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛　きつねそば 79G"
+  },
+  {
+    "id": "cp-06bd6571fd",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "familymart-offers",
+    "title": "日清 どん兵衛　鴨だしそば 103G"
+  },
+  {
+    "id": "cp-e9dd8ecdfd",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "伊藤園 エビアン 330ML"
+  },
+  {
+    "id": "cp-d1221eb906",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "伊藤園 エビアン 330ML ポイント還元"
+  },
+  {
+    "id": "cp-10b90d33c3",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "伊藤園 タリーズブラック 390ML"
+  },
+  {
+    "id": "cp-2293fdfe8f",
+    "result": "accept",
+    "match": "changed",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "伊藤園 タリーズブラック 390ML ポイント還元"
+  },
+  {
+    "id": "cp-8169aeb911",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 還元率が大きい（20%）ため確認が必要",
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ],
+    "source": "paypay-event",
+    "title": "Nオーガニック対象商品 最大20％還元"
+  },
+  {
+    "id": "cp-3207abc5fc",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V07 同一企画の期間根拠に終了日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "vpoint-campaign",
+    "title": "焼肉いちばん＋１回"
+  },
+  {
+    "id": "cp-25d62df3ec",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "lawson-offers",
+    "title": "対象どん兵衛2個同時購入"
+  },
+  {
+    "id": "cp-90532d4351",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "lawson-offers",
+    "title": "対象どん兵衛3個同時購入"
+  },
+  {
+    "id": "cp-4399bd0613",
+    "result": "discard",
+    "match": "new",
+    "reasons": [
+      "V01 形式エラー: brand_ids: [] should be non-empty"
+    ],
+    "source": "seven-offers",
+    "title": "初夢福 ラッキー賞 セブン‐イレブン専用QUOカードPay"
+  },
+  {
+    "id": "cp-9746e5e4c1",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "mcdonalds-offers",
+    "title": "夜マック ポテナゲ大"
+  },
+  {
+    "id": "cp-e2f4289ca3",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "mcdonalds-offers",
+    "title": "夜マック ポテナゲ特大"
+  },
+  {
+    "id": "cp-92e7f4e8c8",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "paypay-local",
+    "title": "すみだプレミアム付デジタル商品券"
+  },
+  {
+    "id": "cp-fa24333288",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 期間上限が大きい（15000）ため確認が必要"
+    ],
+    "source": "familymart-offers",
+    "title": "Google Playギフトカード山分け"
+  },
+  {
+    "id": "cp-a805614a15",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 期間上限が大きい（20000）ため確認が必要",
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ],
+    "source": "paypay-event",
+    "title": "資生堂対象商品 最大10％PayPayポイント"
+  },
+  {
+    "id": "cp-bcff9fad21",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V07 同一企画の期間根拠に終了日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "vpoint-campaign",
+    "title": "ビッグボーイ・ヴィクトリアステーション＋１回"
+  },
+  {
+    "id": "cp-16196ee34b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "lawson-offers",
+    "title": "対象お菓子2個同時購入"
+  },
+  {
+    "id": "cp-8583b71f29",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "lawson-offers",
+    "title": "対象お菓子3個同時購入"
+  },
+  {
+    "id": "cp-ecee1ee36b",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "明治 おいしい牛乳450ml"
+  },
+  {
+    "id": "cp-136b9653dc",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "明治 おいしいミルクコーヒー450ml"
+  },
+  {
+    "id": "cp-80a66f4f07",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "明治 おいしいミルク紅茶450ml"
+  },
+  {
+    "id": "cp-33bccdcf0a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "明治 おいしい牛乳900ml"
+  },
+  {
+    "id": "cp-3259009388",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "paypay-local",
+    "title": "文京区共通デジタル商品券"
+  },
+  {
+    "id": "cp-b28a6164c6",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "familymart-offers",
+    "title": "月末月初のPOSAカード特典"
+  },
+  {
+    "id": "cp-c79ac8d6a5",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 期間上限が大きい（20000）ため確認が必要",
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ],
+    "source": "paypay-event",
+    "title": "コーセー対象商品 最大10％PayPayポイント"
+  },
+  {
+    "id": "cp-92f182efca",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "vpoint-campaign",
+    "title": "Vポイント祭 福福キャンペーン 期間②"
+  },
+  {
+    "id": "cp-12cb1034c7",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "lawson-offers",
+    "title": "対象ホット飲料50円引券"
+  },
+  {
+    "id": "cp-70be0fad9c",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "paypay-local",
+    "title": "稲城なしのすけデジタル商品券"
+  },
+  {
+    "id": "cp-ede63b7b43",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 還元率が大きい（20%）ため確認が必要",
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ],
+    "source": "paypay-event",
+    "title": "旭化成ホームプロダクツ対象商品 最大20％還元"
+  },
+  {
+    "id": "cp-8d01e77861",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "lawson-offers",
+    "title": "対象たらみゼリー2個同時購入"
+  },
+  {
+    "id": "cp-03d4850e85",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ],
+    "source": "lawson-offers",
+    "title": "対象たらみゼリー3個同時購入"
+  },
+  {
+    "id": "cp-c675e13a75",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "paypay-local",
+    "title": "東くるめプレミアムデジタルチケット"
+  },
+  {
+    "id": "cp-07f6094a12",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V08 応募締切が終了日より後"
+    ],
+    "source": "familymart-offers",
+    "title": "マインクラフトスタンプ2個コース"
+  }
+]

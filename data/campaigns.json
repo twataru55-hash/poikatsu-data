@@ -3690,5 +3690,372 @@
     "status_override": null,
     "period_evidence_quote": "2026年12月1日（火）0:00～2026年12月31日（木）23:59",
     "id": "cp-ea3237c082"
+  },
+  {
+    "type": "local",
+    "brand_ids": [
+      "paypay"
+    ],
+    "title": "入間市プレミアム付きデジタル商品券",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "【新規申込終了】当選者購入可・利用1/31迄",
+      "cap_per_use": null,
+      "cap_total": null,
+      "cap_unit": null
+    },
+    "scope": {
+      "kind": "region",
+      "store_ids": [],
+      "prefecture_codes": [
+        "11"
+      ],
+      "municipality": "入間市"
+    },
+    "period": {
+      "start": "2026-10-01T10:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": null,
+      "end": "2026-10-29T23:59:59+09:00"
+    },
+    "conditions": "入間市在住12歳以上・本人確認・当選者購入1/30まで・7,500円分/5千円・8口・一部店外",
+    "official_url": "https://paypay.ne.jp/event/saitama-iruma-city-gift-vouchers-20261001/",
+    "evidence_quote": "申し込みのうえ購入権を取得した埼玉県入間市に在住の12歳以上の方は、PayPayアプリから1口5,000円の購入で7,500円分（プレミアム分50%）ご利用いただけます。",
+    "confidence": "confirmed",
+    "source_id": "paypay-local",
+    "first_seen": "2026-12-31",
+    "last_verified": "2026-12-31",
+    "status_override": null,
+    "period_evidence_quote": "申込期間：\n2026年10月1日（木）10:00〜2026年10月29日（木）\n申込開始時間は変更になる可能性があります。\n当選発表：\n2026年10月30日（金）15:00頃を予定\n順次申し込みされた方へメールで通知、アプリ内でも確認可能\n当選発表時間は前後する可能性があります。\n購入期間：\n当選発表後〜2027年1月30日（土）23:59\n利用期間：\n商品券購入後〜2027年1月31日（日）23:59",
+    "id": "cp-a28daf9d7c"
+  },
+  {
+    "type": "reward",
+    "brand_ids": [
+      "famima-point",
+      "famipay"
+    ],
+    "title": "アサヒ ワンダ　金の微糖 185g ポイント還元",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "10円相当還元",
+      "cap_per_use": null,
+      "cap_total": null,
+      "cap_unit": null
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "familymart"
+      ],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2026-12-22T00:00:00+09:00",
+      "end": "2027-01-25T23:59:59+09:00"
+    },
+    "entry": {
+      "required": false,
+      "url": null
+    },
+    "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+    "official_url": "https://www.family.co.jp/campaign/otoku.html",
+    "evidence_quote": "アサヒ\nワンダ　金の微糖\n185g\nファミリーマート\n通常価格(税込)：143円\n特別価格(税込)：\n129円\n14円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/25(月)",
+    "confidence": "confirmed",
+    "source_id": "familymart-offers",
+    "first_seen": "2026-12-31",
+    "last_verified": "2026-12-31",
+    "status_override": null,
+    "period_evidence_quote": "実施期間：12/22(火)～1/25(月)",
+    "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+    "id": "cp-20d01ca0fd"
+  },
+  {
+    "type": "reward",
+    "brand_ids": [
+      "famima-point",
+      "famipay"
+    ],
+    "title": "佐藤製薬 ユンケル滋養液ゴールド 50ML ポイント還元",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "10円相当還元",
+      "cap_per_use": null,
+      "cap_total": null,
+      "cap_unit": null
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "familymart"
+      ],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2026-12-08T00:00:00+09:00",
+      "end": "2027-02-01T23:59:59+09:00"
+    },
+    "entry": {
+      "required": false,
+      "url": null
+    },
+    "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+    "official_url": "https://www.family.co.jp/campaign/otoku.html",
+    "evidence_quote": "佐藤製薬\nユンケル滋養液ゴールド\n50ML\nファミリーマート\n通常価格(税込)：838円\n特別価格(税込)：\n738円\n100円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～2/1(月)",
+    "confidence": "confirmed",
+    "source_id": "familymart-offers",
+    "first_seen": "2026-12-31",
+    "last_verified": "2026-12-31",
+    "status_override": null,
+    "period_evidence_quote": "実施期間：12/8(火)～2/1(月)",
+    "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+    "id": "cp-7ab2d6dad2"
+  },
+  {
+    "type": "reward",
+    "brand_ids": [
+      "famima-point",
+      "famipay"
+    ],
+    "title": "伊藤園 タリーズブラック 390ML ポイント還元",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "10円相当還元",
+      "cap_per_use": null,
+      "cap_total": null,
+      "cap_unit": null
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "familymart"
+      ],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2026-11-24T00:00:00+09:00",
+      "end": "2027-02-08T23:59:59+09:00"
+    },
+    "entry": {
+      "required": false,
+      "url": null
+    },
+    "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+    "official_url": "https://www.family.co.jp/campaign/otoku.html",
+    "evidence_quote": "伊藤園\nタリーズブラック\n390ML\nファミリーマート\n通常価格(税込)：199円\n特別価格(税込)：\n185円\n14円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：11/24(火)～2/8(月)",
+    "confidence": "confirmed",
+    "source_id": "familymart-offers",
+    "first_seen": "2026-12-31",
+    "last_verified": "2026-12-31",
+    "status_override": null,
+    "period_evidence_quote": "実施期間：11/24(火)～2/8(月)",
+    "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+    "id": "cp-d1221eb906"
+  },
+  {
+    "type": "local",
+    "brand_ids": [
+      "paypay"
+    ],
+    "title": "すみだプレミアム付デジタル商品券",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "【販売終了】既購入分利用可〜1/17",
+      "cap_per_use": null,
+      "cap_total": null,
+      "cap_unit": null
+    },
+    "scope": {
+      "kind": "region",
+      "store_ids": [],
+      "prefecture_codes": [
+        "13"
+      ],
+      "municipality": "墨田区"
+    },
+    "period": {
+      "start": "2026-07-22T12:00:00+09:00",
+      "end": "2027-01-17T23:59:59+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": null,
+      "end": "2026-12-28T23:59:00+09:00"
+    },
+    "conditions": "販売終了・既購入分のみ利用1/17まで・A券7千円分とB券5千円分のセット/1万円・券別対象店限定",
+    "official_url": "https://paypay.ne.jp/event/tokyo-sumida-city-gift-vouchers-20260722/",
+    "evidence_quote": "居住地に関係なく12歳以上の全ての方は、PayPayアプリから2,000円分のプレミアムが付いた12,000円分のすみだプレミアム付デジタル商品券（PayPay商品券）を10,000円で購入可能となります。（先着順）\nすみだプレミアム付デジタル商品券は、1口当たり「A券」と「B券」のセット販売となります。1セット12,000円分 = A券7,000円分 + B券5,000円分です。",
+    "confidence": "confirmed",
+    "source_id": "paypay-local",
+    "first_seen": "2026-12-31",
+    "last_verified": "2026-12-31",
+    "status_override": null,
+    "period_evidence_quote": "期間\n2次販売\n販売期間：\n2026年10月2日（金）10:00～2026年12月28日（月）23:59\n利用期間：\n2026年10月2日（金）10:00〜2027年1月17日（日）23:59\n1次販売（販売終了）\n販売期間：\n2026年7月22日（水）12:00〜2026年9月23日（水）\n利用期間：\n2026年7月22日（水）〜2027年1月17日（日）",
+    "id": "cp-92e7f4e8c8"
+  },
+  {
+    "type": "local",
+    "brand_ids": [
+      "paypay"
+    ],
+    "title": "文京区共通デジタル商品券",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "【販売終了】既購入分利用可〜1/15",
+      "cap_per_use": null,
+      "cap_total": null,
+      "cap_unit": null
+    },
+    "scope": {
+      "kind": "region",
+      "store_ids": [],
+      "prefecture_codes": [
+        "13"
+      ],
+      "municipality": "文京区"
+    },
+    "period": {
+      "start": "2026-08-17T10:00:00+09:00",
+      "end": "2027-01-15T23:59:00+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": null
+    },
+    "conditions": "1・2弾販売終了・既購入分利用1/15まで・A券4千円分＋B券2,500円分/5千円・券別対象店限定",
+    "official_url": "https://paypay.ne.jp/event/tokyo-bunkyo-city-gift-vouchers-20260817/",
+    "evidence_quote": "東京都文京区在住の12歳以上の方は、PayPayアプリから1,500円分のプレミアムが付いた6,500円分の文京区共通デジタル商品券（PayPay商品券）を5,000円で購入可能となります。（先着順）",
+    "confidence": "confirmed",
+    "source_id": "paypay-local",
+    "first_seen": "2026-12-31",
+    "last_verified": "2026-12-31",
+    "status_override": null,
+    "period_evidence_quote": "期間\n1弾（文京区民限定）販売終了\n販売期間：\n2026年8月17日（月）10:00〜2026年9月30日（水）23:59\n利用期間：\n2026年8月17日（月） 10:00〜2027年1月15日（金）23:59\nそのまま利用することなく有効期限を迎えた商品券残高は失効となり返金されません。\n2弾（どなたでも）販売終了\n販売期間：\n2026年10月15日（木）10:00～2027年1月15日（金）23:59\n利用期間：\n2026年10月15日（木） 10:00〜2027年1月15日（金）23:59\n販売開始時間、利用開始時間は変更となる場合があります。",
+    "id": "cp-3259009388"
+  },
+  {
+    "type": "lottery",
+    "brand_ids": [
+      "vpoint"
+    ],
+    "title": "Vポイント祭 福福キャンペーン 期間②",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "抽選でVポイント",
+      "cap_per_use": null,
+      "cap_total": null,
+      "cap_unit": null
+    },
+    "scope": {
+      "kind": "payment_wide",
+      "store_ids": [],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2026-11-24T00:00:00+09:00",
+      "end": "2027-01-14T23:59:00+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": null
+    },
+    "conditions": "VポイントPayアプリ・対象三井住友カード・Oliveクレジット/デビット、税込5千円、ID連携",
+    "official_url": "https://cpn.tsite.jp/detail/en910040391001",
+    "evidence_quote": "対象のお支払い方法で、各期間中合計5,000円（税込）以上ご利用いただくと、2期間合計で100万本超のVポイントがあたります。",
+    "confidence": "confirmed",
+    "source_id": "vpoint-campaign",
+    "first_seen": "2026-12-31",
+    "last_verified": "2026-12-31",
+    "status_override": null,
+    "period_evidence_quote": "期間②　2026年11月24日（火）~2027年1月14日（木）",
+    "id": "cp-92f182efca"
+  },
+  {
+    "type": "local",
+    "brand_ids": [
+      "paypay"
+    ],
+    "title": "稲城なしのすけデジタル商品券",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "【新規申込終了】当選者購入可・利用1/7迄",
+      "cap_per_use": null,
+      "cap_total": null,
+      "cap_unit": null
+    },
+    "scope": {
+      "kind": "region",
+      "store_ids": [],
+      "prefecture_codes": [
+        "13"
+      ],
+      "municipality": "稲城市"
+    },
+    "period": {
+      "start": "2026-07-03T10:00:00+09:00",
+      "end": "2027-01-07T23:59:00+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": null,
+      "end": "2026-07-30T23:59:59+09:00"
+    },
+    "conditions": "稲城市在住12歳以上・本人確認・当選者購入1/6まで、利用1/7まで・6千円分/5千円・10口・一部店外",
+    "official_url": "https://paypay.ne.jp/event/tokyo-inagi-city-gift-vouchers-20260703/",
+    "evidence_quote": "申し込みのうえ購入権を取得した東京都稲城市在住の12歳以上の方は、PayPayアプリから1,000円分のプレミアムが付いた6,000円分の稲城なしのすけデジタル商品券（PayPay商品券）を5,000円で購入可能となります。",
+    "confidence": "confirmed",
+    "source_id": "paypay-local",
+    "first_seen": "2026-12-31",
+    "last_verified": "2026-12-31",
+    "status_override": null,
+    "period_evidence_quote": "申込期間：\n2026年7月3日（金）10:00〜2026年7月30日（木）\n申込開始時間は変更になる可能性があります。\n当選発表：\n2026年7月31日（金）15:00以降を予定\n順次申し込みされた方へメールで通知、アプリ内でも確認可能\n当選発表時間は前後する可能性があります。\n購入期間：\n当選発表後〜2027年1月6日（水）23:59\n利用期間：\n購入後〜2027年1月7日（木）23:59",
+    "id": "cp-70be0fad9c"
+  },
+  {
+    "type": "local",
+    "brand_ids": [
+      "paypay"
+    ],
+    "title": "東くるめプレミアムデジタルチケット",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "【販売終了】既購入分利用可〜1/31",
+      "cap_per_use": null,
+      "cap_total": null,
+      "cap_unit": null
+    },
+    "scope": {
+      "kind": "region",
+      "store_ids": [],
+      "prefecture_codes": [
+        "13"
+      ],
+      "municipality": "東久留米市"
+    },
+    "period": {
+      "start": "2026-09-01T10:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": null
+    },
+    "conditions": "販売口数上限につき終了・既購入分のみ1/31まで・東久留米市在住18歳以上・4千円分/3千円・対象店限定",
+    "official_url": "https://paypay.ne.jp/event/tokyo-higashikurume-city-gift-vouchers-20260901/",
+    "evidence_quote": "東京都東久留米市に在住の18歳以上の方は、PayPayアプリから1,000円分のプレミアムが付いた4,000円分の東くるめプレミアムデジタルチケット（PayPay商品券）を3,000円で購入可能となります。（先着順）",
+    "confidence": "confirmed",
+    "source_id": "paypay-local",
+    "first_seen": "2026-12-31",
+    "last_verified": "2026-12-31",
+    "status_override": null,
+    "period_evidence_quote": "期間\n2次販売\n販売期間：\n2026年12月16日（水）10:00 〜 2027年1月29日（金）23:59\n利用期間：\n購入後 〜 2027年1月31日（日）23:59\n1次販売（申込終了）\n申込期間：\n2026年9月1日（火）10:00 〜 2026年9月30日（水）23:59\n申込開始時間は変更になる可能性があります。\n当選発表：\n2026年10月1日（木）15:00以降を予定\n順次申込みされた方へメールで通知、アプリ内でも確認可能\n当選発表時間は前後する可能性があります。\n購入期間：\n当選発表後 〜 2026年11月15日（日）23:59\n利用期間：\n購入後 〜 2027年1月31日（日）23:59",
+    "id": "cp-c675e13a75"
   }
 ]

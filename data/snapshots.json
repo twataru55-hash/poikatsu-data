@@ -679,9 +679,9 @@
     "extraction_revision": 3
   },
   "familymart-offers--a4a82c90": {
-    "hash": "d65aabac66b9ccb96e4783e2236b7d36363546f300e2e52bb40a7b684dc332f2",
-    "fetched_at": "2026-10-31T09:02:43+09:00",
-    "chars": 12654,
+    "hash": "f687bb543a7ecda905804d2aeb21d162948650916e68ee31a6efb8942473e441",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 30593,
     "extraction_revision": 3
   },
   "lawson-offers--d1fdd374": {
@@ -809,9 +809,9 @@
     "extraction_revision": 3
   },
   "vpoint-campaign--4b4d7d2d": {
-    "hash": "77fb33244288a0ef6dab1a6f511e159d672471374766f9d865deac4b99d9965f",
-    "fetched_at": "2026-10-25T09:55:06+09:00",
-    "chars": 4691,
+    "hash": "43b0be5e79d52b39c0ad524f36ef2b582b4c7dc9fa0020b3ad588b1678b07e46",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 4705,
     "extraction_revision": 3
   },
   "rakuten-pointcard-campaign--70b5a802": {
@@ -887,8 +887,8 @@
     "chars": 1705
   },
   "familymart-offers--754872ec": {
-    "hash": "82ffecf5ad1a293c71197282f87a7c644f2aa88621f84321e57d59f3041f0ea9",
-    "fetched_at": "2026-10-17T17:20:54+09:00",
+    "hash": "6a994888f086ec96dcd01b9c2586c7dd362a82d95ac8ca39fbd87d49ca21a2ce",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
     "chars": 2720,
     "extraction_revision": 3
   },
@@ -1021,9 +1021,9 @@
     "chars": 3287
   },
   "familymart-offers--d5aa71fa": {
-    "hash": "c1c2388ef15390835d1f3f340749693cdef3825d964a570b2cf4f0056b11867e",
-    "fetched_at": "2026-10-17T17:20:54+09:00",
-    "chars": 2476,
+    "hash": "323f37d9e8eafaf23c91027a04df2843c68567b5104c0693ad57605c1e81440d",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 2504,
     "extraction_revision": 3
   },
   "vpoint-campaign--265925a9": {
@@ -1194,9 +1194,9 @@
     "chars": 769
   },
   "mcdonalds-offers--c966f458": {
-    "hash": "f16c17d2cf9fdde1857153587690bf11746d208118d79be5f8c21bc726df002e",
-    "fetched_at": "2026-10-26T08:59:22+09:00",
-    "chars": 3299,
+    "hash": "e43ac8044b66488efc745c0e6c9bf15ba00736c0aac6b9c66fad1efaf5a30a54",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 2644,
     "extraction_revision": 3
   },
   "dpoint-campaign--40058b3d": {
@@ -2105,9 +2105,9 @@
   },
   "iaeon-campaign--fa39cb03": {
     "hash": "2daf5cfbc86be81f7a367d536675da0c162cb6937d8e496dcfe8f2f8dab00810",
-    "fetched_at": "2026-10-04T16:21:37+09:00",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
     "chars": 2430,
-    "extraction_revision": 2
+    "extraction_revision": 3
   },
   "welcia-offers--e5673a6f": {
     "hash": "0af2ce75ccca232c89f39d91cc9195270f832301954378535fa2e9a877a07dae",
@@ -2482,9 +2482,9 @@
     "extraction_revision": 3
   },
   "mcdonalds-offers--7c47a7f9": {
-    "hash": "19cc9bbb9335b73f63af49aecdf0295d5e2e886a5c41fb7e1ff818d12ccd3b63",
-    "fetched_at": "2026-10-26T08:59:22+09:00",
-    "chars": 1290,
+    "hash": "215d086d64080c55be81ca6acd32db766ec753a0a5aea643972291fea27faf24",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 1235,
     "extraction_revision": 3
   },
   "ministop-waon--eb52ac07": {
@@ -2896,9 +2896,9 @@
     "extraction_revision": 3
   },
   "mcdonalds-offers--c15cae59": {
-    "hash": "4d05848151a116d367989cb5cdcc9294b5948a7173917ed6d2c04a81222d2b92",
-    "fetched_at": "2026-12-27T09:04:25+09:00",
-    "chars": 1764,
+    "hash": "cd194ce37cfda3275336d2b49305b18789e16a21028ce84e6d5cfa3d8bd5ebab",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 1548,
     "extraction_revision": 3
   },
   "welcia-offers--0ab03516": {
@@ -3415,6 +3415,180 @@
     "hash": "c580230558822e0aca01249bf787b372e49a691a68812e065927d3ae86866a9b",
     "fetched_at": "2026-12-30T10:50:48+09:00",
     "chars": 310,
+    "extraction_revision": 3
+  },
+  "paypay-local--2554238b": {
+    "hash": "5b05ac6aadbc13d293af399f8b9bf2381a172138289299e61626e2d22b68a14e",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 7059,
+    "extraction_revision": 3
+  },
+  "iaeon-campaign--d6cac3ca": {
+    "hash": "35469fa31560308b97f2fa6e5843534a9c44d83781dae9172d685748aff4bee9",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 5964,
+    "extraction_revision": 3
+  },
+  "paypay-event--dff0576a": {
+    "hash": "bdd32fbc26d11d047d1dcb26a102c4e9be3b346ea1271ea07d3cfb80e34110b1",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 4858,
+    "extraction_revision": 3
+  },
+  "vpoint-campaign--3db54ce6": {
+    "hash": "19b84ca8fc1c99c26c2773b7a58018949381744523f6e4ca79e86ddab5c7acb5",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 2689,
+    "extraction_revision": 3
+  },
+  "lawson-offers--a5242dc0": {
+    "hash": "1086980042d834eff4fd4f59b244029ebd38e877485549217495aa43bffe903d",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 735,
+    "extraction_revision": 3
+  },
+  "seven-offers--778ca7cc": {
+    "hash": "df34ec34890c7f82bc18dfd3e43cabe0b2c3800490a0554181ec97a844f7e3db",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 2497,
+    "extraction_revision": 3
+  },
+  "paypay-local--d065edf4": {
+    "hash": "8e126b1d07533eb79418a972bc659506dd988724f0070cd7edabd670895938cf",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 6663,
+    "extraction_revision": 3
+  },
+  "iaeon-campaign--334872cc": {
+    "hash": "6b88f8f70b9361deb3af98902e58381b1301d3acec356d73a27c3043643e37d1",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 3715,
+    "extraction_revision": 3
+  },
+  "paypay-event--c8bbc602": {
+    "hash": "5a37f8a7e0f1e2a0ec90030654a101e02d7896f8748f87114d809d2265d561ef",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 9511,
+    "extraction_revision": 3
+  },
+  "vpoint-campaign--643e77ff": {
+    "hash": "4192d6dc736dac6f4ff19a4a8655fe6a8b8b9d11580299cec8c0e48b3b59a514",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 320,
+    "extraction_revision": 3
+  },
+  "lawson-offers--9cbcba9b": {
+    "hash": "d2267b33d04d7b299176f6e45eef544c54d69f52bd29d3f6b75c7f768cca62f4",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 523,
+    "extraction_revision": 3
+  },
+  "seven-offers--e007d33d": {
+    "hash": "d332c87367f4d750a7f4d4f62654f006edcc8f8ad7503b26a08cd2545ef23379",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 6244,
+    "extraction_revision": 3
+  },
+  "paypay-local--3093fc71": {
+    "hash": "b2211635d256730f5b66282846d1680ed79c6eb9d153c93a04eec487a8a8230d",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 7071,
+    "extraction_revision": 3
+  },
+  "familymart-offers--71b35a44": {
+    "hash": "3363e4e2c19257d32063e069c8b4938edec499e49f76e750a337c1ade5fb4355",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 3068,
+    "extraction_revision": 3
+  },
+  "paypay-event--6d70748b": {
+    "hash": "cb523b626682157b66931f16245fa210b1b72b45a97233916ed437ea3de512f3",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 9380,
+    "extraction_revision": 3
+  },
+  "vpoint-campaign--a4573008": {
+    "hash": "2c78d8ccbd40644f80cad602891a934ea22f9b94e22e8cc4ca116dbda9eda498",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 361,
+    "extraction_revision": 3
+  },
+  "lawson-offers--77262190": {
+    "hash": "29fb777bf26f21b6040c86f3113648645474cc96c06c52f990e279cd9db8e930",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 487,
+    "extraction_revision": 3
+  },
+  "seven-offers--5905cd5f": {
+    "hash": "c186c3bf80e50022a94882017d0c36fecb438b3a21a9f60ad087fced7dd0fa6f",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 917,
+    "extraction_revision": 3
+  },
+  "paypay-local--e3429e4b": {
+    "hash": "70ef3852ceaaa557567dd532cc7578149d3521d40a791a0358cb715305ccd3d8",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 7581,
+    "extraction_revision": 3
+  },
+  "paypay-event--cff31e85": {
+    "hash": "4f75de52212e4f5469979a101e24e63e262fb38d6167875a4cf15b3ef5f331ab",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 9428,
+    "extraction_revision": 3
+  },
+  "lawson-offers--66fc6bb3": {
+    "hash": "adaf5832f1027639e2871ec0d4f23f2e413c998f646c757e71226724e938413c",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 1441,
+    "extraction_revision": 3
+  },
+  "seven-offers--56d57474": {
+    "hash": "51ff2ade54100d352c1e20e5bf349582618092142c4c90e955d0c076bf1df3af",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 905,
+    "extraction_revision": 3
+  },
+  "paypay-local--11d957c5": {
+    "hash": "d01786ecc9da4946d403d9c307fe3f64366b6549cd1990524172e7768f2f68a3",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 7030,
+    "extraction_revision": 3
+  },
+  "familymart-offers--3eb2f5ec": {
+    "hash": "44251fca04b8d64cfaea46a0e315be01a18af9ad6f4ed0ff47cbb29e1ff3445f",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 90,
+    "extraction_revision": 3
+  },
+  "paypay-event--a498fce9": {
+    "hash": "17da96d80c75196c4b1c05cd69dab728c62cdfc773975c43144456ad5b452de2",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 9711,
+    "extraction_revision": 3
+  },
+  "lawson-offers--ed209d4f": {
+    "hash": "fa9b745e1366ed4e8048cef090fba08293048a27fa59d98c35e1e5518cba2371",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 309,
+    "extraction_revision": 3
+  },
+  "seven-offers--02d8b472": {
+    "hash": "252d8bc565dfd3124e7ebaa878ef701866c44f3fff8ef5f33b8e4ab093f8e2d1",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 4646,
+    "extraction_revision": 3
+  },
+  "paypay-local--4bcbd82e": {
+    "hash": "bd609cb84eb8990bbdf1d2c43f08e4b40b6991ff96f8df74624e542404e006c8",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 6153,
+    "extraction_revision": 3
+  },
+  "familymart-offers--8b137b37": {
+    "hash": "16e9f51aa9f8bfe1f31296010e52635bdb11330d3be5bee6af70d65ed17284a8",
+    "fetched_at": "2026-12-31T09:04:58+09:00",
+    "chars": 4334,
     "extraction_revision": 3
   }
 }
