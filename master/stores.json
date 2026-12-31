@@ -168,11 +168,8 @@
       "official_url": "https://www.waon.net/campaign/aeonpay10/",
       "evidence_quote": "毎月10日はAEON Payのスマホ決済ご利用でWAON POINTが基本の10倍",
       "last_verified": "2026-12-31",
-      "verified": true,
-      "verified_brand_ids": [
-        "aeon-pay",
-        "waon"
-      ]
+      "verified": false,
+      "verified_brand_ids": []
     },
     "base_rewards": []
   },

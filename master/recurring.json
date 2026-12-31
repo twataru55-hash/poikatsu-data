@@ -19,7 +19,7 @@
     "official_url": "https://www.waon.net/campaign/aeonpay10/",
     "evidence_quote": "毎月10日はAEON Payのスマホ決済ご利用でWAON POINTが基本の10倍",
     "last_verified": "2026-12-31",
-    "verified": true
+    "verified": false
   },
   {
     "id": "rc-waon-thanks",
@@ -41,7 +41,7 @@
     "official_url": "https://www.waon.net/campaign/thanks_day/",
     "evidence_quote": "に対象店舗にて、電子マネーWAONのお支払いで5%OFFとなります。",
     "last_verified": "2026-12-31",
-    "verified": true
+    "verified": false
   },
   {
     "id": "rc-aeon-oral10",
