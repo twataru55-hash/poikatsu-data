@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "すみだプレミアム付デジタル商品券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "【販売終了】既購入分利用可〜1/17",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "13"
+        ],
+        "municipality": "墨田区"
+      },
+      "period": {
+        "start": "2026-07-22T12:00:00+09:00",
+        "end": "2027-01-17T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2026-12-28T23:59:00+09:00"
+      },
+      "conditions": "販売終了・既購入分のみ利用1/17まで・A券7千円分とB券5千円分のセット/1万円・券別対象店限定",
+      "official_url": "https://paypay.ne.jp/event/tokyo-sumida-city-gift-vouchers-20260722/",
+      "evidence_quote": "居住地に関係なく12歳以上の全ての方は、PayPayアプリから2,000円分のプレミアムが付いた12,000円分のすみだプレミアム付デジタル商品券（PayPay商品券）を10,000円で購入可能となります。（先着順）\nすみだプレミアム付デジタル商品券は、1口当たり「A券」と「B券」のセット販売となります。1セット12,000円分 = A券7,000円分 + B券5,000円分です。",
+      "period_evidence_quote": "期間\n2次販売\n販売期間：\n2026年10月2日（金）10:00～2026年12月28日（月）23:59\n利用期間：\n2026年10月2日（金）10:00〜2027年1月17日（日）23:59\n1次販売（販売終了）\n販売期間：\n2026年7月22日（水）12:00〜2026年9月23日（水）\n利用期間：\n2026年7月22日（水）〜2027年1月17日（日）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

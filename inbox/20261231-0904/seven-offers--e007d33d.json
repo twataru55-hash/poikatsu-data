@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [],
+      "title": "初夢福 ラッキー賞 セブン‐イレブン専用QUOカードPay",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で711円分（10,000名様）",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-02T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://cpn.vdpro.jp/sej.hatsuyume2701/",
+        "end": "2027-01-03T23:59:59+09:00"
+      },
+      "conditions": "税込2,027円又は軽減税率税抜1,842円ごとに発券。専用サイトで応募。タバコ等対象外",
+      "official_url": "https://www.sej.co.jp/cmp/htym2612.html",
+      "evidence_quote": "ラッキー賞 10,000名様\n賞品画像\nオリジナル\nFRUITS ZIPPERデザイン\nセブン‐イレブン専用\nQUOカードPay 711円分\n※QUOカードPayの取得期限は2027年7月11日（日）までとなります。\n※QUOカードPayはセブン‐イレブンの店舗でのみ、\nご利用いただけます。\n※QUOカードPayの有効期限は、2027年7月11日（日）までとなります。\n",
+      "period_evidence_quote": "発券期間\n2026年12月26日（土）～\n2027年1月2日（土）\n応募締切\n2027年1月3日（日）\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

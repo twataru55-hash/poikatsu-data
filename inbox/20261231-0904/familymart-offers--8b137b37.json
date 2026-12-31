@@ -1,0 +1,42 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "マインクラフトスタンプ2個コース",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で500円相当",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2027-01-04T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2027-01-08T23:59:00+09:00"
+      },
+      "conditions": "ファミマのアプリのバーコードをスキャンし対象商品2個購入、スタンプ交換で応募",
+      "official_url": "https://www.family.co.jp/campaign/spot/2612_famipay-stamp_minecraft_cp.html",
+      "evidence_quote": "スタンプ2個（抽選で100名様）\nファミマポイント500円相当",
+      "period_evidence_quote": "2026年12月15日（火）0:00～2027年1月4日（月）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

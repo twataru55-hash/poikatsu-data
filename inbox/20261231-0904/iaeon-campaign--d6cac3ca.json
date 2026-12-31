@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "aeon-pay",
+        "waon-point"
+      ],
+      "title": "AEON Pay 1.5％還元",
+      "benefit": {
+        "rate_max": 1.5,
+        "rate_text": "1.5％還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-10-20T00:00:00+09:00",
+        "end": null
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "WAONタッチ・ポイント利用分・調剤等除外、1明細税込200円以上、月2万円までの利用",
+      "official_url": "https://www.aeon.com/aeonapp/campaign/202611_ap1-5/",
+      "evidence_quote": "WAON POINTがたまる！ イオンペイいつでもどこでも AEON Pay決済(WAONタッチ除く)ご利用で WAON POINT1.5％ポイント還元",
+      "period_evidence_quote": "【施策開始日】\n2026年10月20日(火)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

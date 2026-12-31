@@ -1,0 +1,43 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "paypay",
+        "paypay-point"
+      ],
+      "title": "Nオーガニック対象商品 最大20％還元",
+      "benefit": {
+        "rate_max": 20,
+        "rate_text": "最大20％PayPayポイント",
+        "cap_per_use": null,
+        "cap_total": 6000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "tsuruha",
+          "welcia-group"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ツルハ・ウエルシア対象店・対象品1会計税込4千円以上をPayPay払い、2/1購買情報同意",
+      "official_url": "https://paypay.ne.jp/event/retail-sirok-20261201/",
+      "evidence_quote": "キャンペーン期間中、対象店舗において、\n1回のお会計で Nオーガニック商品を合計4,000円（税込）以上購入し、\n支払いに「PayPay」をご利用いただいた方に対して、最大20％のPayPayポイントを後日付与。\n付与上限は6,000ポイント／期間 。Alipay（支付宝）・kakaopay・HIVEX事業者などでのお支払いは対象外です。",
+      "period_evidence_quote": "2026年12月1日（火）〜2027年1月31日（日）",
+      "entry_evidence_quote": "事前のエントリーは不要です。",
+      "confidence": "confirmed"
+    }
+  ]
+}

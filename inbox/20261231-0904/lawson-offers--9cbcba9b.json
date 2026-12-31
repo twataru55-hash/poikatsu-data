@@ -1,0 +1,74 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "対象どん兵衛2個同時購入",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "2個同時購入で100円引",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "対象の日清食品どん兵衛、スマホレジ除外",
+      "official_url": "https://www.lawson.co.jp/recommend/sale/detail/1535457_3677.html",
+      "evidence_quote": "●下記対象商品のうち、2個一緒に買うと100円引、3個一緒に買うと200円引(税込)",
+      "period_evidence_quote": "2026.12.15 - 2027.01.04",
+      "entry_evidence_quote": "●下記対象商品のうち、2個一緒に買うと100円引、3個一緒に買うと200円引(税込)",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "対象どん兵衛3個同時購入",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "3個同時購入で200円引",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "対象の日清食品どん兵衛、スマホレジ除外",
+      "official_url": "https://www.lawson.co.jp/recommend/sale/detail/1535457_3677.html",
+      "evidence_quote": "●下記対象商品のうち、2個一緒に買うと100円引、3個一緒に買うと200円引(税込)",
+      "period_evidence_quote": "2026.12.15 - 2027.01.04",
+      "entry_evidence_quote": "●下記対象商品のうち、2個一緒に買うと100円引、3個一緒に買うと200円引(税込)",
+      "confidence": "confirmed"
+    }
+  ]
+}

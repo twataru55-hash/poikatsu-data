@@ -1,0 +1,4663 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "明治おいしい牛乳900ml",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "35円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "明治おいしい牛乳900ml\nファミリーマート\n通常価格(税込)：339円\n特別価格(税込)：\n304円\n35円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "明治おいしい牛乳450ml",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "20円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "明治おいしい牛乳450ml\nファミリーマート\n通常価格(税込)：195円\n特別価格(税込)：\n175円\n20円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "榮太樓 和菓子屋のこだわりぜんざい 130G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "榮太樓\n和菓子屋のこだわりぜんざい\n130G\nファミリーマート\n通常価格(税込)：280円\n特別価格(税込)：\n250円\n30円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "榮太樓 和菓子屋のこだわりぜんざい 130G ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "榮太樓\n和菓子屋のこだわりぜんざい\n130G\nファミリーマート\n通常価格(税込)：280円\n特別価格(税込)：\n250円\n30円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "明治 メルティーキッスパーティーアソート袋 121G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "明治\nメルティーキッスパーティーアソート袋\n121G\nファミリーマート\n通常価格(税込)：702円\n特別価格(税込)：\n602円\n100円引き\n実施期間：12/22(火)～1/11(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/11(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "白鶴　大吟醸 720ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "25円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "白鶴　大吟醸\n720ML\nファミリーマート\n通常価格(税込)：1,207円\n特別価格(税込)：\n1,182円\n25円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n25円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "白鶴　大吟醸 720ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "25円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "白鶴　大吟醸\n720ML\nファミリーマート\n通常価格(税込)：1,207円\n特別価格(税込)：\n1,182円\n25円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n25円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n25円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "月桂冠 つきパック 900ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "80円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "月桂冠\nつきパック\n900ML\nファミリーマート\n通常価格(税込)：877円\n特別価格(税込)：\n797円\n80円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "白鶴まるパック 900ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "70円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "白鶴まるパック\n900ML\nファミリーマート\n通常価格(税込)：926円\n特別価格(税込)：\n856円\n70円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "白鶴まるパック 900ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "白鶴まるパック\n900ML\nファミリーマート\n通常価格(税込)：926円\n特別価格(税込)：\n856円\n70円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "月桂冠 つきパック 2000ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "110円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "月桂冠\nつきパック\n2000ML\nファミリーマート\n通常価格(税込)：1,207円\n特別価格(税込)：\n1,097円\n110円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "白鶴まるパック 2000ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "白鶴まるパック\n2000ML\nファミリーマート\n通常価格(税込)：1,207円\n特別価格(税込)：\n1,157円\n50円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n50円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "白鶴まるパック 2000ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "50円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "白鶴まるパック\n2000ML\nファミリーマート\n通常価格(税込)：1,207円\n特別価格(税込)：\n1,157円\n50円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n50円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n50円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "清洲桜 信長鬼ころしパック 2000ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "60円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、※関東：静岡県（東部）のみの実施です。東海：三重県伊賀市・名張市では実施しておりません。",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "清洲桜\n信長鬼ころしパック\n2000ML\nファミリーマート\n通常価格(税込)：1,062円\n特別価格(税込)：\n1,002円\n60円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "清洲桜 信長鬼ころしパック 2000ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、関東は静岡県東部のみ、東海は伊賀・名張市除外、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "清洲桜\n信長鬼ころしパック\n2000ML\nファミリーマート\n通常価格(税込)：1,062円\n特別価格(税込)：\n1,002円\n60円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "清洲桜 信長鬼ころしパック 1000ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "40円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、※関東：静岡県（東部）のみの実施です。東海：三重県伊賀市・名張市では実施しておりません。",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "清洲桜\n信長鬼ころしパック\n1000ML\nファミリーマート\n通常価格(税込)：687円\n特別価格(税込)：\n647円\n40円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n20円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "清洲桜 信長鬼ころしパック 1000ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "20円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、関東は静岡県東部のみ、東海は伊賀・名張市除外、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "清洲桜\n信長鬼ころしパック\n1000ML\nファミリーマート\n通常価格(税込)：687円\n特別価格(税込)：\n647円\n40円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n20円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n20円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "アサヒ ワンダ　金の微糖 185g",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "14円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-25T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "アサヒ\nワンダ　金の微糖\n185g\nファミリーマート\n通常価格(税込)：143円\n特別価格(税込)：\n129円\n14円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/25(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/25(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "アサヒ ワンダ　金の微糖 185g ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-25T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "アサヒ\nワンダ　金の微糖\n185g\nファミリーマート\n通常価格(税込)：143円\n特別価格(税込)：\n129円\n14円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/25(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/25(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "アサヒ ワンダ　モーニングショット 185g",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "14円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-25T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "アサヒ\nワンダ　モーニングショット\n185g\nファミリーマート\n通常価格(税込)：143円\n特別価格(税込)：\n129円\n14円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/25(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/25(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "アサヒ ワンダ　モーニングショット 185g ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-25T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "アサヒ\nワンダ　モーニングショット\n185g\nファミリーマート\n通常価格(税込)：143円\n特別価格(税込)：\n129円\n14円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/25(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/25(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "アサヒ カルピスウォーター 500ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "24円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-25T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "アサヒ\nカルピスウォーター\n500ML\nファミリーマート\n通常価格(税込)：183円\n特別価格(税込)：\n159円\n24円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/25(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/25(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "アサヒ カルピスウォーター 500ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-25T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "アサヒ\nカルピスウォーター\n500ML\nファミリーマート\n通常価格(税込)：183円\n特別価格(税込)：\n159円\n24円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/22(火)～1/25(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/25(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 カップヌードル 78G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清 カップヌードル2個購入で150円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nカップヌードル\n78G\nファミリーマート\n通常価格(税込)：267円\n対象の日清 カップヌードル2個購入で150円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清 カップヌードル2個購入で150円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 カップヌードル　カレー 87G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清 カップヌードル2個購入で150円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nカップヌードル　カレー\n87G\nファミリーマート\n通常価格(税込)：267円\n対象の日清 カップヌードル2個購入で150円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清 カップヌードル2個購入で150円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 カップヌードル　シーフード 75G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清 カップヌードル2個購入で150円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nカップヌードル　シーフード\n75G\nファミリーマート\n通常価格(税込)：267円\n対象の日清 カップヌードル2個購入で150円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清 カップヌードル2個購入で150円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 カップヌードル　チリトマト 76G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清 カップヌードル2個購入で150円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nカップヌードル　チリトマト\n76G\nファミリーマート\n通常価格(税込)：267円\n対象の日清 カップヌードル2個購入で150円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清 カップヌードル2個購入で150円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 カップヌードル　トムヤムクン 75G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清 カップヌードル2個購入で150円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nカップヌードル　トムヤムクン\n75G\nファミリーマート\n通常価格(税込)：267円\n対象の日清 カップヌードル2個購入で150円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清 カップヌードル2個購入で150円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "エスビー食品 町中華　ニュータンタンメシ 165G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルト食品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "エスビー食品\n町中華　ニュータンタンメシ\n165G\nファミリーマート\n通常価格(税込)：302円\n対象のレトルト食品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルト食品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "エスビー食品 町中華　ルース飯 175G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルト食品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "エスビー食品\n町中華　ルース飯\n175G\nファミリーマート\n通常価格(税込)：302円\n対象のレトルト食品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルト食品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "エスビー食品 町中華　スタカレー 165G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルト食品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "エスビー食品\n町中華　スタカレー\n165G\nファミリーマート\n通常価格(税込)：300円\n対象のレトルト食品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルト食品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "エスビー食品 ご当地ラー飯　宮崎辛麺式 200G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルト食品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "エスビー食品\nご当地ラー飯　宮崎辛麺式\n200G\nファミリーマート\n通常価格(税込)：248円\n対象のレトルト食品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルト食品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "明治 まるごと野菜　完熟トマトのミネストローネ 200G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルト食品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "明治\nまるごと野菜　完熟トマトのミネストローネ\n200G\nファミリーマート\n通常価格(税込)：280円\n対象のレトルト食品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルト食品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "明治 まるごと野菜　じっくり煮込んだポトフ 200G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルト食品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "明治\nまるごと野菜　じっくり煮込んだポトフ\n200G\nファミリーマート\n通常価格(税込)：280円\n対象のレトルト食品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルト食品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ハウス 北海道シチュー　クリーム 250G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルト食品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ハウス\n北海道シチュー　クリーム\n250G\nファミリーマート\n通常価格(税込)：417円\n対象のレトルト食品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルト食品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "大塚食品 和のボンカレー　こだわりだしの和風カレー 210G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルト食品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "大塚食品\n和のボンカレー　こだわりだしの和風カレー\n210G\nファミリーマート\n通常価格(税込)：280円\n対象のレトルト食品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルト食品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "大塚食品 ボンカレーゴールド中辛 180G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルト食品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "大塚食品\nボンカレーゴールド中辛\n180G\nファミリーマート\n通常価格(税込)：275円\n対象のレトルト食品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルト食品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ハウス レトルトジャワカレー　中辛 200G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルト食品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ハウス\nレトルトジャワカレー　中辛\n200G\nファミリーマート\n通常価格(税込)：380円\n対象のレトルト食品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルト食品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "明治 まるごと野菜　7種の彩り野菜カレー 190G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルト食品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "明治\nまるごと野菜　7種の彩り野菜カレー\n190G\nファミリーマート\n通常価格(税込)：321円\n対象のレトルト食品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルト食品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "グリコ ビーフカレーLEE大盛り辛さ×20倍 230G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルト食品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "グリコ\nビーフカレーLEE大盛り辛さ×20倍\n230G\nファミリーマート\n通常価格(税込)：429円\n対象のレトルト食品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルト食品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ハウス でか盛りカレー 400G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルト食品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ハウス\nでか盛りカレー\n400G\nファミリーマート\n通常価格(税込)：368円\n対象のレトルト食品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルト食品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "グリコ クレアおばさんのコーンチャウダー 180G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルト食品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "グリコ\nクレアおばさんのコーンチャウダー\n180G\nファミリーマート\n通常価格(税込)：300円\n対象のレトルト食品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルト食品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ブレンディ フォーミー　ブラック 10P",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の嗜好品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ブレンディ\nフォーミー　ブラック\n10P\nファミリーマート\n通常価格(税込)：257円\n対象の嗜好品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象の嗜好品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ちょっと贅沢な珈琲店ブラックインボックス16本 16P",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の嗜好品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ちょっと贅沢な珈琲店ブラックインボックス16本\n16P\nファミリーマート\n通常価格(税込)：602円\n対象の嗜好品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象の嗜好品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ブレンディ カフェラトリー　マカダミアホワイトショコララテ 6P",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の嗜好品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ブレンディ\nカフェラトリー　マカダミアホワイトショコララテ\n6P\nファミリーマート\n通常価格(税込)：340円\n対象の嗜好品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象の嗜好品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ブレンディ カフェラトリースティック　アールグレイティーラテ 6P",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の嗜好品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ブレンディ\nカフェラトリースティック　アールグレイティーラテ\n6P\nファミリーマート\n通常価格(税込)：340円\n対象の嗜好品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象の嗜好品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ちょっと贅沢な珈琲店　スティックブラック　ブレイク 8P",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の嗜好品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ちょっと贅沢な珈琲店　スティックブラック　ブレイク\n8P\nファミリーマート\n通常価格(税込)：257円\n対象の嗜好品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象の嗜好品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ブレンディマイボトルスティックいいこと毎日ブレンド 6P",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の嗜好品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ブレンディマイボトルスティックいいこと毎日ブレンド\n6P\nファミリーマート\n通常価格(税込)：397円\n対象の嗜好品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象の嗜好品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ブレンディマイボトルスティックいいこと毎日紅茶6本 6P",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の嗜好品2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ブレンディマイボトルスティックいいこと毎日紅茶6本\n6P\nファミリーマート\n通常価格(税込)：397円\n対象の嗜好品2個購入で100円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象の嗜好品2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "味の素 白がゆ 250G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルトおかゆ2個購入で80円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "味の素\n白がゆ\n250G\nファミリーマート\n通常価格(税込)：216円\n対象のレトルトおかゆ2個購入で80円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルトおかゆ2個購入で80円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "味の素 梅がゆ 250G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルトおかゆ2個購入で80円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "味の素\n梅がゆ\n250G\nファミリーマート\n通常価格(税込)：216円\n対象のレトルトおかゆ2個購入で80円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルトおかゆ2個購入で80円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "味の素 玉子がゆ 250G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルトおかゆ2個購入で80円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "味の素\n玉子がゆ\n250G\nファミリーマート\n通常価格(税込)：216円\n対象のレトルトおかゆ2個購入で80円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルトおかゆ2個購入で80円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "味の素 紅鮭がゆ 250G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルトおかゆ2個購入で80円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "味の素\n紅鮭がゆ\n250G\nファミリーマート\n通常価格(税込)：278円\n対象のレトルトおかゆ2個購入で80円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルトおかゆ2個購入で80円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "味の素 ごちかゆ　だし香る　4種具材の生姜鶏がゆ 220G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルトおかゆ2個購入で80円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "味の素\nごちかゆ　だし香る　4種具材の生姜鶏がゆ\n220G\nファミリーマート\n通常価格(税込)：321円\n対象のレトルトおかゆ2個購入で80円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルトおかゆ2個購入で80円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "味の素 ごちかゆ　豆とキノコの完熟トマトがゆ 220G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のレトルトおかゆ2個購入で80円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "味の素\nごちかゆ　豆とキノコの完熟トマトがゆ\n220G\nファミリーマート\n通常価格(税込)：321円\n対象のレトルトおかゆ2個購入で80円引き\n実施期間：12/22(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/18(月)",
+      "entry_evidence_quote": "対象のレトルトおかゆ2個購入で80円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "キリンビール 氷結無糖レモン4％ 350ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のキリン 氷結 3本購入で45円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キリンビール\n氷結無糖レモン4％\n350ML\nファミリーマート\n通常価格(税込)：198円\n対象のキリン 氷結 3本購入で45円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のキリン 氷結 3本購入で45円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "キリンビール 氷結無糖レモン7％ 350ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のキリン 氷結 3本購入で45円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キリンビール\n氷結無糖レモン7％\n350ML\nファミリーマート\n通常価格(税込)：198円\n対象のキリン 氷結 3本購入で45円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のキリン 氷結 3本購入で45円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "キリンビール 氷結無糖グレープフルーツ7％ 350ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のキリン 氷結 3本購入で45円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キリンビール\n氷結無糖グレープフルーツ7％\n350ML\nファミリーマート\n通常価格(税込)：198円\n対象のキリン 氷結 3本購入で45円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のキリン 氷結 3本購入で45円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "キリンビール 氷結シチリア産レモン 350ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のキリン 氷結 3本購入で45円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キリンビール\n氷結シチリア産レモン\n350ML\nファミリーマート\n通常価格(税込)：198円\n対象のキリン 氷結 3本購入で45円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のキリン 氷結 3本購入で45円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "キリンビール 氷結グレープフルーツ 350ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のキリン 氷結 3本購入で45円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キリンビール\n氷結グレープフルーツ\n350ML\nファミリーマート\n通常価格(税込)：198円\n対象のキリン 氷結 3本購入で45円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のキリン 氷結 3本購入で45円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "キリンビール 氷結無糖レモン4％ 500ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のキリン 氷結 3本購入で45円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キリンビール\n氷結無糖レモン4％\n500ML\nファミリーマート\n通常価格(税込)：269円\n対象のキリン 氷結 3本購入で45円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のキリン 氷結 3本購入で45円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "キリンビール 氷結無糖レモン7％ 500ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のキリン 氷結 3本購入で45円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キリンビール\n氷結無糖レモン7％\n500ML\nファミリーマート\n通常価格(税込)：269円\n対象のキリン 氷結 3本購入で45円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のキリン 氷結 3本購入で45円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "キリンビール 氷結無糖グレープフルーツ7％ 500ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のキリン 氷結 3本購入で45円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キリンビール\n氷結無糖グレープフルーツ7％\n500ML\nファミリーマート\n通常価格(税込)：269円\n対象のキリン 氷結 3本購入で45円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のキリン 氷結 3本購入で45円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "キリンビール 氷結シチリア産レモン 500ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のキリン 氷結 3本購入で45円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キリンビール\n氷結シチリア産レモン\n500ML\nファミリーマート\n通常価格(税込)：269円\n対象のキリン 氷結 3本購入で45円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のキリン 氷結 3本購入で45円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "キリンビール 氷結グレープフルーツ 500ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のキリン 氷結 3本購入で45円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キリンビール\n氷結グレープフルーツ\n500ML\nファミリーマート\n通常価格(税込)：269円\n対象のキリン 氷結 3本購入で45円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のキリン 氷結 3本購入で45円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "アサヒビール ドライゼロ 350ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のアサヒ ノンアルコール飲料 2本購入で30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "アサヒビール\nドライゼロ\n350ML\nファミリーマート\n通常価格(税込)：177円\n対象のアサヒ ノンアルコール飲料 2本購入で30円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のアサヒ ノンアルコール飲料 2本購入で30円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "アサヒビール アサヒゼロ 350ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のアサヒ ノンアルコール飲料 2本購入で30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "アサヒビール\nアサヒゼロ\n350ML\nファミリーマート\n通常価格(税込)：181円\n対象のアサヒ ノンアルコール飲料 2本購入で30円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のアサヒ ノンアルコール飲料 2本購入で30円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "アサヒビール ドライゼロ 500ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のアサヒ ノンアルコール飲料 2本購入で30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "アサヒビール\nドライゼロ\n500ML\nファミリーマート\n通常価格(税込)：243円\n対象のアサヒ ノンアルコール飲料 2本購入で30円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のアサヒ ノンアルコール飲料 2本購入で30円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "アサヒビール アサヒゼロ 500ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のアサヒ ノンアルコール飲料 2本購入で30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "アサヒビール\nアサヒゼロ\n500ML\nファミリーマート\n通常価格(税込)：237円\n対象のアサヒ ノンアルコール飲料 2本購入で30円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のアサヒ ノンアルコール飲料 2本購入で30円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "森永製菓 バニラモナカジャンボ 150ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のアイス 2個購入で50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "森永製菓\nバニラモナカジャンボ\n150ML\nファミリーマート\n通常価格(税込)：194円\n対象のアイス 2個購入で50円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のアイス 2個購入で50円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "森永製菓 板チョコアイス 70ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のアイス 2個購入で50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "森永製菓\n板チョコアイス\n70ML\nファミリーマート\n通常価格(税込)：216円\n対象のアイス 2個購入で50円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のアイス 2個購入で50円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "森永乳業 ピノ 10ML*6",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のアイス 2個購入で50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "森永乳業\nピノ\n10ML*6\nファミリーマート\n通常価格(税込)：205円\n対象のアイス 2個購入で50円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のアイス 2個購入で50円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "森永乳業 パルムチョコレートバー 80ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のアイス 2個購入で50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "森永乳業\nパルムチョコレートバー\n80ML\nファミリーマート\n通常価格(税込)：205円\n対象のアイス 2個購入で50円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のアイス 2個購入で50円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "明治 ブルガリアフローズンヨーグルトデザート　冬限定 80ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のアイス 2個購入で50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "明治\nブルガリアフローズンヨーグルトデザート　冬限定\n80ML\nファミリーマート\n通常価格(税込)：194円\n対象のアイス 2個購入で50円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のアイス 2個購入で50円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "明治 エッセルスーパーカップ超バニラ 200ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のアイス 2個購入で50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "明治\nエッセルスーパーカップ超バニラ\n200ML\nファミリーマート\n通常価格(税込)：194円\n対象のアイス 2個購入で50円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のアイス 2個購入で50円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "グリコ ジャイアントコーン 140ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のアイス 2個購入で50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "グリコ\nジャイアントコーン\n140ML\nファミリーマート\n通常価格(税込)：214円\n対象のアイス 2個購入で50円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のアイス 2個購入で50円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ロッテ モナ王バニラ 160ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のアイス 2個購入で50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ロッテ\nモナ王バニラ\n160ML\nファミリーマート\n通常価格(税込)：194円\n対象のアイス 2個購入で50円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のアイス 2個購入で50円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "森永製菓 チョコモナカジャンボ 150ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のアイス 2個購入で50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "森永製菓\nチョコモナカジャンボ\n150ML\nファミリーマート\n通常価格(税込)：194円\n対象のアイス 2個購入で50円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のアイス 2個購入で50円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ハーゲンダッツ ミニカップ バニラ 110ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のハーゲンダッツ アイス 2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ハーゲンダッツ\nミニカップ バニラ\n110ML\nファミリーマート\n通常価格(税込)：372円\n対象のハーゲンダッツ アイス 2個購入で100円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のハーゲンダッツ アイス 2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ハーゲンダッツ ミニカップ ストロベリー 110ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のハーゲンダッツ アイス 2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ハーゲンダッツ\nミニカップ ストロベリー\n110ML\nファミリーマート\n通常価格(税込)：372円\n対象のハーゲンダッツ アイス 2個購入で100円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のハーゲンダッツ アイス 2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ハーゲンダッツ ミニカップ グリーンティー 110ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のハーゲンダッツ アイス 2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ハーゲンダッツ\nミニカップ グリーンティー\n110ML\nファミリーマート\n通常価格(税込)：372円\n対象のハーゲンダッツ アイス 2個購入で100円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のハーゲンダッツ アイス 2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ハーゲンダッツ ミニカップ クッキー＆クリーム 110ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のハーゲンダッツ アイス 2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "ハーゲンダッツ\nミニカップ クッキー＆クリーム\n110ML\nファミリーマート\n通常価格(税込)：372円\n対象のハーゲンダッツ アイス 2個購入で100円引き\n実施期間：12/22(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/22(火)～1/4(月)",
+      "entry_evidence_quote": "対象のハーゲンダッツ アイス 2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "コカ・コーラ 1.5L",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "108円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "コカ・コーラ\n1.5L\nファミリーマート\n通常価格(税込)：334円\n特別価格(税込)：\n226円\n108円引き\n実施期間：12/15(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/15(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "キーコーヒー ドリップオン トラジャブレンド ペルタリアン 5P",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "60円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キーコーヒー\nドリップオン トラジャブレンド ペルタリアン\n5P\nファミリーマート\n通常価格(税込)：581円\n特別価格(税込)：\n521円\n60円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "キーコーヒー ドリップオン トラジャブレンド ペルタリアン 5P ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キーコーヒー\nドリップオン トラジャブレンド ペルタリアン\n5P\nファミリーマート\n通常価格(税込)：581円\n特別価格(税込)：\n521円\n60円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "キーコーヒー ドリップオン バラエティパック 5P",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キーコーヒー\nドリップオン バラエティパック\n5P\nファミリーマート\n通常価格(税込)：477円\n特別価格(税込)：\n427円\n50円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "キーコーヒー ドリップオン バラエティパック 5P ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キーコーヒー\nドリップオン バラエティパック\n5P\nファミリーマート\n通常価格(税込)：477円\n特別価格(税込)：\n427円\n50円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "キーコーヒー DOORS+ ドリップオンカフェインレス深いコクのブレンド 5P",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "60円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キーコーヒー\nDOORS+ ドリップオンカフェインレス深いコクのブレンド\n5P\nファミリーマート\n通常価格(税込)：535円\n特別価格(税込)：\n475円\n60円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "キーコーヒー DOORS+ ドリップオンカフェインレス深いコクのブレンド 5P",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "キーコーヒー\nDOORS+ ドリップオンカフェインレス深いコクのブレンド\n5P\nファミリーマート\n通常価格(税込)：535円\n特別価格(税込)：\n475円\n60円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "黄桜 辛口一献カップ 200ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "黄桜\n辛口一献カップ\n200ML\nファミリーマート\n通常価格(税込)：181円\n特別価格(税込)：\n151円\n30円引き\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "コノスル　マルベック ビシクレタ リミテッド・エディション 750ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "90円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "スマイル\nコノスル　マルベック  ビシクレタ リミテッド・エディション\n750ML\nファミリーマート\n通常価格(税込)：930円\n特別価格(税込)：\n840円\n90円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "コノスル　マルベック ビシクレタ リミテッド・エディション 750ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "スマイル\nコノスル　マルベック  ビシクレタ リミテッド・エディション\n750ML\nファミリーマート\n通常価格(税込)：930円\n特別価格(税込)：\n840円\n90円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "スマイル コノスル シャルドネ ビシクレタ 750ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "70円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "スマイル\nコノスル シャルドネ ビシクレタ\n750ML\nファミリーマート\n通常価格(税込)：1,067円\n特別価格(税込)：\n997円\n70円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n40円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "スマイル コノスル シャルドネ ビシクレタ 750ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "40円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "スマイル\nコノスル シャルドネ ビシクレタ\n750ML\nファミリーマート\n通常価格(税込)：1,067円\n特別価格(税込)：\n997円\n70円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n40円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n40円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "スマイル コノスル カベルネ・ソーヴィニヨン ビシクレタ 750ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "70円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "スマイル\nコノスル カベルネ・ソーヴィニヨン ビシクレタ\n750ML\nファミリーマート\n通常価格(税込)：1,067円\n特別価格(税込)：\n997円\n70円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n40円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "スマイル コノスル カベルネ・ソーヴィニヨン ビシクレタ 750ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "40円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "スマイル\nコノスル カベルネ・ソーヴィニヨン ビシクレタ\n750ML\nファミリーマート\n通常価格(税込)：1,067円\n特別価格(税込)：\n997円\n70円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n40円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n40円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "メルシャン フロンテラ　カベルネ・ソーヴィニヨン 750ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "メルシャン\nフロンテラ　カベルネ・ソーヴィニヨン\n750ML\nファミリーマート\n通常価格(税込)：800円\n特別価格(税込)：\n700円\n100円引き\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "メルシャン フロンテラ　シャルドネ 750ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "メルシャン\nフロンテラ　シャルドネ\n750ML\nファミリーマート\n通常価格(税込)：800円\n特別価格(税込)：\n700円\n100円引き\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "スマイル コノスル オーガニック カベルネ＆カルメネール＆シラー 375ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "スマイル\nコノスル オーガニック カベルネ＆カルメネール＆シラー\n375ML\nファミリーマート\n通常価格(税込)：825円\n特別価格(税込)：\n795円\n30円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "スマイル コノスル オーガニック カベルネ＆カルメネール＆シラー 375ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "スマイル\nコノスル オーガニック カベルネ＆カルメネール＆シラー\n375ML\nファミリーマート\n通常価格(税込)：825円\n特別価格(税込)：\n795円\n30円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "スマイル コノスル オーガニック シャルドネ 375ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "スマイル\nコノスル オーガニック シャルドネ\n375ML\nファミリーマート\n通常価格(税込)：825円\n特別価格(税込)：\n795円\n30円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "スマイル コノスル オーガニック シャルドネ 375ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "スマイル\nコノスル オーガニック シャルドネ\n375ML\nファミリーマート\n通常価格(税込)：825円\n特別価格(税込)：\n795円\n30円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n30円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "佐藤製薬 ユンケル滋養液ゴールドMX 50ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "150円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "佐藤製薬\nユンケル滋養液ゴールドMX\n50ML\nファミリーマート\n通常価格(税込)：1,100円\n特別価格(税込)：\n950円\n150円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/11(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "佐藤製薬 ユンケル滋養液ゴールドMX 50ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "佐藤製薬\nユンケル滋養液ゴールドMX\n50ML\nファミリーマート\n通常価格(税込)：1,100円\n特別価格(税込)：\n950円\n150円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/11(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "マルマン マカ10000プレミアム 8粒",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "マルマン\nマカ10000プレミアム\n8粒\nファミリーマート\n通常価格(税込)：380円\n特別価格(税込)：\n350円\n30円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/11(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "マルマン マカ10000プレミアム 8粒 ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "マルマン\nマカ10000プレミアム\n8粒\nファミリーマート\n通常価格(税込)：380円\n特別価格(税込)：\n350円\n30円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/11(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/11(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "大塚食品 マッチ 500ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "25円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "大塚食品\nマッチ\n500ML\nファミリーマート\n通常価格(税込)：183円\n特別価格(税込)：\n158円\n25円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/18(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "大塚食品 マッチ 500ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "大塚食品\nマッチ\n500ML\nファミリーマート\n通常価格(税込)：183円\n特別価格(税込)：\n158円\n25円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～1/18(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/18(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "佐藤製薬 ユンケル滋養液ゴールド 50ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-02-01T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "佐藤製薬\nユンケル滋養液ゴールド\n50ML\nファミリーマート\n通常価格(税込)：838円\n特別価格(税込)：\n738円\n100円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～2/1(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～2/1(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "佐藤製薬 ユンケル滋養液ゴールド 50ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-02-01T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "佐藤製薬\nユンケル滋養液ゴールド\n50ML\nファミリーマート\n通常価格(税込)：838円\n特別価格(税込)：\n738円\n100円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：12/8(火)～2/1(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～2/1(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "エスビー食品 生風味からし明太子 53.4G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のパスタソース2個購入で80円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "エスビー食品\n生風味からし明太子\n53.4G\nファミリーマート\n通常価格(税込)：291円\n対象のパスタソース2個購入で80円引き\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": "対象のパスタソース2個購入で80円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "マ・マー トマトの果肉たっぷりのミートソース 260G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のパスタソース2個購入で80円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "マ・マー\nトマトの果肉たっぷりのミートソース\n260G\nファミリーマート\n通常価格(税込)：307円\n対象のパスタソース2個購入で80円引き\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": "対象のパスタソース2個購入で80円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "マ・マー トマトの果肉たっぷりのナポリタン 260G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のパスタソース2個購入で80円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "マ・マー\nトマトの果肉たっぷりのナポリタン\n260G\nファミリーマート\n通常価格(税込)：307円\n対象のパスタソース2個購入で80円引き\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": "対象のパスタソース2個購入で80円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "エスビー食品 よくばリッチ　にんにくトマト 180G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象のパスタソース2個購入で80円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "エスビー食品\nよくばリッチ　にんにくトマト\n180G\nファミリーマート\n通常価格(税込)：259円\n対象のパスタソース2個購入で80円引き\n実施期間：12/8(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/8(火)～1/4(月)",
+      "entry_evidence_quote": "対象のパスタソース2個購入で80円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 北のどん兵衛　きつねうどん 94G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\n北のどん兵衛　きつねうどん\n94G\nファミリーマート\n通常価格(税込)：267円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 北のどん兵衛　天ぷらそば 100G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\n北のどん兵衛　天ぷらそば\n100G\nファミリーマート\n通常価格(税込)：267円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛きつねうどん[東] 96G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、※東海：三重県伊賀市・名張市では実施しておりません。",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nどん兵衛きつねうどん[東]\n96G\nファミリーマート\n通常価格(税込)：267円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛天ぷらそば[東] 100G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、※東海：三重県伊賀市・名張市では実施しておりません。",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nどん兵衛天ぷらそば[東]\n100G\nファミリーマート\n通常価格(税込)：267円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛きつねうどん[西] 95G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、※関西：三重県伊賀市・名張市でも実施しております。",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nどん兵衛きつねうどん[西]\n95G\nファミリーマート\n通常価格(税込)：267円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛天ぷらそば [西] 100G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、※関西：三重県伊賀市・名張市でも実施しております。",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nどん兵衛天ぷらそば [西]\n100G\nファミリーマート\n通常価格(税込)：267円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛鬼かき揚げうどん 96G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nどん兵衛鬼かき揚げうどん\n96G\nファミリーマート\n通常価格(税込)：267円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛特盛きつねうどん[東] 131G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、※東海：三重県伊賀市・名張市では実施しておりません。",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nどん兵衛特盛きつねうどん[東]\n131G\nファミリーマート\n通常価格(税込)：321円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛特盛天ぷらそば[東] 143G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、※東海：三重県伊賀市・名張市では実施しておりません。",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nどん兵衛特盛天ぷらそば[東]\n143G\nファミリーマート\n通常価格(税込)：321円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛特盛きつねうどん[西] 130G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、※関西：三重県伊賀市・名張市でも実施しております。",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nどん兵衛特盛きつねうどん[西]\n130G\nファミリーマート\n通常価格(税込)：321円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛特盛天ぷらそば[西] 142G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、※関西：三重県伊賀市・名張市でも実施しております。",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nどん兵衛特盛天ぷらそば[西]\n142G\nファミリーマート\n通常価格(税込)：321円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛特盛鬼かき揚げうどん 136G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nどん兵衛特盛鬼かき揚げうどん\n136G\nファミリーマート\n通常価格(税込)：321円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛　かき揚げそば 101G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\n最強どん兵衛　かき揚げそば\n101G\nファミリーマート\n通常価格(税込)：333円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛　きつねうどん 93G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\n最強どん兵衛　きつねうどん\n93G\nファミリーマート\n通常価格(税込)：333円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛　肉うどん 86G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nどん兵衛　肉うどん\n86G\nファミリーマート\n通常価格(税込)：267円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛　きつねそば 79G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\nどん兵衛　きつねそば\n79G\nファミリーマート\n通常価格(税込)：267円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "日清 どん兵衛　鴨だしそば 103G",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象の日清　どん兵衛2個購入で100円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "日清\n最強どん兵衛　鴨だしそば\n103G\nファミリーマート\n通常価格(税込)：333円\n対象の日清　どん兵衛2個購入で100円引き\n実施期間：12/1(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：12/1(火)～1/4(月)",
+      "entry_evidence_quote": "対象の日清　どん兵衛2個購入で100円引き",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "伊藤園 エビアン 330ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "35円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-24T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "伊藤園\nエビアン\n330ML\nファミリーマート\n通常価格(税込)：135円\n特別価格(税込)：\n100円\n35円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：11/24(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：11/24(火)～1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "伊藤園 エビアン 330ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-24T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "伊藤園\nエビアン\n330ML\nファミリーマート\n通常価格(税込)：135円\n特別価格(税込)：\n100円\n35円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：11/24(火)～1/4(月)",
+      "period_evidence_quote": "実施期間：11/24(火)～1/4(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "伊藤園 タリーズブラック 390ML",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "14円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-24T00:00:00+09:00",
+        "end": "2027-02-08T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "伊藤園\nタリーズブラック\n390ML\nファミリーマート\n通常価格(税込)：199円\n特別価格(税込)：\n185円\n14円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：11/24(火)～2/8(月)",
+      "period_evidence_quote": "実施期間：11/24(火)～2/8(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "伊藤園 タリーズブラック 390ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-24T00:00:00+09:00",
+        "end": "2027-02-08T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "evidence_quote": "伊藤園\nタリーズブラック\n390ML\nファミリーマート\n通常価格(税込)：199円\n特別価格(税込)：\n185円\n14円引き\nファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！\n実施期間：11/24(火)～2/8(月)",
+      "period_evidence_quote": "実施期間：11/24(火)～2/8(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "confidence": "confirmed"
+    }
+  ]
+}

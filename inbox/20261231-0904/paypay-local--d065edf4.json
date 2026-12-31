@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "プレミアム付き荒川区内共通デジタルお買い物券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "【販売終了】既購入分利用可〜1/10",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "13"
+        ],
+        "municipality": "荒川区"
+      },
+      "period": {
+        "start": "2026-06-15T10:00:00+09:00",
+        "end": "2027-01-10T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": null
+      },
+      "conditions": "販売口数上限につき終了・既購入分のみ1/10まで・6,500円分/5千円・荒川区商店街連合会対象店限定",
+      "official_url": "https://paypay.ne.jp/event/tokyo-arakawa-city-gift-vouchers-20260615/",
+      "evidence_quote": "PayPayアプリから30%（1,500円分）のプレミアムが付いた1口6,500円分のプレミアム付き荒川区内共通デジタルお買い物券（PayPay商品券）を1口5,000円で購入可能となります。（先着順）",
+      "period_evidence_quote": "期間\n2次販売\n販売期間：\n2026年9月7日（月）12:00～2026年12月31日（木）23:59\n販売口数上限につき販売は終了しました\n販売開始時間、利用開始時間は変更となる場合があります。\n2次販売は先着順です。販売期間中であっても、販売予定額に達した場合は即時販売を終了いたします。\n支払画面に遷移していた場合であっても、販売上限に達した場合は、購入することはできません。\n利用期間：\n1次販売・2次販売共通\n2027年1月10日（日）23:59まで\nそのまま利用することなく有効期限を迎えた商品券残高は失効となり、返金されません。",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

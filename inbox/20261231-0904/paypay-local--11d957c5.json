@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "稲城なしのすけデジタル商品券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "【新規申込終了】当選者購入可・利用1/7迄",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "13"
+        ],
+        "municipality": "稲城市"
+      },
+      "period": {
+        "start": "2026-07-03T10:00:00+09:00",
+        "end": "2027-01-07T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2026-07-30T23:59:59+09:00"
+      },
+      "conditions": "稲城市在住12歳以上・本人確認・当選者購入1/6まで、利用1/7まで・6千円分/5千円・10口・一部店外",
+      "official_url": "https://paypay.ne.jp/event/tokyo-inagi-city-gift-vouchers-20260703/",
+      "evidence_quote": "申し込みのうえ購入権を取得した東京都稲城市在住の12歳以上の方は、PayPayアプリから1,000円分のプレミアムが付いた6,000円分の稲城なしのすけデジタル商品券（PayPay商品券）を5,000円で購入可能となります。",
+      "period_evidence_quote": "申込期間：\n2026年7月3日（金）10:00〜2026年7月30日（木）\n申込開始時間は変更になる可能性があります。\n当選発表：\n2026年7月31日（金）15:00以降を予定\n順次申し込みされた方へメールで通知、アプリ内でも確認可能\n当選発表時間は前後する可能性があります。\n購入期間：\n当選発表後〜2027年1月6日（水）23:59\n利用期間：\n購入後〜2027年1月7日（木）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

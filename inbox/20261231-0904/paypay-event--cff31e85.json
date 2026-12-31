@@ -1,0 +1,42 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "paypay",
+        "paypay-point"
+      ],
+      "title": "コーセー対象商品 最大10％PayPayポイント",
+      "benefit": {
+        "rate_max": 10,
+        "rate_text": "最大10％PayPayポイント",
+        "cap_per_use": null,
+        "cap_total": 20000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "tsuruha"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ツルハグループ対象店・対象品1会計税込3千円以上をPayPay払い、1/5購買情報同意、対象外店あり",
+      "official_url": "https://paypay.ne.jp/event/retail-kose-20261201/",
+      "evidence_quote": "キャンペーン期間中、対象店舗において、1回のお会計でONE BY KOSÉ・雪肌精ブライトニングシリーズ商品を合計3,000円（税込）以上購入し、\n支払いに「PayPay」をご利用いただいた方に対して、最大10％のPayPayポイントを後日付与。\n付与上限は20,000ポイント／期間。Alipay（支付宝）・kakaopay・HIVEX事業者などでのお支払いは対象外です。",
+      "period_evidence_quote": "2026年12月1日（火）〜12月31日（木）",
+      "entry_evidence_quote": "事前のエントリーは不要です。",
+      "confidence": "confirmed"
+    }
+  ]
+}

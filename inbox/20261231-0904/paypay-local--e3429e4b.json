@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "文京区共通デジタル商品券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "【販売終了】既購入分利用可〜1/15",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "13"
+        ],
+        "municipality": "文京区"
+      },
+      "period": {
+        "start": "2026-08-17T10:00:00+09:00",
+        "end": "2027-01-15T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": null
+      },
+      "conditions": "1・2弾販売終了・既購入分利用1/15まで・A券4千円分＋B券2,500円分/5千円・券別対象店限定",
+      "official_url": "https://paypay.ne.jp/event/tokyo-bunkyo-city-gift-vouchers-20260817/",
+      "evidence_quote": "東京都文京区在住の12歳以上の方は、PayPayアプリから1,500円分のプレミアムが付いた6,500円分の文京区共通デジタル商品券（PayPay商品券）を5,000円で購入可能となります。（先着順）",
+      "period_evidence_quote": "期間\n1弾（文京区民限定）販売終了\n販売期間：\n2026年8月17日（月）10:00〜2026年9月30日（水）23:59\n利用期間：\n2026年8月17日（月） 10:00〜2027年1月15日（金）23:59\nそのまま利用することなく有効期限を迎えた商品券残高は失効となり返金されません。\n2弾（どなたでも）販売終了\n販売期間：\n2026年10月15日（木）10:00～2027年1月15日（金）23:59\n利用期間：\n2026年10月15日（木） 10:00〜2027年1月15日（金）23:59\n販売開始時間、利用開始時間は変更となる場合があります。",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

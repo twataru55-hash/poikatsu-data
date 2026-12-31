@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "vpoint"
+      ],
+      "title": "ENEOS全額分ポイントバック抽選",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で全額・10％・10ポイント",
+        "cap_per_use": null,
+        "cap_total": 100000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "eneos"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-09T10:00:00+09:00",
+        "end": "2027-01-24T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ENEOSのVポイント対応店舗、Vポイントカード提示、最も貯めた1会計対象",
+      "official_url": "https://cpn.tsite.jp/detail/en910040947001",
+      "evidence_quote": "キャンペーン期間中に本ページからエントリーのうえ、ENEOSサービスステーションでVポイントが1ポイント以上貯まるご利用をされた方を対象に、抽選で会計相当額（税込）の全額分または、10％分のVポイントなどが当たるキャンペーンです。",
+      "period_evidence_quote": "2026/11/9 10:00:00　～　2027/1/24 23:59:00",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

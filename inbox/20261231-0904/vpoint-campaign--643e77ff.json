@@ -1,0 +1,46 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "vpoint"
+      ],
+      "title": "焼肉いちばん＋１回",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "翌日以降ポイント2倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [
+          "07",
+          "08",
+          "09",
+          "12",
+          "13",
+          "14"
+        ],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-01T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "焼肉いちばんの対象エリア限定、合計3,000円以上、翌日以降の会計",
+      "official_url": "https://web.tsite.jp/app/push/jukusei_ichiban261101_o/",
+      "evidence_quote": "期間中、合計3,000円以上お会計を達成すると、\n「翌日以降」のお会計からポイント２倍！！",
+      "period_evidence_quote": "26/11/1（日）～27/1/31（日）",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}

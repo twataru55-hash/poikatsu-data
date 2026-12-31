@@ -1,0 +1,144 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "明治 おいしい牛乳450ml",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "15円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-23T00:00:00+09:00",
+        "end": "2027-01-05T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国（沖縄県は通常価格が異なる）、標準価格（税抜）からの値引き",
+      "official_url": "https://www.sej.co.jp/cmp/milk2612.html",
+      "evidence_quote": "明治\nおいしい牛乳\n450ml\n181円＊\n（税込195.48円）\n166円＊\n（税込179.28円）\n販売地域\n沖縄県除く全国\n商品画像\n明治\nおいしい牛乳\n450ml\n229円＊\n（税込247.32円）\n214円＊\n（税込231.12円）\n販売地域\n沖縄県",
+      "period_evidence_quote": "実施期間\n2026年12月23日（水）～\n2027年1月5日（火）\n期間中、\n対象の牛乳・乳飲料が\n15円引き、20円引き、\n30円引き！\n※セブン‐イレブン標準価格（税抜）からの\n値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "明治 おいしいミルクコーヒー450ml",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "20円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-23T00:00:00+09:00",
+        "end": "2027-01-05T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国（沖縄県は通常価格が異なる）、標準価格（税抜）からの値引き",
+      "official_url": "https://www.sej.co.jp/cmp/milk2612.html",
+      "evidence_quote": "明治\nおいしい\nミルクコーヒー\n450ml\n210円＊\n（税込226.80円）\n190円＊\n（税込205.20円）\n販売地域\n沖縄県除く全国\n商品画像\n明治\nおいしい\nミルクコーヒー\n450ml\n252円＊\n（税込272.16円）\n232円＊\n（税込250.56円）\n販売地域\n沖縄県",
+      "period_evidence_quote": "実施期間\n2026年12月23日（水）～\n2027年1月5日（火）\n期間中、\n対象の牛乳・乳飲料が\n15円引き、20円引き、\n30円引き！\n※セブン‐イレブン標準価格（税抜）からの\n値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "明治 おいしいミルク紅茶450ml",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "20円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-23T00:00:00+09:00",
+        "end": "2027-01-05T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国（沖縄県は通常価格が異なる）、標準価格（税抜）からの値引き",
+      "official_url": "https://www.sej.co.jp/cmp/milk2612.html",
+      "evidence_quote": "明治\nおいしいミルク紅茶\n450ml\n210円＊\n（税込226.80円）\n190円＊\n（税込205.20円）\n販売地域\n沖縄県除く全国\n商品画像\n明治\nおいしいミルク紅茶\n450ml\n252円＊\n（税込272.16円）\n232円＊\n（税込250.56円）\n販売地域\n沖縄県",
+      "period_evidence_quote": "実施期間\n2026年12月23日（水）～\n2027年1月5日（火）\n期間中、\n対象の牛乳・乳飲料が\n15円引き、20円引き、\n30円引き！\n※セブン‐イレブン標準価格（税抜）からの\n値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "明治 おいしい牛乳900ml",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-23T00:00:00+09:00",
+        "end": "2027-01-05T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国（沖縄県は通常価格が異なる）、標準価格（税抜）からの値引き",
+      "official_url": "https://www.sej.co.jp/cmp/milk2612.html",
+      "evidence_quote": "明治\nおいしい牛乳\n900ml\n314円＊\n（税込339.12円）\n284円＊\n（税込306.72円）\n販売地域\n沖縄県除く全国\n商品画像\n明治\nおいしい牛乳\n900ml\n388円＊\n（税込419.04円）\n358円＊\n（税込386.64円）\n販売地域\n沖縄県",
+      "period_evidence_quote": "実施期間\n2026年12月23日（水）～\n2027年1月5日（火）\n期間中、\n対象の牛乳・乳飲料が\n15円引き、20円引き、\n30円引き！\n※セブン‐イレブン標準価格（税抜）からの\n値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

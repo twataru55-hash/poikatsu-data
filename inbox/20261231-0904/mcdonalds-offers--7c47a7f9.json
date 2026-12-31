@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "390ペア（サンキューペア）",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "サイド＋ドリンクM 390円",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "mcdonalds"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "14時から閉店まで（24時間営業店は翌4:59まで）、一部店舗・デリバリー除外",
+      "official_url": "https://www.mcdonalds.co.jp/campaign/390pair/",
+      "evidence_quote": "サイドメニュー1つとドリンクMサイズ1つがペアで390円。毎日午後2時からのおトクなペアが新登場。",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

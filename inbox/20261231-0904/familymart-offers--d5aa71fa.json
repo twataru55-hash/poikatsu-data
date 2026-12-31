@@ -1,0 +1,42 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "月末月初のPOSAカード特典",
+      "benefit": {
+        "rate_max": 2,
+        "rate_text": "最大2％還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "毎月25日～翌月3日、対象POSAカードをファミペイ払い（バーコード決済）で購入",
+      "official_url": "https://www.family.co.jp/campaign/spot/posa-gmgs-cp.html",
+      "evidence_quote": "毎月25日～翌月3日にファミペイ払いで対象商品を購入するとファミマポイント最大2％還元",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

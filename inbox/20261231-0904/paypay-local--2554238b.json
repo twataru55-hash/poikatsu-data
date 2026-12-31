@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "入間市プレミアム付きデジタル商品券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "【新規申込終了】当選者購入可・利用1/31迄",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "11"
+        ],
+        "municipality": "入間市"
+      },
+      "period": {
+        "start": "2026-10-01T10:00:00+09:00",
+        "end": "2027-01-31T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2026-10-29T23:59:59+09:00"
+      },
+      "conditions": "入間市在住12歳以上・本人確認・当選者購入1/30まで・7,500円分/5千円・8口・一部店外",
+      "official_url": "https://paypay.ne.jp/event/saitama-iruma-city-gift-vouchers-20261001/",
+      "evidence_quote": "申し込みのうえ購入権を取得した埼玉県入間市に在住の12歳以上の方は、PayPayアプリから1口5,000円の購入で7,500円分（プレミアム分50%）ご利用いただけます。",
+      "period_evidence_quote": "申込期間：\n2026年10月1日（木）10:00〜2026年10月29日（木）\n申込開始時間は変更になる可能性があります。\n当選発表：\n2026年10月30日（金）15:00頃を予定\n順次申し込みされた方へメールで通知、アプリ内でも確認可能\n当選発表時間は前後する可能性があります。\n購入期間：\n当選発表後〜2027年1月30日（土）23:59\n利用期間：\n商品券購入後〜2027年1月31日（日）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "Google Playギフトカード山分け",
+      "benefit": {
+        "rate_max": 10,
+        "rate_text": "最大10％還元・山分け",
+        "cap_per_use": null,
+        "cap_total": 15000,
+        "cap_unit": "円相当"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:00+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミペイ提示で5,000円以上のGoogle Playギフトカード購入、対象外券種あり",
+      "official_url": "https://www.family.co.jp/campaign/spot/2612_posa_yamawake_cp.html",
+      "evidence_quote": "期間中、ファミマのアプリ「ファミペイ」を提示して5,000円以上のGoogle Play ギフトカードを購入すると、期間限定ファミマポイント総額3,000万円相当を山分け（最大10％還元）で進呈します。",
+      "period_evidence_quote": "2026年12月22日（火）0:00 〜 2027年1月4日（月）23:59",
+      "entry_evidence_quote": "期間中、ファミマのアプリ「ファミペイ」を提示して5,000円以上のGoogle Play ギフトカードを購入すると、期間限定ファミマポイント総額3,000万円相当を山分け（最大10％還元）で進呈します。",
+      "confidence": "confirmed"
+    }
+  ]
+}

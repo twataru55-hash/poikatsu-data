@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "waon-point"
+      ],
+      "title": "iAEONお買い物ポイント抽選",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で10,000または500WAON POINT",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "aeon"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": null
+      },
+      "conditions": "対象企業直営売場限定、iAEON会員コードスキャン、税抜3千円購入ごと、専門店除外",
+      "official_url": "https://www.aeon.com/aeonapp/campaign/202610_5tn_mustbuy/",
+      "evidence_quote": "ポイント進呈コース…3,000円（税抜）以上で一口ご応募\n・10,000WAON POINT（抽選で50名さま）\n・500WAON POINT（抽選で1,000名さま）",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

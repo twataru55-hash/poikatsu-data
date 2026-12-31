@@ -1,0 +1,774 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金のハンバーグ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "60円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "60円お得\nセブンプレミアム\nゴールド\n金のハンバーグ\n398円＊\n（税込429.84円）\n338円＊\n（税込365.04円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金のとろっと味玉",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "26円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金のとろっと味玉\n26円\nお得\n168円＊\n（税込181.44円）\n142円＊\n（税込153.36円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金の角切りメンマ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "32円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金の角切りメンマ\n32円\nお得\n208円＊\n（税込224.64円）\n176円＊\n（税込190.08円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金のビーフシチュー",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "72円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金のビーフシチュー\n72円\nお得\n478円＊\n（税込516.24円）\n406円＊\n（税込438.48円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金の海老チリソース",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "72円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金の海老チリソース\n72円\nお得\n478円＊\n（税込516.24円）\n406円＊\n（税込438.48円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金の豚角煮",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "60円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金の豚角煮\n60円\nお得\n398円＊\n（税込429.84円）\n338円＊\n（税込365.04円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金のチーズハンバーグ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "60円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金のチーズハンバーグ\n60円\nお得\n398円＊\n（税込429.84円）\n338円＊\n（税込365.04円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金の厚切りチャーシュー",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "47円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金の厚切り\nチャーシュー\n47円\nお得\n308円＊\n（税込332.64円）\n261円＊\n（税込281.88円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金のビーフカレー",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "60円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金のビーフカレー\n60円\nお得\n398円＊\n（税込429.84円）\n338円＊\n（税込365.04円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金のウインナー",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "48円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金のウインナー\n48円\nお得\n320円＊\n（税込345.60円）\n272円＊\n（税込293.76円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金の濃厚豚骨魚介スープ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "42円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金の濃厚豚骨\n魚介スープ\n42円\nお得\n278円＊\n（税込300.24円）\n236円＊\n（税込254.88円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金のつけ麺",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "27円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金のつけ麺\n27円\nお得\n178円＊\n（税込192.24円）\n151円＊\n（税込163.08円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金の食パン4枚入",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "48円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "48円お得\nセブンプレミアム\nゴールド\n金の食パン 4枚入\n318円＊\n（税込343.44円）\n270円＊\n（税込291.60円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金の食パン2枚入",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "26円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "沖縄県除く全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金の食パン 2枚入\n26円\nお得\n168円＊\n（税込181.44円）\n142円＊\n（税込153.36円）\n販売地域\n沖縄県除く全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金のマルゲリータ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "98円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "98円お得\nセブンプレミアム\nゴールド\n金のマルゲリータ\n648円＊\n（税込699.84円）\n550円＊\n（税込594円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金のボロネーゼ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "69円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金のボロネーゼ\n69円\nお得\n458円＊\n（税込494.64円）\n389円＊\n（税込420.12円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金の蟹トマトクリーム",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "66円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金の蟹\nトマトクリーム\n66円\nお得\n438円＊\n（税込473.04円）\n372円＊\n（税込401.76円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金のきのこクリーム生パスタ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "65円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金のきのこクリーム\n生パスタ\n65円\nお得\n428円＊\n（税込462.24円）\n363円＊\n（税込392.04円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金のサーモンクリーム生パスタ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "71円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金のサーモン\nクリーム\n生パスタ\n71円\nお得\n468円＊\n（税込505.44円）\n397円＊\n（税込428.76円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金の濃厚つけめん",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "62円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金の濃厚つけめん\n62円\nお得\n408円＊\n（税込440.64円）\n346円＊\n（税込373.68円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金のアイス ワッフルコーン マダガスカルバニラ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "54円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "54円お得\nセブンプレミアム\nゴールド\n金のアイス\nワッフルコーン\nマダガスカルバニラ\n358円＊\n（税込386.64円）\n304円＊\n（税込328.32円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブンプレミアムゴールド 金のアイス あずき最中",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "48円お得",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-26T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "全国、対象商品・税抜標準価格から15％引き。セブンミール商品も対象",
+      "official_url": "https://www.sej.co.jp/cmp/sp2612.html",
+      "evidence_quote": "セブンプレミアム\nゴールド\n金のアイス\nあずき最中\n48円\nお得\n318円＊\n（税込343.44円）\n270円＊\n（税込291.60円）\n販売地域\n全国",
+      "period_evidence_quote": "実施期間\n2026年12月26日（土）～\n2027年1月4日（月）\n期間中、\n対象の\nセブンプレミアムゴールドの\nお惣菜・\n食パン・\n冷凍食品・\nアイスクリームが\n15％引き！\n※セブン‐イレブン標準価格（税抜）からの値引きとなります。\n",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}
