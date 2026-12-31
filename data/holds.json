@@ -8564,5 +8564,249 @@
       "V07 同一企画の期間根拠に開始日が見つからない",
       "V07 同一企画の期間根拠に終了日が見つからない"
     ]
+  },
+  "cp-0a9d07f7d8": {
+    "issue": 1512,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 終了日時が不明（period.end）"
+    ]
+  },
+  "cp-4441d72f5e": {
+    "issue": 1513,
+    "created": "2026-12-31",
+    "reasons": [
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ]
+  },
+  "cp-126ec3b8c8": {
+    "issue": 1514,
+    "created": "2026-12-31",
+    "reasons": [
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V07 同一企画の期間根拠に終了日が見つからない",
+      "V10 期間上限が大きい（100000）ため確認が必要"
+    ]
+  },
+  "cp-825e576457": {
+    "issue": 1515,
+    "created": "2026-12-31",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ]
+  },
+  "cp-6bfc000422": {
+    "issue": 1516,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-cd72997e80": {
+    "issue": 1517,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-d55f63a0c0": {
+    "issue": 1518,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-5e8ae8deb3": {
+    "issue": 1519,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-d40324da62": {
+    "issue": 1520,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-59f26c644a": {
+    "issue": 1521,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-80d9005caf": {
+    "issue": 1522,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-623d0a06ad": {
+    "issue": 1523,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-c96cbba6a0": {
+    "issue": 1524,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-cb51adae4f": {
+    "issue": 1525,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-11fc6e1bb3": {
+    "issue": 1526,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-b107a30b30": {
+    "issue": 1527,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-a209d4f691": {
+    "issue": 1528,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-3dd604d184": {
+    "issue": 1529,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-80a1da5292": {
+    "issue": 1530,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-e6c730be5a": {
+    "issue": 1531,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-a55741dfc0": {
+    "issue": 1532,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-fefe596156": {
+    "issue": 1533,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-77a06f6cae": {
+    "issue": 1534,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-0ab3f1c63e": {
+    "issue": 1535,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-faaf08f29b": {
+    "issue": 1536,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-fa61fdc95f": {
+    "issue": 1537,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-6b173f6332": {
+    "issue": 1538,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ]
+  },
+  "cp-a99d911b45": {
+    "issue": 1539,
+    "created": "2026-12-31",
+    "reasons": [
+      "V07 同一企画の期間根拠に開始日が見つからない"
+    ]
+  },
+  "cp-684741b9f7": {
+    "issue": 1540,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ]
+  },
+  "cp-2d9fd3a510": {
+    "issue": 1541,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-70fb762d7b": {
+    "issue": 1542,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-8f5e66610e": {
+    "issue": 1543,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-e1389274bd": {
+    "issue": 1544,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-3c8f51bdd1": {
+    "issue": 1545,
+    "created": "2026-12-31",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
   }
 }
