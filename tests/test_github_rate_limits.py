@@ -50,6 +50,7 @@ def test_writes_are_spaced_but_reads_are_not_delayed(monkeypatch):
 def test_rejected_issue_retries_same_body_once_then_saves_and_deduplicates(monkeypatch, tmp_path):
     gh, clock = setup_client(monkeypatch, [limited(), response(number=940)])
     monkeypatch.setattr(holds, "DATA_DIR", tmp_path)
+    monkeypatch.setattr(gh, "list_issues", lambda *args, **kwargs: [])
     monkeypatch.setattr(holds, "hold_body", lambda *args: "candidate evidence")
     candidate = {"id": "test-1", "title": "test"}
     assert holds.file_hold(gh, candidate, ["V02"], None)
@@ -109,6 +110,7 @@ def test_unsupported_or_excessive_wait_stops_without_early_retry(monkeypatch, he
 def test_retries_are_bounded(monkeypatch, tmp_path):
     gh, clock = setup_client(monkeypatch, [limited() for _ in range(4)])
     monkeypatch.setattr(holds, "DATA_DIR", tmp_path)
+    monkeypatch.setattr(gh, "list_issues", lambda *args, **kwargs: [])
     monkeypatch.setattr(holds, "hold_body", lambda *args: "evidence")
     with pytest.raises(RuntimeError):
         holds.file_hold(gh, {"id": "not-created", "title": "test"}, ["V02"], None)
@@ -130,3 +132,60 @@ def test_429_rejection_recovers(monkeypatch):
     assert gh._req("POST", "/issues")["number"] == 1
     assert clock["sleeps"] == [60]
 
+
+
+@pytest.mark.parametrize("state", ["open", "closed", None])
+def test_resume_after_500(monkeypatch, tmp_path, state):
+    monkeypatch.setattr(holds, "DATA_DIR", tmp_path)
+    candidate = {"id": "cp-stable", "title": "test"}
+    issue = {"number": 17, "labels": [{"name": "hold"}], "state": state,
+             "body": holds.hold_body(candidate, ["V02"], None)}
+
+    def page(items):
+        return SimpleNamespace(status_code=200, text="json", json=lambda: items)
+
+    gh, clock = setup_client(monkeypatch, [
+        page([]), response(500), page([issue] if state else []),
+    ])
+
+    def submit():
+        return holds.file_hold(gh, candidate, ["V02"], None)
+
+    ledger = tmp_path / "holds.json"
+    if state is None:
+        with pytest.raises(holds.ServerError):
+            submit()
+        assert not ledger.exists()
+    else:
+        assert submit() == (state == "open")
+        assert ledger.exists() == (state == "open")
+    assert [call[0] for call in clock["calls"]] == ["GET", "POST", "GET"]
+
+    # Simulate a new runner without any local checkpoint.
+    ledger.unlink(missing_ok=True)
+    gh, clock = setup_client(monkeypatch, [page([issue] if state else []), response(number=18)])
+    assert submit() == (state != "closed")
+    assert not submit()
+    assert [call[0] for call in clock["calls"]] == (["GET"] if state else ["GET", "POST"])
+    if state == "closed":
+        assert not ledger.exists()
+    else:
+        assert json.loads(ledger.read_text())[candidate["id"]]["issue"] == (17 if state else 18)
+
+
+def test_duplicate_hold_stops_before_write(monkeypatch, tmp_path):
+    monkeypatch.setattr(holds, "DATA_DIR", tmp_path)
+    gh, clock = setup_client(monkeypatch, [])
+    candidate = {"id": "cp-duplicate"}
+    issues = [{"number": n, "labels": [{"name": "hold"}], "state": "open",
+               "body": holds.hold_body(candidate, [], None)} for n in (1, 2)]
+
+    def scan(label, state):
+        assert label == "" and state == "all"
+        return issues
+
+    monkeypatch.setattr(gh, "list_issues", scan)
+    with pytest.raises(ValueError, match="Multiple"):
+        holds.file_hold(gh, candidate, [], None)
+    assert not clock["calls"]
+    assert not (tmp_path / "holds.json").exists()

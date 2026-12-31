@@ -71,12 +71,17 @@ def rate_limit_delay(response, attempt: int) -> float | None:
     return delay
 
 
+class ServerError(RuntimeError):
+    """A 5xx response may follow a successful write."""
+
+
 class GitHub:
     def __init__(self):
         self.token = os.environ.get("GITHUB_TOKEN")
         self.repo = os.environ.get("GITHUB_REPOSITORY")
         self.enabled = bool(self.token and self.repo)
         self._last_write_attempt = None
+        self._hold_index = None
 
     def _req(self, method: str, path: str, **kw):
         waited = 0.0
@@ -99,7 +104,8 @@ class GitHub:
                 return r.json() if r.text else {}
             delay = rate_limit_delay(r, attempt)
             if delay is None or attempt == MAX_RATE_RETRIES or waited + delay > MAX_RATE_WAIT_SECONDS:
-                raise RuntimeError(f"GitHub API {method} {path}: {r.status_code} {r.text[:200]}")
+                error = ServerError if 500 <= r.status_code < 600 else RuntimeError
+                raise error(f"GitHub API {method} {path}: {r.status_code} {r.text[:200]}")
             print(f"GitHub rate limit: waiting {delay:.0f}s before retry {attempt + 1}/{MAX_RATE_RETRIES}",
                   file=sys.stderr, flush=True)
             time.sleep(delay)
@@ -127,11 +133,43 @@ class GitHub:
         issues = []
         page = 1
         while True:
-            batch = self._req("GET", f"/issues?labels={label}&state={state}&per_page=100&page={page}")
+            query = f"labels={label}&" if label else ""
+            batch = self._req("GET", f"/issues?{query}state={state}&per_page=100&page={page}")
             issues.extend(batch)
             if len(batch) < 100:
                 return issues
             page += 1
+
+    def find_hold(self, cid: str, *, refresh=False) -> dict | None:
+        # Include closed issues and writes where GitHub omitted the label.
+        # Cache only complete scans, and discard stale results after a failed POST.
+        if refresh:
+            self._hold_index = None
+        if self._hold_index is None:
+            index = {}
+            for issue in self.list_issues("", state="all"):
+                if "pull_request" in issue:
+                    continue
+                labels = {label["name"] for label in issue["labels"]}
+                if "hold" not in labels and not issue["title"].startswith("[保留]"):
+                    continue
+                block = JSON_BLOCK.search((issue.get("body") or "").partition("<!-- candidate -->")[2])
+                key = json.loads(block[1]).get("id") if block else None
+                if not key:
+                    raise ValueError(f"Missing candidate ID in #{issue['number']}")
+                index.setdefault(key, []).append(issue)
+            self._hold_index = index
+        matches = self._hold_index.get(cid, [])
+        if len(matches) > 1:
+            raise ValueError(f"Multiple hold issues for {cid}")
+        if not matches:
+            if refresh:
+                self._hold_index = None
+            return None
+        issue = matches[0]
+        if issue["state"] != "closed" and "hold" not in {l["name"] for l in issue["labels"]}:
+            raise ValueError(f"Missing hold label on #{issue['number']}")
+        return issue
 
     def comment(self, number: int, body: str) -> None:
         if self.enabled:
@@ -194,7 +232,19 @@ def file_hold(gh: GitHub, c: dict, reasons: list[str], source: dict | None) -> b
     rejected = set(load_json(DATA_DIR / "rejected.json", []))
     if c["id"] in holds or c["id"] in rejected:
         return False
-    number = gh.create_issue(f"[保留] {c.get('title', '')}", hold_body(c, reasons, source), ["hold"])
+    issue = gh.find_hold(c["id"]) if gh.enabled else None
+    if issue is None:
+        try:
+            number = gh.create_issue(f"[保留] {c.get('title', '')}", hold_body(c, reasons, source), ["hold"])
+        except (ServerError, requests.RequestException):
+            # Never repeat an ambiguous POST. Resume only with a verified match.
+            issue = gh.find_hold(c["id"], refresh=True)
+            if issue is None:
+                raise
+    if issue is not None:
+        if issue["state"] == "closed":
+            return False
+        number = issue["number"]
     holds[c["id"]] = {"issue": number, "created": today_str(), "reasons": reasons}
     save_json(DATA_DIR / "holds.json", holds)
     return True
