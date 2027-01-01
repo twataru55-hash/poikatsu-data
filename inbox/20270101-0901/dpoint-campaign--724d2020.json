@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "title": "d払いスタンプ抽選",
+      "brand_ids": [
+        "d-barai",
+        "dpoint"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選1～最大10000pt",
+        "cap_per_use": null,
+        "cap_total": 10000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "対象d払い200円以上でスタンプ1つ、3つで抽選・宝箱を開封",
+      "evidence_quote": "【d払いスタンプ】対象のお買物でスタンプためたら※必ず当たる！1pt～最大10,000pt dポイント（期間・用途限定）",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_3/stamp_payment_promotion/index.html"
+    }
+  ]
+}

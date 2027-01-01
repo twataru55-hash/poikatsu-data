@@ -1,0 +1,208 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "title": "ウィルキンソンエクストラ",
+      "brand_ids": [],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "無料引換券",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "発券終了・引換券保有者のみ",
+      "evidence_quote": "アサヒ飲料 ウィルキンソンタンサン クラフトグレープまたはオレンジ&カシス(各500ml)いずれか1本購入で、アサヒ飲料 ウィルキンソンタンサン エクストラ(490ml)無料引換券プレゼント！",
+      "period_evidence_quote": "2026/12/22(火)~\n2027/1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.ministop.co.jp/campaign/1get.html"
+    },
+    {
+      "type": "coupon",
+      "title": "明治ヘモグロビンA1c対策ドリンク",
+      "brand_ids": [],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "無料引換券",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "発券終了・引換券保有者のみ",
+      "evidence_quote": "明治 R-1ドリンク The GOLD レギュラーまたは低糖 低カロリー(各112g)いずれか1本購入で、明治 ヘモグロビンA1c対策ドリンク(112g)無料引換券プレゼント！",
+      "period_evidence_quote": "2026/12/22(火)~\n2027/1/4(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.ministop.co.jp/campaign/1get.html"
+    },
+    {
+      "type": "coupon",
+      "title": "森永大粒ラムネ",
+      "brand_ids": [],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "無料引換券",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-29T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "発券終了・引換券保有者のみ",
+      "evidence_quote": "森永製菓 大粒ラムネRefresh＜レモンライム味＞(28g)1個購入で、森永製菓 対象の「大粒ラムネ」シリーズ商品無料引換券プレゼント！",
+      "period_evidence_quote": "2026/12/29(火)~\n2027/1/11(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.ministop.co.jp/campaign/1get.html"
+    },
+    {
+      "type": "coupon",
+      "title": "明治LG21購入でR-1",
+      "brand_ids": [],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "無料引換券",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-05T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "LG21ドリンク購入・発券1/5～1/11",
+      "evidence_quote": "明治 LG21ドリンク(112g)1本購入で、明治 R-1ドリンクまたはR-1ヨーグルト(各112g)無料引換券プレゼント！",
+      "period_evidence_quote": "1/5(火)~1/18(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.ministop.co.jp/campaign/1get.html"
+    },
+    {
+      "type": "coupon",
+      "title": "ビヒダス購入でアロエヨーグルト",
+      "brand_ids": [],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "無料引換券",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-05T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象ビヒダス購入・発券1/5～1/11",
+      "evidence_quote": "森永乳業 ビヒダスヨーグルト ざく盛りフルーツ(200g)1個購入で、森永乳業 アロエヨーグルト(118g)無料引換券プレゼント！",
+      "period_evidence_quote": "1/5(火)~1/18(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.ministop.co.jp/campaign/1get.html"
+    },
+    {
+      "type": "coupon",
+      "title": "プレミアムガーナ購入でクランキー",
+      "brand_ids": [],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "無料引換券",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-12T00:00:00+09:00",
+        "end": "2027-01-25T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象ガーナ購入・発券1/5～1/11",
+      "evidence_quote": "対象のロッテ プレミアムガーナ商品いずれか1個購入で、対象のロッテ クランキーポップジョイシリーズ商品1個無料引換券プレゼント！",
+      "period_evidence_quote": "1/12(火)~1/25(月)",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.ministop.co.jp/campaign/1get.html"
+    }
+  ]
+}

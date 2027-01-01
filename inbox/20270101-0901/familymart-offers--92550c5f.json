@@ -1,0 +1,72 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "title": "ホット飲料レシートクーポン",
+      "brand_ids": [],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T07:00:00+09:00",
+        "end": "2027-03-08T23:59:00+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象ホット飲料購入で発券3/1まで、同一商品に併用不可",
+      "evidence_quote": "キャンペーン期間中に対象商品いずれか1点を購入いただくと、次回のお会計で対象商品いずれか1点に使える50円引きクーポンがレシートに印字されます。",
+      "period_evidence_quote": "2026年12月15日（火）AM7:00～2027年3月8日（月）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.family.co.jp/campaign/spot/famipay-mustbuy_hot-drink_cp.html"
+    },
+    {
+      "type": "coupon",
+      "title": "ホット飲料ファミペイクーポン",
+      "brand_ids": [],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "60円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T07:00:00+09:00",
+        "end": "2027-03-08T23:59:00+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象ホット飲料購入時ファミマアプリバーコード、発券3/1まで、併用不可",
+      "evidence_quote": "さらに、お会計時にファミマのアプリのバーコードをスキャンしていただくと、60円引きファミペイクーポンも追加で配信されます。",
+      "period_evidence_quote": "2026年12月15日（火）AM7:00～2027年3月8日（月）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.family.co.jp/campaign/spot/famipay-mustbuy_hot-drink_cp.html"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "title": "マツキヨ・ココカラ旭化成対象商品",
+      "brand_ids": [
+        "paypay",
+        "paypay-point"
+      ],
+      "benefit": {
+        "rate_max": 20,
+        "rate_text": "最大20％",
+        "cap_per_use": null,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "matsukiyo-cocokara"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-16T00:00:00+09:00",
+        "end": "2027-01-15T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "対象商品合計税込500円以上・PayPay・1/18購買情報利用設定同意・除外店舗あり",
+      "evidence_quote": "キャンペーン期間中、対象店舗において、1回のお会計で対象商品を合計500円（税込）以上購入し、支払いに「PayPay」をご利用いただいた方に対して、最大20％のPayPayポイントを後日付与。付与上限は1,000ポイント／期間。",
+      "period_evidence_quote": "2026年11月16日（月）〜2027年1月15日（金）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://paypay.ne.jp/event/retail-asahikasei-20261116/"
+    }
+  ]
+}

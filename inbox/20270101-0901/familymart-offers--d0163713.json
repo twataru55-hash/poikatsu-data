@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "bonus",
+      "title": "ファミマルベーカリー応援投票",
+      "brand_ids": [
+        "famima-point"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "1円相当",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "ファミペイ提示・ファミマルベーカリー購入・アンケート回答1回",
+      "evidence_quote": "ファミマのアプリ「ファミペイ」を提示して、ファミマルベーカリーご購入のお客さまにアンケートを配信いたします。ご回答いただくと、期間限定ファミマポイント1円相当を進呈します。",
+      "period_evidence_quote": "2026年12月8日（火）～2027年1月11日（月）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.family.co.jp/campaign/spot/2612_area-bread_cp.html"
+    }
+  ]
+}

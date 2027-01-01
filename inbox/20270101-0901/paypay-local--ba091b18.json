@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "title": "池田市プレミアム付商品券第2弾",
+      "brand_ids": [
+        "paypay"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "5000円で7000円分",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "27"
+        ],
+        "municipality": "池田市"
+      },
+      "period": {
+        "start": null,
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "申込終了・当選者限定・本人確認・対象店舗限定",
+      "evidence_quote": "申し込みのうえ購入権を取得した大阪府池田市に在住の12歳以上の方は、PayPayアプリから2,000円分のプレミアムが付いた7,000円分の池田市プレミアム付デジタル商品券 第2弾（PayPay商品券）を5,000円で購入可能となります。",
+      "period_evidence_quote": "購入後〜2027年1月31日（日）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://paypay.ne.jp/event/osaka-ikeda-city-gift-vouchers-20261102/"
+    }
+  ]
+}

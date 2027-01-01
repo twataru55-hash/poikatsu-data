@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "bonus",
+      "title": "ファミマ対象商品dポイント",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "dポイントカードまたは連携済ファミペイバーコード・対象商品限定",
+      "evidence_quote": "「dポイントカード」またはdポイントカード連携済のファミペイのバーコードをスキャンして対象商品をご購入いただくと、キャンペーンポイントがたまります。",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": "「dポイントカード」またはdポイントカード連携済のファミペイのバーコードをスキャンして対象商品をご購入いただくと、キャンペーンポイントがたまります。",
+      "confidence": "confirmed",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_2/familymart_221107_3725/index.html"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "title": "ペイトク2カードゴールド併用",
+      "brand_ids": [
+        "paypay",
+        "paypay-point",
+        "paypay-card"
+      ],
+      "benefit": {
+        "rate_max": 10,
+        "rate_text": "＋10％",
+        "cap_per_use": null,
+        "cap_total": 4000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "ソフトバンクペイトク2加入・PayPayカードゴールド年会費11000円・連携翌月・対象決済",
+      "evidence_quote": "アプリとカードを連携※1した翌月から＋10％ずーっともらえる！※2上限4,000円相当／月お支払いはPayPayカード ゴールドもOK！PayPayカード ゴールドがなくても、PayPayカード・PayPayアプリでの買い物でも＋5％※2もらえる！上限3,000円相当／月",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://paypay.ne.jp/event/paytoku-20260602/"
+    },
+    {
+      "type": "reward",
+      "title": "ペイトク2通常カード等",
+      "brand_ids": [
+        "paypay",
+        "paypay-point",
+        "paypay-card"
+      ],
+      "benefit": {
+        "rate_max": 5,
+        "rate_text": "＋5％",
+        "cap_per_use": null,
+        "cap_total": 3000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "ソフトバンクペイトク2加入・回線とPayPay連携・対象決済限定",
+      "evidence_quote": "アプリとカードを連携※1した翌月から＋10％ずーっともらえる！※2上限4,000円相当／月お支払いはPayPayカード ゴールドもOK！PayPayカード ゴールドがなくても、PayPayカード・PayPayアプリでの買い物でも＋5％※2もらえる！上限3,000円相当／月",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://paypay.ne.jp/event/paytoku-20260602/"
+    }
+  ]
+}

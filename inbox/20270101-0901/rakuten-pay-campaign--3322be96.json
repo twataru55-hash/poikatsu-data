@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "title": "楽天ペイ5と0のつく日全額還元",
+      "brand_ids": [
+        "rakuten-pay",
+        "rakuten-point"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選全額還元",
+        "cap_per_use": null,
+        "cap_total": 10000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T10:00:00+09:00",
+        "end": "2027-01-05T09:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "対象日100円以上コード・QR・セルフ払い、メルマガ購読条件",
+      "evidence_quote": "抽選でお支払い額分の楽天ポイント全額還元 合計100円（税込）以上お支払いをした対象日のお支払い全額が対象！(上限：10,000ポイント/1日)",
+      "period_evidence_quote": "2026年12月1日（火）10:00～2027年1月5日（火）9:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://pay.rakuten.co.jp/campaign/pay-5and0day/"
+    }
+  ]
+}

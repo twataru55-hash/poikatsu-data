@@ -1,0 +1,38 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "title": "マルベリィ対象曜日dポイント",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "3倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2024-12-01T10:00:00+09:00",
+        "end": null
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "マンママリー・ベイサイドジェラード火曜、熟成とんかつまる兵衛木曜、登録済dポイントカード",
+      "evidence_quote": "期間中、対象曜日にdポイントカードをご提示いただきdポイントを1ポイント以上（100円（税込）以上のお会計相当）ためてお買物されると、通常100円（税込）につき1ポイント進呈のところ3倍（ベースポイント1倍＋特典ポイント2倍） 進呈いたします。",
+      "period_evidence_quote": "2024年12月1日（日）午前10:00～絶賛開催中！！",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_2/maruberry_241201_5897/index.html"
+    }
+  ]
+}

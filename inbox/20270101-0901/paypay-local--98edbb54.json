@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "title": "羽村市プレミアムデジタル商品券",
+      "brand_ids": [
+        "paypay"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "5000円で6500円分",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "13"
+        ],
+        "municipality": "羽村市"
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "18歳以上・本人確認・販売1/24まで先着・対象店舗限定",
+      "evidence_quote": "居住地に関係なく18歳以上の方は、PayPayアプリから1,500円分のプレミアムが付いた6,500円分の羽村市プレミアムデジタル商品券（PayPay商品券）を5,000円で購入可能となります。（先着順）",
+      "period_evidence_quote": "2026年12月8日（火）〜2027年1月31日（日）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://paypay.ne.jp/event/tokyo-hamura-city-gift-vouchers-20261030/"
+    }
+  ]
+}

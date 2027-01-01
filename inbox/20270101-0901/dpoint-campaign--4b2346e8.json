@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "title": "ビック・ママ金曜日dポイント",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "2倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "big-mama"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2021-09-03T00:00:00+09:00",
+        "end": null
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "金曜日・登録済dポイントカード提示・1pt以上ためる",
+      "evidence_quote": "キャンペーン期間中、dポイントが「たまる・つかえる」対象店舗の「ビック・ママ」にて、dポイントカードを提示し、dポイントを1ポイント以上「ためる」をしていただいた方に、通常100円（税込）につきdポイントを1ポイント進呈のところ、金曜日に限り100円（税込）につきdポイントを2ポイント進呈いたします！",
+      "period_evidence_quote": "キャンペーン期間：2021年9月3日（金）～の金曜日",
+      "entry_evidence_quote": "※エントリー不要",
+      "confidence": "confirmed",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_2/bigmama_211001_2604/index.html"
+    }
+  ]
+}

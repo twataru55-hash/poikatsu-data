@@ -1,0 +1,78 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "title": "ミニストップ店頭金土日",
+      "brand_ids": [
+        "aeon-pay",
+        "waon-point"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "基本10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "AEON Payコード決済・金土日・WAONタッチ/モバイル注文除外",
+      "evidence_quote": "ミニストップ対象店舗にて、毎週、金・土・日曜日はAEON Payのコード決済ご利用でWAON POINTを基本の10倍進呈いたします",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": "※ご応募は不要です。",
+      "confidence": "confirmed",
+      "official_url": "https://www.ministop.co.jp/campaign/2504aeonpay-cp.html"
+    },
+    {
+      "type": "reward",
+      "title": "ミニストップモバイル注文金土日",
+      "brand_ids": [
+        "aeon-pay",
+        "waon-point"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "基本20倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "ministop"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "AEON Payコード決済・金土日・モバイル注文限定",
+      "evidence_quote": "ミニストップのモバイルオーダー(WEB版・アプリ版)にて毎週、金・土・日曜日はAEON Payのコード決済ご利用でWAON POINTを基本の20倍進呈いたします",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": "※ご応募は不要です。",
+      "confidence": "confirmed",
+      "official_url": "https://www.ministop.co.jp/campaign/2504aeonpay-cp.html"
+    }
+  ]
+}

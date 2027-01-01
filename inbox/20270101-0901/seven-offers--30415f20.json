@@ -1,0 +1,38 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "title": "アサヒビール抽選クーポン",
+      "brand_ids": [],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-09T00:00:00+09:00",
+        "end": "2027-01-13T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "対象酒類購入1/3まで・アプリ提示・抽選1/6まで",
+      "evidence_quote": "当選すると対象のアサヒビール\nいずれか1本50円引きクーポンを\nプレゼント。",
+      "period_evidence_quote": "2026年12月9日（水）～\n2027年1月13日（水）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.sej.co.jp/cmp/app_asahi2612.html"
+    }
+  ]
+}

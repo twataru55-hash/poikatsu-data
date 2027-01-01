@@ -1,0 +1,328 @@
+{
+  "campaigns": [
+    {
+      "type": "bonus",
+      "title": "ロースハム×３パック",
+      "brand_ids": [
+        "ponta"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-06T00:00:00+09:00",
+        "end": "2027-02-02T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "evidence_quote": "ロースハム×３パック\nロースハム×３パック\nメーカー名：フードリエ\n内容量：102ｇ\n本体価格 218円\n（税込 235円）\n10P",
+      "period_evidence_quote": "展開期間：2027年1月6日～2月2日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html"
+    },
+    {
+      "type": "bonus",
+      "title": "ハーフベーコン×３パック",
+      "brand_ids": [
+        "ponta"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-06T00:00:00+09:00",
+        "end": "2027-02-02T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "evidence_quote": "ハーフベーコン×３パック\nハーフベーコン×３パック\nメーカー名：フードリエ\n内容量：90ｇ\n本体価格 218円\n（税込 235円）\n10P",
+      "period_evidence_quote": "展開期間：2027年1月6日～2月2日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html"
+    },
+    {
+      "type": "bonus",
+      "title": "マウントレーニア　カフェラッテ",
+      "brand_ids": [
+        "ponta"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-13T00:00:00+09:00",
+        "end": "2027-01-26T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "evidence_quote": "マウントレーニア　カフェラッテ\nマウントレーニア　カフェラッテ\nメーカー名：森永乳業\n内容量：240ml\n本体価格 178円\n（税込 192円）\n10P",
+      "period_evidence_quote": "展開期間：2027年1月13日～1月26日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html"
+    },
+    {
+      "type": "bonus",
+      "title": "マウントレーニア　カフェラッテ　ノンシュガー",
+      "brand_ids": [
+        "ponta"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-13T00:00:00+09:00",
+        "end": "2027-01-26T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "evidence_quote": "マウントレーニア　カフェラッテ　ノンシュガー\nマウントレーニア　カフェラッテ　ノンシュガー\nメーカー名：森永乳業\n内容量：240ml\n本体価格 178円\n（税込 192円）\n10P",
+      "period_evidence_quote": "展開期間：2027年1月13日～1月26日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html"
+    },
+    {
+      "type": "bonus",
+      "title": "マウントレーニア　カフェラッテ　エスプレッソ",
+      "brand_ids": [
+        "ponta"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-13T00:00:00+09:00",
+        "end": "2027-01-26T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "evidence_quote": "マウントレーニア　カフェラッテ　エスプレッソ\nマウントレーニア　カフェラッテ　エスプレッソ\nメーカー名：森永乳業\n内容量：240ml\n本体価格 178円\n（税込 192円）\n10P",
+      "period_evidence_quote": "展開期間：2027年1月13日～1月26日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html"
+    },
+    {
+      "type": "bonus",
+      "title": "マウントレーニア　　カフェラッテ　クリーミーラテ",
+      "brand_ids": [
+        "ponta"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-13T00:00:00+09:00",
+        "end": "2027-01-26T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "evidence_quote": "マウントレーニア　　カフェラッテ　クリーミーラテ\nマウントレーニア　　カフェラッテ　クリーミーラテ\nメーカー名：森永乳業\n内容量：240ml\n本体価格 178円\n（税込 192円）\n10P",
+      "period_evidence_quote": "展開期間：2027年1月13日～1月26日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html"
+    },
+    {
+      "type": "bonus",
+      "title": "大きな肉まん",
+      "brand_ids": [
+        "ponta"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-20T00:00:00+09:00",
+        "end": "2027-01-26T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "evidence_quote": "大きな肉まん\n大きな肉まん\nメーカー名：LAWSON　VALUE　LINE\n内容量：1個\n本体価格 128円\n（税込 138円）\n10P",
+      "period_evidence_quote": "展開期間：2027年1月20日～1月26日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html"
+    },
+    {
+      "type": "bonus",
+      "title": "大きなチーズピザまん",
+      "brand_ids": [
+        "ponta"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-20T00:00:00+09:00",
+        "end": "2027-01-26T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "evidence_quote": "大きなチーズピザまん\n大きなチーズピザまん\nメーカー名：LAWSON　VALUE　LINE\n内容量：1個\n本体価格 128円\n（税込 138円）\n10P",
+      "period_evidence_quote": "展開期間：2027年1月20日～1月26日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html"
+    },
+    {
+      "type": "bonus",
+      "title": "大きなチーズ肉まん",
+      "brand_ids": [
+        "ponta"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-20T00:00:00+09:00",
+        "end": "2027-01-26T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "evidence_quote": "大きなチーズ肉まん\n大きなチーズ肉まん\nメーカー名：LAWSON　VALUE　LINE\n内容量：1個\n本体価格 128円\n（税込 138円）\n10P",
+      "period_evidence_quote": "展開期間：2027年1月20日～1月26日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "confidence": "confirmed",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html"
+    }
+  ]
+}

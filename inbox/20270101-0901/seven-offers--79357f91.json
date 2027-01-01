@@ -1,0 +1,174 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "title": "眠眠打破・強強打破",
+      "brand_ids": [],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "半額クーポン",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-24T00:00:00+09:00",
+        "end": "2027-01-20T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "アプリ提示・対象購入1/13まで",
+      "evidence_quote": "眠眠打破・強強打破\n1本買うたびに、\n次回使える\n半額\nクーポンが\n1枚もらえます。",
+      "period_evidence_quote": "2026年12月24日（木）～\n2027年1月20日（水）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.sej.co.jp/cmp/app_ktb.html"
+    },
+    {
+      "type": "coupon",
+      "title": "BifiXヨーグルトα",
+      "brand_ids": [],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-23T00:00:00+09:00",
+        "end": "2027-01-12T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "アプリ提示・対象購入1/5まで",
+      "evidence_quote": "BifiX ヨーグルトαを\n1つ買うたびに、\n次回使える\n30円引き\nクーポンが\n1枚もらえます。",
+      "period_evidence_quote": "2026年12月23日（水）～\n2027年1月12日（火）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.sej.co.jp/cmp/app_ktb.html"
+    },
+    {
+      "type": "coupon",
+      "title": "グリコカフェオーレ",
+      "brand_ids": [],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-16T00:00:00+09:00",
+        "end": "2027-01-05T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "発券終了済み・アプリクーポン保有者",
+      "evidence_quote": "グリコ カフェオーレを\n1本買うたびに、\n次回使える\n30円引き\nクーポンが\n1枚もらえます。",
+      "period_evidence_quote": "2026年12月16日（水）～\n2027年1月5日（火）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.sej.co.jp/cmp/app_ktb.html"
+    },
+    {
+      "type": "coupon",
+      "title": "ハウスウコンの力",
+      "brand_ids": [],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-03T00:00:00+09:00",
+        "end": "2027-01-06T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "発券終了済み・アプリクーポン保有者",
+      "evidence_quote": "ウコンの力を\n1本買うたびに、\n次回使える\n50円引き\nクーポンが\n1枚もらえます。",
+      "period_evidence_quote": "2026年12月3日（木）～\n2027年1月6日（水）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.sej.co.jp/cmp/app_ktb.html"
+    },
+    {
+      "type": "coupon",
+      "title": "ゼリアヘパリーゼ",
+      "brand_ids": [],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-03T00:00:00+09:00",
+        "end": "2027-01-06T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null
+      },
+      "conditions": "発券終了済み・アプリクーポン保有者",
+      "evidence_quote": "ヘパリーゼを\n1本買うたびに、\n次回使える\n50円引き\nクーポンが\n1枚もらえます。",
+      "period_evidence_quote": "2026年12月3日（木）～\n2027年1月6日（水）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://www.sej.co.jp/cmp/app_ktb.html"
+    }
+  ]
+}

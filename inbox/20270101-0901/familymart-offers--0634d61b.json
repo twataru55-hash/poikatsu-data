@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "bonus",
+      "title": "ファミマアプリ友達紹介",
+      "brand_ids": [
+        "famima-point"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "100円相当",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-02-28T23:59:00+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "新規登録・紹介コード・10日以内にアプリ提示で店舗購入",
+      "evidence_quote": "期間中に、紹介する方がファミマのアプリからお友達紹介コード（ギフトコード）を送付し、紹介された方がファミマのアプリを新規会員登録後、紹介コードを入力し、ファミリーマート店舗で提示してお買い物すると、紹介した方、された方どちらも100円相当のファミマポイントがもらえます。",
+      "period_evidence_quote": "2026年12月1日（火）0:00～2027年2月28日（日）23:59",
+      "entry_evidence_quote": "本キャンペーンへのエントリーは必要ございません。",
+      "confidence": "confirmed",
+      "official_url": "https://www.family.co.jp/campaign/spot/2612_famipay-friend_cp.html"
+    }
+  ]
+}

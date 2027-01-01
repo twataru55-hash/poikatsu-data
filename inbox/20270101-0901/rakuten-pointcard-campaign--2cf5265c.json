@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "type": "bonus",
+      "title": "ファミマ対象商品楽天ポイント",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "楽天ポイントカード（アプリ含む）または連携済ファミペイ・対象商品",
+      "evidence_quote": "【ファミリーマート】お会計時に楽天ポイントカードを提示してファミリーマートで対象商品を購入すると楽天ポイントがもらえる！",
+      "period_evidence_quote": "常時開催",
+      "entry_evidence_quote": "エントリー不要",
+      "confidence": "confirmed",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/familymart/20200630/"
+    }
+  ]
+}

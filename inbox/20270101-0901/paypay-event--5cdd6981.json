@@ -1,0 +1,74 @@
+{
+  "campaigns": [
+    {
+      "type": "bonus",
+      "title": "PayPay友だち紹介特典",
+      "brand_ids": [
+        "paypay",
+        "paypay-point"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "紹介双方300pt",
+        "cap_per_use": null,
+        "cap_total": 3000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2024-06-05T09:00:00+09:00",
+        "end": null
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "新規登録後60日以内紹介コード登録・対象決済1回1000円以上・紹介者本人確認",
+      "evidence_quote": "紹介された人 紹介コードを登録＆1000円以上の決済で300ポイントもらえる",
+      "period_evidence_quote": "2024年6月5日（水）9:00～終了日未定",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://paypay.ne.jp/event/referral/"
+    },
+    {
+      "type": "bonus",
+      "title": "PayPay紹介12～18歳追加特典",
+      "brand_ids": [
+        "paypay",
+        "paypay-point"
+      ],
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "紹介双方追加200pt",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-03-03T00:00:00+09:00",
+        "end": null
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "18歳以上の紹介者・12～18歳新規登録・本人確認/紹介コード60日以内・通常特典条件",
+      "evidence_quote": "紹介した人：200ポイント／1人紹介（最大10人／期間まで）\n紹介された人：200ポイント",
+      "period_evidence_quote": "2026年3月3日（火）0:00〜終了日未定",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed",
+      "official_url": "https://paypay.ne.jp/event/referral/"
+    }
+  ]
+}
