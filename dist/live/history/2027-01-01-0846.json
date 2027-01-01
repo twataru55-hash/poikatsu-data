@@ -1,12 +1,12 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_version": "2026-12-30-0839",
-    "generated_at": "2026-12-30T08:39:51+09:00",
+    "data_version": "2027-01-01-0846",
+    "generated_at": "2027-01-01T08:46:40+09:00",
     "channel": "live",
     "counts": {
-      "campaigns": 72,
-      "live_campaigns": 71,
+      "campaigns": 76,
+      "live_campaigns": 76,
       "stores": 82,
       "recurring": 1
     }
@@ -1046,348 +1046,10 @@
       },
       "benefit_text": "対象カード・電子マネー等、対象外商品あり",
       "official_url": "https://www.ministop.co.jp/campaign/10aeon_pay_waon_point10.html",
-      "last_verified": "2026-12-29"
+      "last_verified": "2026-12-31"
     }
   ],
   "campaigns": [
-    {
-      "type": "local",
-      "brand_ids": [
-        "rakuten-pay",
-        "rakuten-point"
-      ],
-      "title": "富山県対象店楽天ペイ最大10%還元",
-      "benefit": {
-        "rate_max": 10,
-        "rate_text": "対象店最大10％還元",
-        "cap_per_use": null,
-        "cap_total": 1500,
-        "cap_unit": "pt"
-      },
-      "scope": {
-        "kind": "region",
-        "store_ids": [],
-        "prefecture_codes": [
-          "16"
-        ],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-10-01T00:00:00+09:00",
-        "end": "2026-12-31T23:59:00+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "富山県の指定店コード・QR/セルフ払い。たばこ等除外、他の指定企画との重複は対象外の場合あり。",
-      "official_url": "https://pay.rakuten.co.jp/campaign/2026/1001-toyama/",
-      "confidence": "confirmed",
-      "last_verified": "2026-10-17",
-      "status_override": null,
-      "period_evidence_quote": "2026年10月1日（木）0:00～2026年12月31日（木）23:59",
-      "id": "cp-09c5608671"
-    },
-    {
-      "type": "local",
-      "brand_ids": [
-        "rakuten-pay"
-      ],
-      "title": "富山県対象店舗 楽天ペイ最大10％還元",
-      "benefit": {
-        "rate_max": 10,
-        "rate_text": "最大10％、楽天モバイル契約者最大＋10％",
-        "cap_per_use": null,
-        "cap_total": 1500,
-        "cap_unit": "pt"
-      },
-      "scope": {
-        "kind": "region",
-        "store_ids": [],
-        "prefecture_codes": [
-          "16"
-        ],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-10-01T00:00:00+09:00",
-        "end": "2026-12-31T23:59:00+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "富山県内の対象店舗限定。コード・QR払い、セルフ払い。追加特典は年末時点の契約が条件",
-      "official_url": "https://pay.rakuten.co.jp/campaign/2026/1001-toyama/?scid=wi_pym_cpn_list",
-      "confidence": "confirmed",
-      "last_verified": "2026-10-01",
-      "status_override": null,
-      "id": "cp-2585b82213"
-    },
-    {
-      "type": "reward",
-      "brand_ids": [
-        "dpoint"
-      ],
-      "title": "すき家 来店回数でdポイント最大15倍",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "来店回数に応じ最大15倍",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "sukiya"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-04-01T00:00:00+09:00",
-        "end": "2026-12-31T23:59:00+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "dポイントカード提示・利用登録。税込200円以上。来店は1日1回、毎月リセット。宅配除外。",
-      "official_url": "https://dpoint.docomo.ne.jp/cp_7/zensho_260401_7301/index.html",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-28",
-      "status_override": null,
-      "period_evidence_quote": "毎月1日 0:00～末日 23:59\n※本キャンペーンは2026年4月1日（水）0:00より開始し、2026年12月31日（木）23:59で終了いたします。\n【対象店舗】\nすき家のdポイント取扱い店舗\n※営業日・営業時間は予告なく変更になる場合がございますので、\nすき家の店舗検索ページ\nでご確認をお願いいたします。\n【キャンペーン内容】\n毎月1日 0:00から末日 23:59までの期間における対象店舗への来店回数に応じて、以下のとおりdポイントの進呈倍率がアップします。\n・1回来店で1倍（通常ポイント1倍）\n・2回",
-      "entry_evidence_quote": "※エントリーは不要です。",
-      "id": "cp-a11ec9f70e"
-    },
-    {
-      "type": "local",
-      "brand_ids": [
-        "rakuten-pay",
-        "rakuten-point"
-      ],
-      "title": "富山県楽天モバイル契約者楽天ペイ追加還元",
-      "benefit": {
-        "rate_max": 10,
-        "rate_text": "契約者限定さらに最大＋10％",
-        "cap_per_use": null,
-        "cap_total": 1500,
-        "cap_unit": "pt"
-      },
-      "scope": {
-        "kind": "region",
-        "store_ids": [],
-        "prefecture_codes": [
-          "16"
-        ],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-10-01T00:00:00+09:00",
-        "end": "2026-12-31T23:59:00+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "12/31時点で指定プラン契約、同一楽天ID、富山県指定店コード・QR払い。両特典合計上限1500pt。",
-      "official_url": "https://pay.rakuten.co.jp/campaign/2026/1001-toyama/",
-      "confidence": "confirmed",
-      "last_verified": "2026-10-17",
-      "status_override": null,
-      "period_evidence_quote": "2026年10月1日（木）0:00～2026年12月31日（木）23:59",
-      "id": "cp-d5a7985503"
-    },
-    {
-      "type": "bonus",
-      "brand_ids": [
-        "vpoint"
-      ],
-      "title": "Joshin 12月Vポイント山分けキャンペーン",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "500万pt(+2回以上100万pt)山分け",
-        "cap_per_use": null,
-        "cap_total": 200,
-        "cap_unit": "pt"
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "joshin"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-12-01T00:00:00+09:00",
-        "end": "2026-12-31T23:59:59+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "Tカード/モバイルVカード等＋ジョーシンカード提示・単品税別200円以上・webショップ除外",
-      "official_url": "https://cpn.tsite.jp/page/pg910038713005",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-29",
-      "status_override": null,
-      "period_evidence_quote": "■キャンペーン対象日\n2026年12月1日（火）～12月31日（木）",
-      "entry_evidence_quote": "※本キャンペーンについてエントリーは不要です。",
-      "id": "cp-1b30895b31"
-    },
-    {
-      "type": "bonus",
-      "brand_ids": [
-        "rakuten-pay"
-      ],
-      "title": "楽天ペイようこそ＆おかえり 11月度500pt",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "条件達成で500ポイント",
-        "cap_per_use": null,
-        "cap_total": 500,
-        "cap_unit": "pt"
-      },
-      "scope": {
-        "kind": "payment_wide",
-        "store_ids": [],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-11-01T00:00:00+09:00",
-        "end": "2026-12-31T23:59:59+09:00"
-      },
-      "entry": {
-        "required": true,
-        "url": null,
-        "end": "2026-11-30T23:59:59+09:00"
-      },
-      "conditions": "11/30応募終了・応募済のみ決済12/31迄。メルマガ購読要・コード/QR/セルフ計2500円以上・上限500ポイント",
-      "official_url": "https://pay.rakuten.co.jp/campaign/welcome-invitation/",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-26",
-      "status_override": null,
-      "period_evidence_quote": "2026年11月1日（日）0:00～2026年12月31日（木）23:59",
-      "id": "cp-6fe4b92fc8"
-    },
-    {
-      "type": "local",
-      "brand_ids": [
-        "paypay"
-      ],
-      "title": "菰野町プレミアム付デジタル商品券",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "【販売終了】既購入分利用可〜12/31",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "region",
-        "store_ids": [],
-        "prefecture_codes": [
-          "24"
-        ],
-        "municipality": "菰野町"
-      },
-      "period": {
-        "start": "2026-10-01T12:00:00+09:00",
-        "end": "2026-12-31T23:59:59+09:00"
-      },
-      "entry": {
-        "required": true,
-        "url": null,
-        "end": "2026-12-15T23:59:59+09:00"
-      },
-      "conditions": "三重県菰野町在住対象・販売12/15終了・既購入分利用12/31迄・6千円分/5千円・一部店外",
-      "official_url": "https://paypay.ne.jp/event/mie-komono-town-gift-vouchers-20261001/",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-27",
-      "status_override": null,
-      "period_evidence_quote": "販売期間：\n2026年10月1日（木）12:00〜2026年12月15日（火）\n利用期間：\n2026年10月1日（木）〜2026年12月31日（木）",
-      "id": "cp-7d70b58b71"
-    },
-    {
-      "type": "coupon",
-      "brand_ids": [],
-      "title": "【ミニストップアプリ会員限定】スタンプキャンペーン",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "達成回数ごとにおトクなクーポン",
-        "cap_per_use": null,
-        "cap_total": null,
-        "cap_unit": null
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "ministop"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-12-01T00:00:00+09:00",
-        "end": "2026-12-31T23:59:59+09:00"
-      },
-      "entry": {
-        "required": false,
-        "url": null
-      },
-      "conditions": "ミニストップアプリ会員バーコードスキャン・1日1個(上限15個)・クーポン利用1/10迄・一部対象外商品あり",
-      "official_url": "https://www.ministop.co.jp/campaign/post_313.html",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-29",
-      "status_override": null,
-      "period_evidence_quote": "＜キャンペーン期間＞\n2026年12月1日(火)～2026年12月31日(木)\n進呈クーポン利用期限は2027年1月10日(日)まで",
-      "entry_evidence_quote": "ミニストップアプリ会員バーコードをスキャンのうえ、1会計100円(税込)お買い上げごとに1日1スタンプを進呈いたします。",
-      "id": "cp-96a64ce672"
-    },
-    {
-      "type": "lottery",
-      "brand_ids": [
-        "rakuten-point"
-      ],
-      "title": "ビバホーム・ムサシ等 抽選で1,000名に楽天ポイント500pt",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "抽選で500ポイント",
-        "cap_per_use": null,
-        "cap_total": 500,
-        "cap_unit": "pt"
-      },
-      "scope": {
-        "kind": "stores",
-        "store_ids": [
-          "musashi",
-          "nicopet",
-          "vivahome"
-        ],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-12-01T00:00:00+09:00",
-        "end": "2026-12-31T23:59:59+09:00"
-      },
-      "entry": {
-        "required": true,
-        "url": "https://oubo.rakuten.co.jp/apply/pp/arclands/20261201?ekey=mp_on",
-        "end": "2026-12-31T23:59:59+09:00"
-      },
-      "conditions": "要エントリー・楽天ポイントカード(アプリ含む)提示で税抜2,000円以上・他系列店も対象",
-      "official_url": "https://pointcard.rakuten.co.jp/campaign/arclands/20261201/",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-29",
-      "status_override": null,
-      "period_evidence_quote": "2026年12月1日（火）0:00〜2026年12月31日（木）23:59\nエントリー期間\n2026年11月30日（月）0:00〜2026年12月31日（木）23:59",
-      "id": "cp-db54a2fc4c"
-    },
     {
       "type": "lottery",
       "brand_ids": [
@@ -1739,6 +1401,44 @@
       "status_override": null,
       "entry_evidence_quote": "「dポイントカード」「楽天ポイントカード」「Vポイントアプリ」のいずれか、\nまたは各ポイント連携済のファミペイのバーコードをスキャンして対象商品をご購入いただくと、キャンペーンポイントがたまります。",
       "id": "cp-a868cdd7c4"
+    },
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "稲城なしのすけデジタル商品券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "【新規申込終了】当選者購入可・利用1/7迄",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "13"
+        ],
+        "municipality": "稲城市"
+      },
+      "period": {
+        "start": "2026-07-03T10:00:00+09:00",
+        "end": "2027-01-07T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2026-07-30T23:59:59+09:00"
+      },
+      "conditions": "稲城市在住12歳以上・本人確認・当選者購入1/6まで、利用1/7まで・6千円分/5千円・10口・一部店外",
+      "official_url": "https://paypay.ne.jp/event/tokyo-inagi-city-gift-vouchers-20260703/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-31",
+      "status_override": null,
+      "period_evidence_quote": "申込期間：\n2026年7月3日（金）10:00〜2026年7月30日（木）\n申込開始時間は変更になる可能性があります。\n当選発表：\n2026年7月31日（金）15:00以降を予定\n順次申し込みされた方へメールで通知、アプリ内でも確認可能\n当選発表時間は前後する可能性があります。\n購入期間：\n当選発表後〜2027年1月6日（水）23:59\n利用期間：\n購入後〜2027年1月7日（木）23:59",
+      "id": "cp-70be0fad9c"
     },
     {
       "type": "reward",
@@ -2516,6 +2216,45 @@
       "id": "cp-b20f94f561"
     },
     {
+      "type": "reward",
+      "brand_ids": [
+        "au-pay",
+        "ponta"
+      ],
+      "title": "はるやま au PAYでPontaポイント最大10%還元",
+      "benefit": {
+        "rate_max": 10,
+        "rate_text": "最大10％（20pt／200円）還元",
+        "cap_per_use": 1000,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "haruyama"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-13T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "コード支払い1回税込3,000円以上。アリオ八尾/葛西・ファイテン・オンライン除く",
+      "official_url": "https://media.aupay.wallet.auone.jp/lp/campaign/202611_haruyama",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-30",
+      "status_override": null,
+      "period_evidence_quote": "キャンペーン期間：2026/11/13（金）▶2027/1/11（月・祝）",
+      "entry_evidence_quote": "期間中、「はるやま」の対象店舗で、1回3,000円（税込）以上をau PAY（コード支払い）で決済すると200円（税込）ごとにポイント還元 Pontaポイント最大10％還元！",
+      "id": "cp-b65cab0e37"
+    },
+    {
       "type": "bonus",
       "brand_ids": [
         "dpoint",
@@ -2925,6 +2664,116 @@
       "id": "cp-fcad93c4b8"
     },
     {
+      "type": "lottery",
+      "brand_ids": [
+        "vpoint"
+      ],
+      "title": "Vポイント祭 福福キャンペーン 期間②",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選でVポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-24T00:00:00+09:00",
+        "end": "2027-01-14T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "VポイントPayアプリ・対象三井住友カード・Oliveクレジット/デビット、税込5千円、ID連携",
+      "official_url": "https://cpn.tsite.jp/detail/en910040391001",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-31",
+      "status_override": null,
+      "period_evidence_quote": "期間②　2026年11月24日（火）~2027年1月14日（木）",
+      "id": "cp-92f182efca"
+    },
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "文京区共通デジタル商品券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "【販売終了】既購入分利用可〜1/15",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "13"
+        ],
+        "municipality": "文京区"
+      },
+      "period": {
+        "start": "2026-08-17T10:00:00+09:00",
+        "end": "2027-01-15T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "1・2弾販売終了・既購入分利用1/15まで・A券4千円分＋B券2,500円分/5千円・券別対象店限定",
+      "official_url": "https://paypay.ne.jp/event/tokyo-bunkyo-city-gift-vouchers-20260817/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-31",
+      "status_override": null,
+      "period_evidence_quote": "期間\n1弾（文京区民限定）販売終了\n販売期間：\n2026年8月17日（月）10:00〜2026年9月30日（水）23:59\n利用期間：\n2026年8月17日（月） 10:00〜2027年1月15日（金）23:59\nそのまま利用することなく有効期限を迎えた商品券残高は失効となり返金されません。\n2弾（どなたでも）販売終了\n販売期間：\n2026年10月15日（木）10:00～2027年1月15日（金）23:59\n利用期間：\n2026年10月15日（木） 10:00〜2027年1月15日（金）23:59\n販売開始時間、利用開始時間は変更となる場合があります。",
+      "id": "cp-3259009388"
+    },
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "すみだプレミアム付デジタル商品券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "【販売終了】既購入分利用可〜1/17",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "13"
+        ],
+        "municipality": "墨田区"
+      },
+      "period": {
+        "start": "2026-07-22T12:00:00+09:00",
+        "end": "2027-01-17T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2026-12-28T23:59:00+09:00"
+      },
+      "conditions": "販売終了・既購入分のみ利用1/17まで・A券7千円分とB券5千円分のセット/1万円・券別対象店限定",
+      "official_url": "https://paypay.ne.jp/event/tokyo-sumida-city-gift-vouchers-20260722/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-31",
+      "status_override": null,
+      "period_evidence_quote": "期間\n2次販売\n販売期間：\n2026年10月2日（金）10:00～2026年12月28日（月）23:59\n利用期間：\n2026年10月2日（金）10:00〜2027年1月17日（日）23:59\n1次販売（販売終了）\n販売期間：\n2026年7月22日（水）12:00〜2026年9月23日（水）\n利用期間：\n2026年7月22日（水）〜2027年1月17日（日）",
+      "id": "cp-92e7f4e8c8"
+    },
+    {
       "type": "bonus",
       "brand_ids": [
         "dpoint",
@@ -3252,6 +3101,45 @@
       "id": "cp-eb13f56105"
     },
     {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "アサヒ ワンダ　金の微糖 185g ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-25T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-31",
+      "status_override": null,
+      "period_evidence_quote": "実施期間：12/22(火)～1/25(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "id": "cp-20d01ca0fd"
+    },
+    {
       "type": "bonus",
       "brand_ids": [
         "dpoint",
@@ -3371,6 +3259,81 @@
       "status_override": null,
       "period_evidence_quote": "2027年1月1日（金）0:00～2027年1月31日（日）23:59\nエントリー期間\n2026年12月25日（金）0:00～2027年1月31日（日）23:59\nエントリー\n必要\n特典\n抽選で2,027名さまに楽天ポイントを通常の10倍分進呈\nポイントは2027年5月31日（月）までご利用いただける期間限定ポイントにて進呈します。\n特典ポイントは、通常ポイント1倍分を除いた残りの9倍分です。\nお一人さまあたりの特典ポイントの上限は、300ポイントです。\n本キャンペーンのポイント進呈対象者は、同時期に行われている他",
       "id": "cp-3dc52a02f1"
+    },
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "入間市プレミアム付きデジタル商品券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "【新規申込終了】当選者購入可・利用1/31迄",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "11"
+        ],
+        "municipality": "入間市"
+      },
+      "period": {
+        "start": "2026-10-01T10:00:00+09:00",
+        "end": "2027-01-31T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2026-10-29T23:59:59+09:00"
+      },
+      "conditions": "入間市在住12歳以上・本人確認・当選者購入1/30まで・7,500円分/5千円・8口・一部店外",
+      "official_url": "https://paypay.ne.jp/event/saitama-iruma-city-gift-vouchers-20261001/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-31",
+      "status_override": null,
+      "period_evidence_quote": "申込期間：\n2026年10月1日（木）10:00〜2026年10月29日（木）\n申込開始時間は変更になる可能性があります。\n当選発表：\n2026年10月30日（金）15:00頃を予定\n順次申し込みされた方へメールで通知、アプリ内でも確認可能\n当選発表時間は前後する可能性があります。\n購入期間：\n当選発表後〜2027年1月30日（土）23:59\n利用期間：\n商品券購入後〜2027年1月31日（日）23:59",
+      "id": "cp-a28daf9d7c"
+    },
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "東くるめプレミアムデジタルチケット",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "【販売終了】既購入分利用可〜1/31",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "13"
+        ],
+        "municipality": "東久留米市"
+      },
+      "period": {
+        "start": "2026-09-01T10:00:00+09:00",
+        "end": "2027-01-31T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "販売口数上限につき終了・既購入分のみ1/31まで・東久留米市在住18歳以上・4千円分/3千円・対象店限定",
+      "official_url": "https://paypay.ne.jp/event/tokyo-higashikurume-city-gift-vouchers-20260901/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-31",
+      "status_override": null,
+      "period_evidence_quote": "期間\n2次販売\n販売期間：\n2026年12月16日（水）10:00 〜 2027年1月29日（金）23:59\n利用期間：\n購入後 〜 2027年1月31日（日）23:59\n1次販売（申込終了）\n申込期間：\n2026年9月1日（火）10:00 〜 2026年9月30日（水）23:59\n申込開始時間は変更になる可能性があります。\n当選発表：\n2026年10月1日（木）15:00以降を予定\n順次申込みされた方へメールで通知、アプリ内でも確認可能\n当選発表時間は前後する可能性があります。\n購入期間：\n当選発表後 〜 2026年11月15日（日）23:59\n利用期間：\n購入後 〜 2027年1月31日（日）23:59",
+      "id": "cp-c675e13a75"
     },
     {
       "type": "lottery",
@@ -3556,6 +3519,120 @@
       "status_override": null,
       "period_evidence_quote": "2026年12月1日（火）0:00～2027年1月31日（日）23:59",
       "id": "cp-c72021ed30"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "rakuten-pay"
+      ],
+      "title": "楽天ペイへようこそ＆おかえりキャンペーン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "もれなく500pt（1回限り）",
+        "cap_per_use": null,
+        "cap_total": 500,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-08-01T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pay/welcomeinvitation/20261201",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "conditions": "要エントリー。初利用・久しぶり対象、コード・QR・セルフ払い合計2500円以上",
+      "official_url": "https://pay.rakuten.co.jp/campaign/welcome-invitation/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-30",
+      "status_override": null,
+      "period_evidence_quote": "2026年8月1日（土）0:00～2027年1月31日（日）23:59",
+      "id": "cp-dc22a72870"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "佐藤製薬 ユンケル滋養液ゴールド 50ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-02-01T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-31",
+      "status_override": null,
+      "period_evidence_quote": "実施期間：12/8(火)～2/1(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "id": "cp-7ab2d6dad2"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "famima-point",
+        "famipay"
+      ],
+      "title": "伊藤園 タリーズブラック 390ML ポイント還元",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10円相当還元",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-24T00:00:00+09:00",
+        "end": "2027-02-08T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品、一部店舗取扱なし、ファミマのアプリファミペイをレジでスキャン",
+      "official_url": "https://www.family.co.jp/campaign/otoku.html",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-31",
+      "status_override": null,
+      "period_evidence_quote": "実施期間：11/24(火)～2/8(月)",
+      "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
+      "id": "cp-d1221eb906"
     },
     {
       "type": "bonus",
@@ -3873,6 +3950,82 @@
       "status_override": null,
       "period_evidence_quote": "対象期間\n2026/12/7-2027/2/28\n景品応募期間\n2026/12/7-2027/3/31",
       "id": "cp-333202cc4c"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "ENEOS モバイルEneKey初回発行・連携で200pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "もれなく200pt",
+        "cap_per_use": null,
+        "cap_total": 200,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "eneos"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pp/eneos/20261201/enekey?ekey=mp_on",
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "conditions": "要エントリー。モバイルEneKey初発行＆楽天ポイント連携。他連携歴不可",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/eneos/20261201/enekey/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-30",
+      "status_override": null,
+      "period_evidence_quote": "2026年12月1日（火）0:00～2027年2月28日（日）23:59",
+      "id": "cp-9e8bd9788c"
+    },
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "rakuten-point"
+      ],
+      "title": "ENEOS はじめて楽天ポイント提示で抽選1,000pt",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で1,000pt",
+        "cap_per_use": null,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "eneos"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pp/eneos/20261201/enekey?ekey=mp_on",
+        "end": "2027-02-28T23:59:59+09:00"
+      },
+      "conditions": "要エントリー。ENEOS初提示で1回税抜600円以上。アプリ・楽天カード可",
+      "official_url": "https://pointcard.rakuten.co.jp/campaign/eneos/20261201/enekey/",
+      "confidence": "confirmed",
+      "last_verified": "2026-12-30",
+      "status_override": null,
+      "period_evidence_quote": "2026年12月1日（火）0:00～2027年2月28日（日）23:59",
+      "id": "cp-d9e7fb4493"
     },
     {
       "type": "reward",

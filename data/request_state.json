@@ -124,9 +124,6 @@
     "unanswered": 3,
     "hash": "a04b37e545331de2f80db484a97f861ec0547f7f0a58c25a64d7a659e64249a9"
   },
-  "iaeon-campaign--2b6e1b69": {
-    "deferred_since": "2026-10-05T09:03:29+09:00"
-  },
   "aupay-campaign--de8e3f02": {
     "deferred_since": "2026-10-05T09:03:29+09:00"
   },
@@ -136,25 +133,16 @@
   "seven-offers--0dfb1247": {
     "deferred_since": "2026-10-05T09:03:29+09:00"
   },
-  "iaeon-campaign--3039ca6f": {
-    "deferred_since": "2026-10-05T09:03:29+09:00"
-  },
   "lawson-offers--3f7dbddd": {
     "deferred_since": "2026-10-05T09:03:29+09:00"
   },
   "seven-offers--dbf5f0dd": {
     "deferred_since": "2026-10-05T09:03:29+09:00"
   },
-  "iaeon-campaign--964ee7cb": {
-    "deferred_since": "2026-10-05T09:03:29+09:00"
-  },
   "lawson-offers--8e3ce780": {
     "deferred_since": "2026-10-05T09:03:29+09:00"
   },
   "seven-offers--fe55fa10": {
-    "deferred_since": "2026-10-05T09:03:29+09:00"
-  },
-  "iaeon-campaign--51079ff6": {
     "deferred_since": "2026-10-05T09:03:29+09:00"
   },
   "lawson-offers--ddd5b740": {
@@ -290,9 +278,6 @@
   "lawson-offers--101dcade": {
     "deferred_since": "2026-10-12T09:07:34+09:00"
   },
-  "dpoint-campaign--4eed2d39": {
-    "deferred_since": "2026-10-12T09:07:34+09:00"
-  },
   "rakuten-pointcard-campaign--1f47775f": {
     "deferred_since": "2026-10-12T09:07:34+09:00"
   },
@@ -412,9 +397,6 @@
   "iaeon-campaign--e927ff89": {
     "deferred_since": "2026-10-13T09:00:35+09:00"
   },
-  "dpoint-campaign--4b2346e8": {
-    "deferred_since": "2026-10-13T09:00:35+09:00"
-  },
   "iaeon-campaign--43492a6b": {
     "deferred_since": "2026-10-13T09:00:35+09:00"
   },
@@ -430,9 +412,6 @@
   "dpoint-campaign--dc5053ea": {
     "deferred_since": "2026-10-13T09:00:35+09:00"
   },
-  "dpoint-campaign--724d2020": {
-    "deferred_since": "2026-10-13T09:00:35+09:00"
-  },
   "paypay-local--cceae54c": {
     "deferred_since": "2026-10-13T09:00:35+09:00"
   },
@@ -443,9 +422,6 @@
     "deferred_since": "2026-10-13T09:00:35+09:00"
   },
   "paypay-local--e28f4c49": {
-    "deferred_since": "2026-10-13T09:00:35+09:00"
-  },
-  "dpoint-campaign--180d66c9": {
     "deferred_since": "2026-10-13T09:00:35+09:00"
   },
   "dpoint-campaign--90a28ccd": {
@@ -630,9 +606,6 @@
   "lawson-offers--2e5081c4": {
     "deferred_since": "2026-10-25T09:55:06+09:00"
   },
-  "paypay-event--5cdd6981": {
-    "deferred_since": "2026-10-25T09:55:06+09:00"
-  },
   "dpoint-campaign--76391c68": {
     "deferred_since": "2026-10-25T09:55:06+09:00"
   },
@@ -651,13 +624,7 @@
   "seven-offers--eb034e6b": {
     "deferred_since": "2026-10-25T09:55:06+09:00"
   },
-  "paypay-local--98edbb54": {
-    "deferred_since": "2026-10-25T09:55:06+09:00"
-  },
   "lawson-offers--35daefd2": {
-    "deferred_since": "2026-10-25T09:55:06+09:00"
-  },
-  "paypay-local--ba091b18": {
     "deferred_since": "2026-10-25T09:55:06+09:00"
   },
   "lawson-offers--7ac462c6": {
@@ -730,9 +697,6 @@
     "deferred_since": "2026-10-26T08:59:22+09:00"
   },
   "paypay-local--aef1ce35": {
-    "deferred_since": "2026-10-26T08:59:22+09:00"
-  },
-  "paypay-local--8b84a53d": {
     "deferred_since": "2026-10-26T08:59:22+09:00"
   },
   "seven-offers--00590410": {
@@ -856,9 +820,6 @@
   "familymart-offers--0ce31d84": {
     "deferred_since": "2026-10-31T09:02:43+09:00"
   },
-  "paypay-event--d1560b91": {
-    "deferred_since": "2026-10-31T09:02:43+09:00"
-  },
   "paypay-local--1bed6e57": {
     "deferred_since": "2026-10-31T09:02:43+09:00"
   },
@@ -952,7 +913,7 @@
   },
   "aupay-campaign--426a9c43": {
     "deferred_since": "2026-12-27T09:04:25+09:00",
-    "unanswered": 1,
+    "unanswered": 2,
     "hash": "3cdc954e6ec6f46ac051f109203a4f88f3b0278f72cc607c3fb1e7a2f7aec93a"
   },
   "dpoint-campaign--38b206ba": {
@@ -964,16 +925,10 @@
   "lawson-offers--09ff2d5d": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
-  "familymart-offers--92550c5f": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
   "rakuten-pointcard-campaign--f5138d7c": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
   "dpoint-campaign--a9e5d621": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
-  "familymart-offers--d0163713": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
   "rakuten-pointcard-campaign--924d0c0b": {
@@ -988,9 +943,6 @@
   "rakuten-pointcard-campaign--7b8c0359": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
-  "rakuten-pay-campaign--f23ce60b": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
   "familymart-offers--9db8eb3a": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
@@ -1003,19 +955,10 @@
   "vpoint-campaign--435d56d6": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
-  "rakuten-pointcard-campaign--2cf5265c": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
   "dpoint-campaign--c141deb1": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
-  "rakuten-pay-campaign--2de2e70f": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
   "lawson-offers--9e9faa24": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
-  "familymart-offers--0634d61b": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
   "paypay-event--c1d08ab3": {
@@ -1025,9 +968,6 @@
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
   "dpoint-campaign--4d7a0d42": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
-  "rakuten-pay-campaign--3322be96": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
   "lawson-offers--b7685236": {
@@ -1055,9 +995,6 @@
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
   "paypay-local--92296e97": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
-  "paypay-event--7fbb5a3e": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
   "seven-offers--dfe7b58a": {
@@ -1102,9 +1039,6 @@
   "paypay-local--9fdf629b": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
-  "seven-offers--61cf1919": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
   "dpoint-campaign--14ad5265": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
@@ -1117,9 +1051,6 @@
   "paypay-local--d4b5367f": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
-  "seven-offers--79357f91": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
   "dpoint-campaign--59f57c1e": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
@@ -1129,28 +1060,13 @@
   "paypay-local--623e2aac": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
-  "paypay-event--d2b08c4c": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
-  "seven-offers--30415f20": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
-  "lawson-offers--66fd2fe5": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
   "seven-offers--907e5292": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
-  "lawson-offers--4bb24242": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
   "familymart-offers--18e52d33": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
   "seven-offers--a21a423f": {
-    "deferred_since": "2026-12-27T09:04:25+09:00"
-  },
-  "lawson-offers--0fe2e39b": {
     "deferred_since": "2026-12-27T09:04:25+09:00"
   },
   "lawson-offers--085c8379": {
@@ -1238,7 +1154,9 @@
     "deferred_since": "2026-12-28T10:36:25+09:00"
   },
   "vpoint-campaign--f5743913": {
-    "deferred_since": "2026-12-28T10:36:25+09:00"
+    "deferred_since": "2026-12-28T10:36:25+09:00",
+    "unanswered": 1,
+    "hash": "f8980a7e9b206abd74284b58b3d4c256ecaa9c1c43dd4a75fb5c2ebf762e2e93"
   },
   "dpoint-campaign--259c06df": {
     "deferred_since": "2026-12-28T10:36:25+09:00"
@@ -1386,5 +1304,35 @@
   },
   "familymart-offers--0d2abe98": {
     "deferred_since": "2026-12-31T09:04:58+09:00"
+  },
+  "familymart-offers--5577642c": {
+    "deferred_since": "2027-01-01T09:01:20+09:00"
+  },
+  "seven-offers--91dd86b3": {
+    "deferred_since": "2027-01-01T09:01:20+09:00"
+  },
+  "familymart-offers--e099adf8": {
+    "deferred_since": "2027-01-01T09:01:20+09:00"
+  },
+  "seven-offers--320b673f": {
+    "deferred_since": "2027-01-01T09:01:20+09:00"
+  },
+  "seven-offers--6886793e": {
+    "deferred_since": "2027-01-01T09:01:20+09:00"
+  },
+  "seven-offers--71716a0c": {
+    "deferred_since": "2027-01-01T09:01:20+09:00"
+  },
+  "seven-offers--ae789b75": {
+    "deferred_since": "2027-01-01T09:01:20+09:00"
+  },
+  "dpoint-campaign--efbee0af": {
+    "deferred_since": "2027-01-01T09:01:20+09:00"
+  },
+  "seven-offers--8a28e3f1": {
+    "deferred_since": "2027-01-01T09:01:20+09:00"
+  },
+  "dpoint-campaign--d3d56cb9": {
+    "deferred_since": "2027-01-01T09:01:20+09:00"
   }
 }

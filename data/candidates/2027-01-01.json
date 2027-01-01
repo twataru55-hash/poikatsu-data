@@ -1,0 +1,504 @@
+[
+  {
+    "id": "cp-8d123e99a0",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "dpoint-campaign",
+    "title": "ファミマ対象商品dポイント"
+  },
+  {
+    "id": "cp-7956f1b97e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "paypay-event",
+    "title": "PayPay友だち紹介特典"
+  },
+  {
+    "id": "cp-be782d52a6",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "paypay-event",
+    "title": "PayPay紹介12～18歳追加特典"
+  },
+  {
+    "id": "cp-0b8d175668",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）"
+    ],
+    "source": "paypay-local",
+    "title": "池田市プレミアム付商品券第2弾"
+  },
+  {
+    "id": "cp-5fc033383e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "rakuten-pointcard-campaign",
+    "title": "ファミマ対象商品楽天ポイント"
+  },
+  {
+    "id": "cp-0fb223c970",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ホット飲料レシートクーポン"
+  },
+  {
+    "id": "cp-184d224790",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "familymart-offers",
+    "title": "ホット飲料ファミペイクーポン"
+  },
+  {
+    "id": "cp-9b0b32f61a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "lawson-offers",
+    "title": "タカラ焼酎ハイボール3本"
+  },
+  {
+    "id": "cp-56b61b748e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "ヱビス・プレモル抽選レシート"
+  },
+  {
+    "id": "cp-c9982ac35e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V07 同一企画の期間根拠に終了日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "dbarai-campaign",
+    "title": "ほっともっと水曜日d払い"
+  },
+  {
+    "id": "cp-52dbc31793",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "ロースハム×３パック"
+  },
+  {
+    "id": "cp-3024638b0f",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "ハーフベーコン×３パック"
+  },
+  {
+    "id": "cp-d7ddcfa2a7",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "マウントレーニア　カフェラッテ"
+  },
+  {
+    "id": "cp-974c48afaa",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "マウントレーニア　カフェラッテ　ノンシュガー"
+  },
+  {
+    "id": "cp-e5bc23ebd3",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "マウントレーニア　カフェラッテ　エスプレッソ"
+  },
+  {
+    "id": "cp-2b0eb4572c",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "マウントレーニア　　カフェラッテ　クリーミーラテ"
+  },
+  {
+    "id": "cp-b2e150bb08",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "大きな肉まん"
+  },
+  {
+    "id": "cp-e29d70e81c",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "大きなチーズピザまん"
+  },
+  {
+    "id": "cp-cd328ee74e",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "ponta-campaign",
+    "title": "大きなチーズ肉まん"
+  },
+  {
+    "id": "cp-d949dbf6dc",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V14 明記はあるがページ内にエントリー・応募の案内があり、この候補がエントリー不要か機械で確定できない"
+    ],
+    "source": "nakau-point-campaign",
+    "title": "なか卯1月来店回数ポイント倍率"
+  },
+  {
+    "id": "cp-5417177498",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "対象チルドスイーツ"
+  },
+  {
+    "id": "cp-415058c0d5",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "ministop-waon",
+    "title": "ミニストップ店頭金土日"
+  },
+  {
+    "id": "cp-7044d9375a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "ministop-waon",
+    "title": "ミニストップモバイル注文金土日"
+  },
+  {
+    "id": "cp-9529c37f70",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）",
+      "V10 期間上限が大きい（10000）ため確認が必要"
+    ],
+    "source": "dpoint-campaign",
+    "title": "d払いスタンプ抽選"
+  },
+  {
+    "id": "cp-e1ad8e76d5",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "paypay-local",
+    "title": "羽村市プレミアムデジタル商品券"
+  },
+  {
+    "id": "cp-afad78c26a",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ファミマルベーカリー応援投票"
+  },
+  {
+    "id": "cp-dc2d90ef6a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "lawson-offers",
+    "title": "サッポロ黒ラベル・ヱビス3本"
+  },
+  {
+    "id": "cp-d445e266a0",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "眠眠打破・強強打破"
+  },
+  {
+    "id": "cp-36efbd0929",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "BifiXヨーグルトα"
+  },
+  {
+    "id": "cp-c31a53f61d",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "グリコカフェオーレ"
+  },
+  {
+    "id": "cp-fd023eaa01",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "ハウスウコンの力"
+  },
+  {
+    "id": "cp-6f7a02d8be",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "seven-offers",
+    "title": "ゼリアヘパリーゼ"
+  },
+  {
+    "id": "cp-9a28ad67d1",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V05 エントリーURLが開けない: 接続エラー: ConnectionError",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V07 同一企画の期間根拠に終了日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "dbarai-campaign",
+    "title": "やよい軒火曜日d払い"
+  },
+  {
+    "id": "cp-af60a9ffa1",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "ウィルキンソンエクストラ"
+  },
+  {
+    "id": "cp-98054ecf6e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "明治ヘモグロビンA1c対策ドリンク"
+  },
+  {
+    "id": "cp-70cdcbe954",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "森永大粒ラムネ"
+  },
+  {
+    "id": "cp-08d708d29d",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "明治LG21購入でR-1"
+  },
+  {
+    "id": "cp-e46d592aa5",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "ビヒダス購入でアロエヨーグルト"
+  },
+  {
+    "id": "cp-2e113a9db5",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "ministop-offers",
+    "title": "プレミアムガーナ購入でクランキー"
+  },
+  {
+    "id": "cp-e46b82c66c",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 終了日時が不明（period.end）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ],
+    "source": "dpoint-campaign",
+    "title": "マルベリィ対象曜日dポイント"
+  },
+  {
+    "id": "cp-8f257479cc",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V10 還元率が大きい（20%）ため確認が必要"
+    ],
+    "source": "paypay-event",
+    "title": "マツキヨ・ココカラ旭化成対象商品"
+  },
+  {
+    "id": "cp-5ff8a6900f",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "paypay-local",
+    "title": "にかほ市プレミアム商品券第2弾"
+  },
+  {
+    "id": "cp-981151e3c6",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V10 期間上限が大きい（10000）ため確認が必要"
+    ],
+    "source": "rakuten-pay-campaign",
+    "title": "楽天ペイ5と0のつく日全額還元"
+  },
+  {
+    "id": "cp-c423534371",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "familymart-offers",
+    "title": "ファミマアプリ友達紹介"
+  },
+  {
+    "id": "cp-20308ccae3",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ],
+    "source": "lawson-offers",
+    "title": "キリンのどごし・本麒麟3本"
+  },
+  {
+    "id": "cp-3e8f0c5057",
+    "result": "accept",
+    "match": "new",
+    "reasons": [],
+    "source": "seven-offers",
+    "title": "アサヒビール抽選クーポン"
+  },
+  {
+    "id": "cp-415058c0d5",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップ店頭金土日"
+  },
+  {
+    "id": "cp-7044d9375a",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "ministop-offers",
+    "title": "ミニストップモバイル注文金土日"
+  },
+  {
+    "id": "cp-b32894592e",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "dpoint-campaign",
+    "title": "ビック・ママ金曜日dポイント"
+  },
+  {
+    "id": "cp-7e0c903d38",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "paypay-event",
+    "title": "ペイトク2カードゴールド併用"
+  },
+  {
+    "id": "cp-c1f0430253",
+    "result": "hold",
+    "match": "new",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V02 開始日時が不明（period.start）",
+      "V02 終了日時が不明（period.end）"
+    ],
+    "source": "paypay-event",
+    "title": "ペイトク2通常カード等"
+  }
+]

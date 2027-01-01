@@ -1,12 +1,12 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_version": "2027-01-01-0846",
-    "generated_at": "2027-01-01T08:46:40+09:00",
+    "data_version": "2027-01-01-0930",
+    "generated_at": "2027-01-01T09:30:36+09:00",
     "channel": "live",
     "counts": {
-      "campaigns": 76,
-      "live_campaigns": 76,
+      "campaigns": 90,
+      "live_campaigns": 81,
       "stores": 82,
       "recurring": 1
     }
@@ -1046,7 +1046,7 @@
       },
       "benefit_text": "対象カード・電子マネー等、対象外商品あり",
       "official_url": "https://www.ministop.co.jp/campaign/10aeon_pay_waon_point10.html",
-      "last_verified": "2026-12-31"
+      "last_verified": "2027-01-01"
     }
   ],
   "campaigns": [
@@ -2177,6 +2177,43 @@
     {
       "type": "bonus",
       "brand_ids": [
+        "famima-point"
+      ],
+      "title": "ファミマルベーカリー応援投票",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "1円相当",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "ファミペイ提示・ファミマルベーカリー購入・アンケート回答1回",
+      "official_url": "https://www.family.co.jp/campaign/spot/2612_area-bread_cp.html",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-01",
+      "status_override": null,
+      "period_evidence_quote": "2026年12月8日（火）～2027年1月11日（月）",
+      "id": "cp-afad78c26a"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
         "dpoint",
         "famima-point",
         "famipay",
@@ -2662,6 +2699,41 @@
       "status_override": null,
       "entry_evidence_quote": "「dポイントカード」「楽天ポイントカード」「Vポイントアプリ」のいずれか、\nまたは各ポイント連携済のファミペイのバーコードをスキャンして対象商品をご購入いただくと、キャンペーンポイントがたまります。",
       "id": "cp-fcad93c4b8"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "アサヒビール抽選クーポン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選50円引き",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-09T00:00:00+09:00",
+        "end": "2027-01-13T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "対象酒類購入1/3まで・アプリ提示・抽選1/6まで",
+      "official_url": "https://www.sej.co.jp/cmp/app_asahi2612.html",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-01",
+      "status_override": null,
+      "period_evidence_quote": "2026年12月9日（水）～\n2027年1月13日（水）",
+      "id": "cp-3e8f0c5057"
     },
     {
       "type": "lottery",
@@ -3222,6 +3294,272 @@
       "id": "cp-a74c9ec4cc"
     },
     {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "マウントレーニア　　カフェラッテ　クリーミーラテ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-13T00:00:00+09:00",
+        "end": "2027-01-26T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-01",
+      "status_override": null,
+      "period_evidence_quote": "展開期間：2027年1月13日～1月26日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "id": "cp-2b0eb4572c"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "マウントレーニア　カフェラッテ　ノンシュガー",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-13T00:00:00+09:00",
+        "end": "2027-01-26T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-01",
+      "status_override": null,
+      "period_evidence_quote": "展開期間：2027年1月13日～1月26日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "id": "cp-974c48afaa"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "大きな肉まん",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-20T00:00:00+09:00",
+        "end": "2027-01-26T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-01",
+      "status_override": null,
+      "period_evidence_quote": "展開期間：2027年1月20日～1月26日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "id": "cp-b2e150bb08"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "大きなチーズ肉まん",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-20T00:00:00+09:00",
+        "end": "2027-01-26T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-01",
+      "status_override": null,
+      "period_evidence_quote": "展開期間：2027年1月20日～1月26日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "id": "cp-cd328ee74e"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "マウントレーニア　カフェラッテ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-13T00:00:00+09:00",
+        "end": "2027-01-26T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-01",
+      "status_override": null,
+      "period_evidence_quote": "展開期間：2027年1月13日～1月26日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "id": "cp-d7ddcfa2a7"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "大きなチーズピザまん",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-20T00:00:00+09:00",
+        "end": "2027-01-26T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-01",
+      "status_override": null,
+      "period_evidence_quote": "展開期間：2027年1月20日～1月26日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "id": "cp-e29d70e81c"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "マウントレーニア　カフェラッテ　エスプレッソ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-13T00:00:00+09:00",
+        "end": "2027-01-26T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-01",
+      "status_override": null,
+      "period_evidence_quote": "展開期間：2027年1月13日～1月26日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "id": "cp-e5bc23ebd3"
+    },
+    {
       "type": "lottery",
       "brand_ids": [
         "rakuten-point"
@@ -3371,6 +3709,43 @@
       "status_override": null,
       "period_evidence_quote": "くじ引き期間：2026年12月07日(月)0時00分 ～ 2027年01月31日(日)23時59分\n購買対象期間：2026年12月07日(月)0時00分 ～ 2027年01月31日(日)23時59分\n本キャンペーンは予告なく終了する場合があります。あらかじめご了承ください。\n■賞品進呈時期\n・1等：当選日を基準に翌日から7日以内に進呈\n・2等以降：ご購入日を基準に翌日から7日以内に進呈\nポイントはくじ引きにご参加いただいたアプリに登録されているWAON POINTが貯まるカードに進呈されます。\n諸事情により進呈時期",
       "id": "cp-e218befc76"
+    },
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "にかほ市プレミアム商品券第2弾",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "1000円で1300円分",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "05"
+        ],
+        "municipality": "にかほ市"
+      },
+      "period": {
+        "start": "2026-09-01T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "販売終了済み・商品券保有者向け・対象店舗限定",
+      "official_url": "https://paypay.ne.jp/event/akita-nikaho-city-gift-vouchers-20260901/",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-01",
+      "status_override": null,
+      "period_evidence_quote": "2026年9月1日（火）〜2027年1月31日（日）",
+      "id": "cp-5ff8a6900f"
     },
     {
       "type": "local",
@@ -3557,6 +3932,43 @@
       "id": "cp-dc22a72870"
     },
     {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "羽村市プレミアムデジタル商品券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "5000円で6500円分",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "13"
+        ],
+        "municipality": "羽村市"
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "18歳以上・本人確認・販売1/24まで先着・対象店舗限定",
+      "official_url": "https://paypay.ne.jp/event/tokyo-hamura-city-gift-vouchers-20261030/",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-01",
+      "status_override": null,
+      "period_evidence_quote": "2026年12月8日（火）〜2027年1月31日（日）",
+      "id": "cp-e1ad8e76d5"
+    },
+    {
       "type": "reward",
       "brand_ids": [
         "famima-point",
@@ -3594,6 +4006,82 @@
       "period_evidence_quote": "実施期間：12/8(火)～2/1(月)",
       "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
       "id": "cp-7ab2d6dad2"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "ハーフベーコン×３パック",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-06T00:00:00+09:00",
+        "end": "2027-02-02T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-01",
+      "status_override": null,
+      "period_evidence_quote": "展開期間：2027年1月6日～2月2日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "id": "cp-3024638b0f"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "ponta"
+      ],
+      "title": "ロースハム×３パック",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10P",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson-store100"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-06T00:00:00+09:00",
+        "end": "2027-02-02T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "対象商品購入、Pontaカードまたはdポイントカード提示",
+      "official_url": "https://store100.lawson.co.jp/point/bonus/index.html",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-01",
+      "status_override": null,
+      "period_evidence_quote": "展開期間：2027年1月6日～2月2日",
+      "entry_evidence_quote": "対象の商品を買うと、通常のお買上げポイントに加えて、ボーナスポイントがたまります。レジでご精算の際にPontaカードまたはdポイントカードをご提示ください。自動的にボーナスポイントが加算されます。",
+      "id": "cp-52dbc31793"
     },
     {
       "type": "reward",
@@ -3909,6 +4397,44 @@
       "last_verified": "2026-10-03",
       "status_override": null,
       "id": "cp-73b4d89357"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "famima-point"
+      ],
+      "title": "ファミマアプリ友達紹介",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "100円相当",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-02-28T23:59:00+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null
+      },
+      "conditions": "新規登録・紹介コード・10日以内にアプリ提示で店舗購入",
+      "official_url": "https://www.family.co.jp/campaign/spot/2612_famipay-friend_cp.html",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-01",
+      "status_override": null,
+      "period_evidence_quote": "2026年12月1日（火）0:00～2027年2月28日（日）23:59",
+      "entry_evidence_quote": "本キャンペーンへのエントリーは必要ございません。",
+      "id": "cp-c423534371"
     },
     {
       "type": "bonus",
