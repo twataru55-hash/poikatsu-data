@@ -85,5 +85,49 @@
       "status_override": null,
       "id": "cp-1eb0751db0"
     }
+  },
+  {
+    "archived_at": "2027-01-02",
+    "canonical_id": "cp-c72021ed30",
+    "reason": "同一公式URL・応募期限・決済期限・上限500pt。12月度の応募条件を備えるカードを残す。",
+    "duplicate": {
+      "type": "bonus",
+      "brand_ids": [
+        "rakuten-pay"
+      ],
+      "title": "楽天ペイへようこそ＆おかえりキャンペーン",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "もれなく500pt（1回限り）",
+        "cap_per_use": null,
+        "cap_total": 500,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-08-01T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pay/welcomeinvitation/20261201",
+        "end": "2026-12-31T23:59:59+09:00"
+      },
+      "conditions": "要エントリー。初利用・久しぶり対象、コード・QR・セルフ払い合計2500円以上",
+      "official_url": "https://pay.rakuten.co.jp/campaign/welcome-invitation/",
+      "evidence_quote": "楽天ポイントを500ポイント進呈",
+      "confidence": "confirmed",
+      "source_id": "rakuten-pay-campaign",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "status_override": null,
+      "period_evidence_quote": "2026年8月1日（土）0:00～2027年1月31日（日）23:59",
+      "id": "cp-dc22a72870"
+    }
   }
 ]

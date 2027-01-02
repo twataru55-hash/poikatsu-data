@@ -3529,45 +3529,6 @@
     "id": "cp-9e8bd9788c"
   },
   {
-    "type": "bonus",
-    "brand_ids": [
-      "rakuten-pay"
-    ],
-    "title": "楽天ペイへようこそ＆おかえりキャンペーン",
-    "benefit": {
-      "rate_max": null,
-      "rate_text": "もれなく500pt（1回限り）",
-      "cap_per_use": null,
-      "cap_total": 500,
-      "cap_unit": "pt"
-    },
-    "scope": {
-      "kind": "payment_wide",
-      "store_ids": [],
-      "prefecture_codes": [],
-      "municipality": null
-    },
-    "period": {
-      "start": "2026-08-01T00:00:00+09:00",
-      "end": "2027-01-31T23:59:59+09:00"
-    },
-    "entry": {
-      "required": true,
-      "url": "https://oubo.rakuten.co.jp/apply/pay/welcomeinvitation/20261201",
-      "end": "2026-12-31T23:59:59+09:00"
-    },
-    "conditions": "要エントリー。初利用・久しぶり対象、コード・QR・セルフ払い合計2500円以上",
-    "official_url": "https://pay.rakuten.co.jp/campaign/welcome-invitation/",
-    "evidence_quote": "楽天ポイントを500ポイント進呈",
-    "confidence": "confirmed",
-    "source_id": "rakuten-pay-campaign",
-    "first_seen": "2026-12-30",
-    "last_verified": "2026-12-30",
-    "status_override": null,
-    "period_evidence_quote": "2026年8月1日（土）0:00～2027年1月31日（日）23:59",
-    "id": "cp-dc22a72870"
-  },
-  {
     "type": "reward",
     "brand_ids": [
       "au-pay",
@@ -4625,5 +4586,127 @@
     "status_override": null,
     "period_evidence_quote": "2026年12月9日（水）～\n2027年1月13日（水）",
     "id": "cp-3e8f0c5057"
+  },
+  {
+    "type": "reward",
+    "brand_ids": [
+      "dpoint"
+    ],
+    "title": "ウェルパーク 木曜3倍・日曜5倍",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "木曜3倍・日曜5倍",
+      "cap_per_use": null,
+      "cap_total": 800,
+      "cap_unit": "pt"
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "welpark"
+      ],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:59+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": null
+    },
+    "conditions": "対象日・対象店でdポイント1pt以上ためる。要エントリー。たばこ・処方箋対象外",
+    "official_url": "https://dpoint.docomo.ne.jp/static/cp/lp_933852_PB8076/",
+    "evidence_quote": "毎週木曜日3倍 7（木）、 14（木）、21（木）、28（木） 毎週日曜日5倍",
+    "confidence": "confirmed",
+    "source_id": "dpoint-campaign",
+    "first_seen": "2027-01-02",
+    "last_verified": "2027-01-02",
+    "status_override": null,
+    "period_evidence_quote": "2027年1月1日（金）午前0：00 ～2027年1月31日（日）午後11：59",
+    "id": "cp-551ac25b72"
+  },
+  {
+    "type": "bonus",
+    "brand_ids": [
+      "dpoint"
+    ],
+    "title": "マツキヨココカラ 第1弾dポイント山分け",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "各弾250万pt山分け",
+      "cap_per_use": null,
+      "cap_total": 1000,
+      "cap_unit": "pt"
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "matsukiyo-cocokara",
+        "shinseido-drug"
+      ],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2027-01-04T00:00:00+09:00",
+      "end": "2027-02-14T23:59:59+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": null
+    },
+    "conditions": "1会計税抜2千円・20pt以上で1口/日、各弾5口、要登録カード・エントリー、対象外あり",
+    "official_url": "https://dpoint.docomo.ne.jp/cp_7/matsukiyo_270101_8045/index.html",
+    "evidence_quote": "期間中エントリーの上、マツモトキヨシグループおよびココカラファイングループの対象店舗で、dポイントカードをご提示いただき、1日あたり1会計で20ポイント（「税抜」2,000円）以上ためると、総額500万ポイント山分けの対象となります。（第1弾：250万ポイント、第2弾：250万ポイント）",
+    "confidence": "confirmed",
+    "source_id": "dpoint-campaign",
+    "first_seen": "2027-01-02",
+    "last_verified": "2027-01-02",
+    "status_override": null,
+    "period_evidence_quote": "第1弾：2027年1月4日（月）午前0：00～2027年2月14日（日）午後11：59",
+    "id": "cp-1e92b7a4ab"
+  },
+  {
+    "type": "bonus",
+    "brand_ids": [
+      "dpoint"
+    ],
+    "title": "マツキヨココカラ 第2弾dポイント山分け",
+    "benefit": {
+      "rate_max": null,
+      "rate_text": "各弾250万pt山分け",
+      "cap_per_use": null,
+      "cap_total": 1000,
+      "cap_unit": "pt"
+    },
+    "scope": {
+      "kind": "stores",
+      "store_ids": [
+        "matsukiyo-cocokara",
+        "shinseido-drug"
+      ],
+      "prefecture_codes": [],
+      "municipality": null
+    },
+    "period": {
+      "start": "2027-02-15T00:00:00+09:00",
+      "end": "2027-03-31T23:59:59+09:00"
+    },
+    "entry": {
+      "required": true,
+      "url": null
+    },
+    "conditions": "1会計税抜2千円・20pt以上で1口/日、各弾5口、要登録カード・エントリー、対象外あり",
+    "official_url": "https://dpoint.docomo.ne.jp/cp_7/matsukiyo_270101_8045/index.html",
+    "evidence_quote": "期間中エントリーの上、マツモトキヨシグループおよびココカラファイングループの対象店舗で、dポイントカードをご提示いただき、1日あたり1会計で20ポイント（「税抜」2,000円）以上ためると、総額500万ポイント山分けの対象となります。（第1弾：250万ポイント、第2弾：250万ポイント）",
+    "confidence": "confirmed",
+    "source_id": "dpoint-campaign",
+    "first_seen": "2027-01-02",
+    "last_verified": "2027-01-02",
+    "status_override": null,
+    "period_evidence_quote": "第2弾：2027年2月15日（月）午前0：00～2027年3月31日（水）午後11：59",
+    "id": "cp-c83a382133"
   }
 ]

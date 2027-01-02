@@ -1,14 +1,14 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_version": "2027-01-02-1655",
-    "generated_at": "2027-01-02T16:55:52+09:00",
+    "data_version": "2027-01-02-2107",
+    "generated_at": "2027-01-02T21:07:04+09:00",
     "channel": "live",
     "counts": {
-      "campaigns": 90,
+      "campaigns": 91,
       "live_campaigns": 81,
       "stores": 82,
-      "recurring": 2
+      "recurring": 3
     }
   },
   "brands": [
@@ -1104,6 +1104,28 @@
     }
   ],
   "recurring": [
+    {
+      "id": "rc-waon-thanks",
+      "title": "イオン お客さま感謝デー",
+      "store_ids": [
+        "aeon"
+      ],
+      "brand_ids": [
+        "aeon-card",
+        "aeon-pay",
+        "waon"
+      ],
+      "rule": {
+        "type": "monthly_days",
+        "days": [
+          20,
+          30
+        ]
+      },
+      "benefit_text": "対象品5%OFF、対象店舗・商品条件あり",
+      "official_url": "https://faq.aeon.co.jp/faq/show/732?site_domain=default",
+      "last_verified": "2027-01-02"
+    },
     {
       "id": "rc-ministop10",
       "title": "ミニストップ 毎月10日ポイント10倍",
@@ -3808,6 +3830,43 @@
       "id": "cp-e218befc76"
     },
     {
+      "type": "reward",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ウェルパーク 木曜3倍・日曜5倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "木曜3倍・日曜5倍",
+        "cap_per_use": null,
+        "cap_total": 800,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "welpark"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-01T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "対象日・対象店でdポイント1pt以上ためる。要エントリー。たばこ・処方箋対象外",
+      "official_url": "https://dpoint.docomo.ne.jp/static/cp/lp_933852_PB8076/",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-02",
+      "status_override": null,
+      "period_evidence_quote": "2027年1月1日（金）午前0：00 ～2027年1月31日（日）午後11：59",
+      "id": "cp-551ac25b72"
+    },
+    {
       "type": "local",
       "brand_ids": [
         "paypay"
@@ -3991,42 +4050,6 @@
       "status_override": null,
       "period_evidence_quote": "2026年12月1日（火）0:00～2027年1月31日（日）23:59",
       "id": "cp-c72021ed30"
-    },
-    {
-      "type": "bonus",
-      "brand_ids": [
-        "rakuten-pay"
-      ],
-      "title": "楽天ペイへようこそ＆おかえりキャンペーン",
-      "benefit": {
-        "rate_max": null,
-        "rate_text": "もれなく500pt（1回限り）",
-        "cap_per_use": null,
-        "cap_total": 500,
-        "cap_unit": "pt"
-      },
-      "scope": {
-        "kind": "payment_wide",
-        "store_ids": [],
-        "prefecture_codes": [],
-        "municipality": null
-      },
-      "period": {
-        "start": "2026-08-01T00:00:00+09:00",
-        "end": "2027-01-31T23:59:59+09:00"
-      },
-      "entry": {
-        "required": true,
-        "url": "https://oubo.rakuten.co.jp/apply/pay/welcomeinvitation/20261201",
-        "end": "2026-12-31T23:59:59+09:00"
-      },
-      "conditions": "要エントリー。初利用・久しぶり対象、コード・QR・セルフ払い合計2500円以上",
-      "official_url": "https://pay.rakuten.co.jp/campaign/welcome-invitation/",
-      "confidence": "confirmed",
-      "last_verified": "2026-12-30",
-      "status_override": null,
-      "period_evidence_quote": "2026年8月1日（土）0:00～2027年1月31日（日）23:59",
-      "id": "cp-dc22a72870"
     },
     {
       "type": "local",
@@ -4218,6 +4241,44 @@
       "period_evidence_quote": "実施期間：11/24(火)～2/8(月)",
       "entry_evidence_quote": "ファミマのアプリファミペイを\nレジでスキャンするとさらに\n10円相当\nファミマポイント還元！",
       "id": "cp-d1221eb906"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "マツキヨココカラ 第1弾dポイント山分け",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "各弾250万pt山分け",
+        "cap_per_use": null,
+        "cap_total": 1000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "matsukiyo-cocokara",
+          "shinseido-drug"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-04T00:00:00+09:00",
+        "end": "2027-02-14T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null
+      },
+      "conditions": "1会計税抜2千円・20pt以上で1口/日、各弾5口、要登録カード・エントリー、対象外あり",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_7/matsukiyo_270101_8045/index.html",
+      "confidence": "confirmed",
+      "last_verified": "2027-01-02",
+      "status_override": null,
+      "period_evidence_quote": "第1弾：2027年1月4日（月）午前0：00～2027年2月14日（日）午後11：59",
+      "id": "cp-1e92b7a4ab"
     },
     {
       "type": "bonus",

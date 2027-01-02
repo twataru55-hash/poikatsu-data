@@ -23,11 +23,13 @@
   },
   {
     "id": "rc-waon-thanks",
-    "title": "WAON お客さま感謝デー",
+    "title": "イオン お客さま感謝デー",
     "store_ids": [
       "aeon"
     ],
     "brand_ids": [
+      "aeon-card",
+      "aeon-pay",
       "waon"
     ],
     "rule": {
@@ -37,11 +39,11 @@
         30
       ]
     },
-    "benefit_text": "対象品5%OFF、一部店・商品除外",
-    "official_url": "https://www.waon.net/campaign/thanks_day/",
-    "evidence_quote": "に対象店舗にて、電子マネーWAONのお支払いで5%OFFとなります。",
-    "last_verified": "2026-12-31",
-    "verified": false
+    "benefit_text": "対象品5%OFF、対象店舗・商品条件あり",
+    "official_url": "https://faq.aeon.co.jp/faq/show/732?site_domain=default",
+    "evidence_quote": "毎月20日・30日は、全国のイオン・マックスバリュ・イオンスーパーセンター・サンデー・ザ・ビッグなどの店舗にて、各種イオンマークのカード払い、AEON Payのスマホ決済、電子マネーWAONでのお支払いで、お買い物代金が5％OFFとなります。",
+    "last_verified": "2027-01-02",
+    "verified": true
   },
   {
     "id": "rc-aeon-oral10",
