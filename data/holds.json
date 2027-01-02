@@ -9751,5 +9751,463 @@
       "V02 開始日時が不明（period.start）",
       "V02 終了日時が不明（period.end）"
     ]
+  },
+  "cp-f034024901": {
+    "issue": 1710,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 開始日時が不明（period.start）"
+    ]
+  },
+  "cp-a26787c56c": {
+    "issue": 1711,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 開始日時が不明（period.start）"
+    ]
+  },
+  "cp-f18cb8bef4": {
+    "issue": 1712,
+    "created": "2027-01-02",
+    "reasons": [
+      "V14 根拠文が「〜すると〜がたまる／対象となる」の形で手順を言い切っていない"
+    ]
+  },
+  "cp-b02825ba2e": {
+    "issue": 1713,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-8f5d0f39cf": {
+    "issue": 1714,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 開始日時が不明（period.start）"
+    ]
+  },
+  "cp-7a8d051f6c": {
+    "issue": 1715,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 終了日時が不明（period.end）"
+    ]
+  },
+  "cp-75f5461e20": {
+    "issue": 1716,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 終了日時が不明（period.end）"
+    ]
+  },
+  "cp-1258c9e318": {
+    "issue": 1717,
+    "created": "2027-01-02",
+    "reasons": [
+      "V10 期間上限が大きい（30000）ため確認が必要"
+    ]
+  },
+  "cp-741ee22367": {
+    "issue": 1718,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-b5fb5b9deb": {
+    "issue": 1719,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-52d9a04e6c": {
+    "issue": 1720,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-7df267cf60": {
+    "issue": 1721,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-272c96fbb4": {
+    "issue": 1722,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-4686d57dc8": {
+    "issue": 1723,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-fcf7aa054d": {
+    "issue": 1724,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-210a73b22f": {
+    "issue": 1725,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-1f4bfdddc0": {
+    "issue": 1726,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-7e330ed057": {
+    "issue": 1727,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）"
+    ]
+  },
+  "cp-5ee66aeaef": {
+    "issue": 1728,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-e32f2eed79": {
+    "issue": 1729,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-09f20fc591": {
+    "issue": 1730,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-18975f58a2": {
+    "issue": 1731,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-afe8954914": {
+    "issue": 1732,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-5e072450e1": {
+    "issue": 1733,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-d9efd5f975": {
+    "issue": 1734,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-45bb65952d": {
+    "issue": 1735,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-bcc8eab9a6": {
+    "issue": 1736,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-46f52421ed": {
+    "issue": 1737,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-912cb90569": {
+    "issue": 1738,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-5c7947d6dc": {
+    "issue": 1739,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-6a8c4d5cde": {
+    "issue": 1740,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-92fd376a0a": {
+    "issue": 1741,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-b2596fd2f2": {
+    "issue": 1742,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-d0ea9ac9d6": {
+    "issue": 1743,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-34415974f4": {
+    "issue": 1744,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-d42b8857e5": {
+    "issue": 1745,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-40dabdbd08": {
+    "issue": 1746,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-b4dc9f27d5": {
+    "issue": 1747,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-149a36ee7b": {
+    "issue": 1748,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-3b06975db9": {
+    "issue": 1749,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-c0ca183e02": {
+    "issue": 1750,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-c4e9e2c10e": {
+    "issue": 1751,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-7d19a11385": {
+    "issue": 1752,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-a9116da64b": {
+    "issue": 1753,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-c1325bf83d": {
+    "issue": 1754,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-7151f00316": {
+    "issue": 1755,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-08513999a6": {
+    "issue": 1756,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-517d988239": {
+    "issue": 1757,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-58ce9e20c5": {
+    "issue": 1758,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-cd3abf999e": {
+    "issue": 1759,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-583b3ce96e": {
+    "issue": 1760,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-1ff8cc4788": {
+    "issue": 1761,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-c184dc7559": {
+    "issue": 1762,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-240cd87bfe": {
+    "issue": 1763,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-bf62527302": {
+    "issue": 1764,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-e8be9013a3": {
+    "issue": 1765,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-4bd80d4647": {
+    "issue": 1766,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
+  },
+  "cp-bfe04f773d": {
+    "issue": 1767,
+    "created": "2027-01-02",
+    "reasons": [
+      "V02 エントリー要否が不明（entry.required）",
+      "V07 同一企画の期間根拠に開始日が見つからない",
+      "V12 公式で確認できていない（unconfirmed）"
+    ]
   }
 }
