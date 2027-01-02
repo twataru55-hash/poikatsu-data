@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン しあわせ食感スイーツまとめ買い",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象2個50円・3個100円引",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-28T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "しあわせ食感マーク対象、セブンプレミアム対象外、クーポン併用不可",
+      "official_url": "https://www.sej.co.jp/cmp/sweets2612.html",
+      "evidence_quote": "新年祭 ご褒美福 しあわせ食感マークが目印 対象のスイーツを一度に2個（組合せ自由）買うと50円引き 一度に3個（組合せ自由）買うと100円引き",
+      "period_evidence_quote": "実施期間\n2026年12月28日（月）～\n2027年1月4日（月）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

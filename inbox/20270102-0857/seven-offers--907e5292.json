@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "セブン お酒購入抽選で対象酒半額券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で1本半額クーポン",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-09T00:00:00+09:00",
+        "end": "2027-01-13T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2027-01-06T23:59:59+09:00"
+      },
+      "conditions": "20歳以上、セブン‐イレブンアプリ提示購入1/3まで、抽選1/6まで、当選券利用1/13まで",
+      "official_url": "https://www.sej.co.jp/cmp/app_suntory2612.html",
+      "evidence_quote": "セブン‐イレブンアプリを提示して\nお酒を買うと、抽選に参加できます。\n当選すると対象のお酒いずれか1本\n半額クーポンをプレゼント。",
+      "period_evidence_quote": "利用期間\n2026年12月9日（水）～\n2027年1月13日（水）\n抽選方法",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

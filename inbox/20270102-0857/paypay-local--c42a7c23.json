@@ -1,0 +1,78 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "昭島市プレミアム商品券 A券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "5000円で計6500円分・A券4000円",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "13"
+        ],
+        "municipality": "昭島市"
+      },
+      "period": {
+        "start": "2026-12-01T12:00:00+09:00",
+        "end": "2027-01-31T23:59:00+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "市在住12歳以上本人確認。先着1人5口、販売額到達で終了。A券対象全店、B券指定店",
+      "official_url": "https://paypay.ne.jp/event/tokyo-akishima-city-gift-vouchers-20261201/",
+      "evidence_quote": "昭島市プレミアム付デジタル商品券は、1口当たり「共通券（A券）」と「限定券（B券）」のセット販売となります。1セット6,500円分 = 共通券（A券）4,000円分 + 限定券（B券）2,500円分です。",
+      "period_evidence_quote": "利用期間：\n2026年12月1日（火）12:00 〜 2027年1月31日（日）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "昭島市プレミアム商品券 B券",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "5000円で計6500円分・B券2500円",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "13"
+        ],
+        "municipality": "昭島市"
+      },
+      "period": {
+        "start": "2026-12-01T12:00:00+09:00",
+        "end": "2027-01-31T23:59:00+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "市在住12歳以上本人確認。先着1人5口、販売額到達で終了。A券対象全店、B券指定店",
+      "official_url": "https://paypay.ne.jp/event/tokyo-akishima-city-gift-vouchers-20261201/",
+      "evidence_quote": "昭島市プレミアム付デジタル商品券は、1口当たり「共通券（A券）」と「限定券（B券）」のセット販売となります。1セット6,500円分 = 共通券（A券）4,000円分 + 限定券（B券）2,500円分です。",
+      "period_evidence_quote": "利用期間：\n2026年12月1日（火）12:00 〜 2027年1月31日（日）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "平田牧場 月水2倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント2倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "hiraboku"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2021-12-01T10:00:00+09:00",
+        "end": null
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "月水・山形対象7店、dポイントカード提示、1pt以上、月末まで利用者情報登録",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_2/hiraboku_211201_2753/index.html",
+      "evidence_quote": "通常時：200円（税込）＞1ポイント 月曜・水曜：200円（税込）＞2ポイント",
+      "period_evidence_quote": "2021年12月1日（水）午前10：00 ～",
+      "entry_evidence_quote": "・本キャンペーンについてはエントリー不要となります。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "reward",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "平田牧場 本店特定日3倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント3倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "hiraboku"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2021-12-01T10:00:00+09:00",
+        "end": null
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "本店限定、金曜・3/13/23/30/31/29日・2月9日、dポイントカード提示、月末登録",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_2/hiraboku_211201_2753/index.html",
+      "evidence_quote": "平田牧場 本店限定で、たくさんのこだわりがつまった平田牧場の美味しいブランド豚「三元豚」と「金華豚」にちなみ、【3のつく日】と【金曜日】、【29日、2月9日（ニクの日）】は、dポイントカードをご提示の上、dポイントを1ポイント以上ためた方に、通常200円（税込）につき1ポイントのところ、200円（税込）につき3ポイントのdポイントを進呈いたします！",
+      "period_evidence_quote": "2021年12月1日（水）午前10：00 ～",
+      "entry_evidence_quote": "・本キャンペーンについてはエントリー不要となります。",
+      "confidence": "confirmed"
+    }
+  ]
+}

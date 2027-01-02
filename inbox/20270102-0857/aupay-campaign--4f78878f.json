@@ -1,0 +1,189 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "au-pay"
+      ],
+      "title": "ビックカメラ au PAY 1000円引 第1期",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "1000円割引クーポン",
+        "cap_per_use": 1000,
+        "cap_total": null,
+        "cap_unit": "円相当"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "biccamera"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-01T00:00:00+09:00",
+        "end": "2027-01-03T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "期間別の対象店舗限定、事前クーポン獲得、au PAY（コード支払い）税込1万円以上。金券等除外",
+      "official_url": "https://aupay-cp.auone.jp/202701_biccamera",
+      "evidence_quote": "【対象店舗限定】各利用期間中、「ビックカメラ」の対象店舗にて、1回10,000円（税込）以上のau PAY（コード支払い）で使える1,000円割引クーポンをau PAY アプリにて配布中！",
+      "period_evidence_quote": "①2027年1月1日（金）～1月3日（日）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "au-pay"
+      ],
+      "title": "ビックカメラ au PAY 1000円引 第2期",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "1000円割引クーポン",
+        "cap_per_use": 1000,
+        "cap_total": null,
+        "cap_unit": "円相当"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "biccamera"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-08T00:00:00+09:00",
+        "end": "2027-01-12T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "期間別の対象店舗限定、事前クーポン獲得、au PAY（コード支払い）税込1万円以上。金券等除外",
+      "official_url": "https://aupay-cp.auone.jp/202701_biccamera",
+      "evidence_quote": "【対象店舗限定】各利用期間中、「ビックカメラ」の対象店舗にて、1回10,000円（税込）以上のau PAY（コード支払い）で使える1,000円割引クーポンをau PAY アプリにて配布中！",
+      "period_evidence_quote": "②2027年1月8日（金）～1月12日（火）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "au-pay"
+      ],
+      "title": "ビックカメラ au PAY 1000円引 第3期",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "1000円割引クーポン",
+        "cap_per_use": 1000,
+        "cap_total": null,
+        "cap_unit": "円相当"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "biccamera"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-15T00:00:00+09:00",
+        "end": "2027-01-18T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "期間別の対象店舗限定、事前クーポン獲得、au PAY（コード支払い）税込1万円以上。金券等除外",
+      "official_url": "https://aupay-cp.auone.jp/202701_biccamera",
+      "evidence_quote": "【対象店舗限定】各利用期間中、「ビックカメラ」の対象店舗にて、1回10,000円（税込）以上のau PAY（コード支払い）で使える1,000円割引クーポンをau PAY アプリにて配布中！",
+      "period_evidence_quote": "③2027年1月15日（金）～1月18日（月）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "au-pay"
+      ],
+      "title": "ビックカメラ au PAY 1000円引 第4期",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "1000円割引クーポン",
+        "cap_per_use": 1000,
+        "cap_total": null,
+        "cap_unit": "円相当"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "biccamera"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-22T00:00:00+09:00",
+        "end": "2027-01-25T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "期間別の対象店舗限定、事前クーポン獲得、au PAY（コード支払い）税込1万円以上。金券等除外",
+      "official_url": "https://aupay-cp.auone.jp/202701_biccamera",
+      "evidence_quote": "【対象店舗限定】各利用期間中、「ビックカメラ」の対象店舗にて、1回10,000円（税込）以上のau PAY（コード支払い）で使える1,000円割引クーポンをau PAY アプリにて配布中！",
+      "period_evidence_quote": "④2027年1月22日（金）～1月25日（月）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [
+        "au-pay"
+      ],
+      "title": "ビックカメラ au PAY 1000円引 第5期",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "1000円割引クーポン",
+        "cap_per_use": 1000,
+        "cap_total": null,
+        "cap_unit": "円相当"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "biccamera"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-29T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "期間別の対象店舗限定、事前クーポン獲得、au PAY（コード支払い）税込1万円以上。金券等除外",
+      "official_url": "https://aupay-cp.auone.jp/202701_biccamera",
+      "evidence_quote": "【対象店舗限定】各利用期間中、「ビックカメラ」の対象店舗にて、1回10,000円（税込）以上のau PAY（コード支払い）で使える1,000円割引クーポンをau PAY アプリにて配布中！",
+      "period_evidence_quote": "⑤2027年1月29日（金）～1月31日（日）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

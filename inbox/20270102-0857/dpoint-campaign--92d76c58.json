@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "武田メガネ dポイント抽選最大20倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選最大20倍",
+        "cap_per_use": null,
+        "cap_total": 2000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://ent.campaign.docomo.ne.jp/?campaignId=dd63352b0c13b0fd31755e333d4841b0937bfec66e79ed7ab67662cbc703c086",
+        "end": null
+      },
+      "conditions": "武田メガネ対象店限定、dポイントカード提示5500円税込以上、同一アカウント要エントリー・登録",
+      "official_url": "https://dpoint.docomo.ne.jp/static/cp/lp_914422_PB7959/",
+      "evidence_quote": "期間中、エントリーの上、武田メガネ各店にてdポイントカードをご提示いただき、5,500円（税込）以上お支払いいただいた方を対象に、抽選で最大dポイント20倍を後日還元します。",
+      "period_evidence_quote": "《キャンペーン期間》2026年12月1日（火）～2027年1月31日（日）",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}

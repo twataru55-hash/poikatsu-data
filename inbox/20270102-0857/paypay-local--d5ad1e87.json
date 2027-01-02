@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "甲府プレミアム付き商品券第5弾 ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "5000円で10000円分",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "19"
+        ],
+        "municipality": "甲府市"
+      },
+      "period": {
+        "start": null,
+        "end": "2027-04-30T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": null
+      },
+      "conditions": "市在住商品券コード取得者のみ、申込終了、3口。12/16購入分は期限訂正予定。対象店",
+      "official_url": "https://paypay.ne.jp/event/yamanashi-kofu-city-gift-vouchers-20261102/",
+      "evidence_quote": "申し込みのうえ商品券コードを取得した山梨県甲府市に在住の方は、PayPayアプリから5,000円分のプレミアムが付いた10,000円分のがんばろう甲府！プレミアム付き商品券第5弾（PayPay商品券）を5,000円で購入可能となります。",
+      "period_evidence_quote": "利用期間：\n購入後〜2027年4月30日（金）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

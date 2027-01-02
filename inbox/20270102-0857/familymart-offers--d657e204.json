@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ファミマ 2月無料引換クーポン抽選",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選で対象1品無料券",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": null,
+        "end": null
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミマのアプリ提示1/1～1/31購入、配信2月予定、酒は20歳以上、対象外店あり",
+      "official_url": "https://www.family.co.jp/campaign/spot/2022_famipay-yokoku.html",
+      "evidence_quote": "ファミマのアプリのバーコードをスキャンしてお買い物された方にドリンク剤、日用品、20歳以上の方にお酒の無料引換クーポンプレゼント！",
+      "period_evidence_quote": "【購入期間】\n2027年1月1日（金）～1月31日（日）\n※クーポン配信予定日：2027年2月予定",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}

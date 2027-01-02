@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "ローソン 対象ゼリー2個50円引・3個100円引",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象2個50円・3個100円引",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "lawson"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-15T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "対象大満足みかん・ぶどう等、スマホレジ対象外",
+      "official_url": "https://www.lawson.co.jp/recommend/sale/detail/1535470_3677.html",
+      "evidence_quote": "対象のゼリーを2個同時購入で50円引、3個同時購入で100円引",
+      "period_evidence_quote": "開催期間\n2026.12.15 - 2027.01.04",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

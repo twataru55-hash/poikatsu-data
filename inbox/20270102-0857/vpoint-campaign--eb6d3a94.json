@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "vpoint"
+      ],
+      "title": "なか卯 Vポイント倍率アップ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "最大15倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "nakau"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-01T00:00:00+09:00",
+        "end": "2027-01-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "来店回数に応じて倍率アップ。詳細条件はリンク先で確認",
+      "official_url": "https://web.tsite.jp/app/push/zensho270101_nakau_cp/",
+      "evidence_quote": "なか卯ポイント倍率アップキャンペーン\n来店すればするほど獲得倍率アップ！\nなか卯でVポイント最大15倍♪",
+      "period_evidence_quote": "1/1（金）～1/31（日）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

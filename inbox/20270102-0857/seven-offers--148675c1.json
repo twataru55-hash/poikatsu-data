@@ -1,0 +1,459 @@
+{
+  "campaigns": [
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "プライチ アイスの実 ぶどうマスカット 無料引換",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1個無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-07T00:00:00+09:00",
+        "end": "2027-01-20T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/31～1/6 対象アイスの実苺・ミルク購入、無人レジ不可",
+      "official_url": "https://www.sej.co.jp/cmp/plaichi.html",
+      "evidence_quote": "「グリコ アイスの実 Wジェラート苺・ミルク」を1個買うと、「グリコ アイスの実 ぶどうマスカット」1個無料クーポンプレゼント1月7日（水）から使える。",
+      "period_evidence_quote": "発券期間\n2026年12月31日（木）\n～2027年1月6日（水）\n引換期間\n1月7日（木）\n～1月20日（水）",
+      "entry_evidence_quote": "対象商品を1つ買うと、無料クーポンが発行されます。レシートを忘れずにお取りください。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "プライチ ガーナ・クランキー スリムパック 無料引換",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1個無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2027-01-07T00:00:00+09:00",
+        "end": "2027-01-20T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/31～1/6 対象ガーナ3種購入、無人レジ不可",
+      "official_url": "https://www.sej.co.jp/cmp/plaichi.html",
+      "evidence_quote": "「ロッテ ガーナ ミルク チョコレート」「ロッテ ガーナ ブラック」「ロッテ ガーナ  ホワイト」いずれか1個買うと、「ロッテ ガーナ スリムパック」「ロッテ クランキー スリムパック」いずれか1個無料クーポンプレゼント1月7日（木）から使える。",
+      "period_evidence_quote": "発券期間\n2026年12月31日（木）\n～2027年1月6日（水）\n引換期間\n1月7日（木）\n～1月20日（水）",
+      "entry_evidence_quote": "対象商品を1つ買うと、無料クーポンが発行されます。レシートを忘れずにお取りください。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "プライチ よわない檸檬堂 無料引換",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1本無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-31T00:00:00+09:00",
+        "end": "2027-01-13T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/24～12/30 対象よわない檸檬堂350ml購入、無人レジ不可",
+      "official_url": "https://www.sej.co.jp/cmp/plaichi.html",
+      "evidence_quote": "「よわない檸檬堂 350ml」「よわない檸檬堂 無糖シークヮーサー 350ml」いずれか1本買うと、同商品1本無料引換中 ※無料クーポンの発券は終了しています。",
+      "period_evidence_quote": "発券期間\n12月24日（木）\n～12月30日（水）\n引換期間\n2026年12月31日（木）\n～2027年1月13日（水）",
+      "entry_evidence_quote": "対象商品を1つ買うと、無料クーポンが発行されます。レシートを忘れずにお取りください。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "プライチ ハリボー サワーゴールドベア 無料引換",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1個無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-31T00:00:00+09:00",
+        "end": "2027-01-13T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/24～12/30 対象ハリボー2種購入、無人レジ不可",
+      "official_url": "https://www.sej.co.jp/cmp/plaichi.html",
+      "evidence_quote": "「ハリボー ハッピーグレープ」「ハリボー ハッピーコーラ 」いずれか1個買うと、「ハリボー サワーゴールドベア」1個無料引換中 ※無料クーポンの発券は終了しています。",
+      "period_evidence_quote": "発券期間\n12月24日（木）\n～12月30日（水）\n引換期間\n2026年12月31日（木）\n～2027年1月13日（水）",
+      "entry_evidence_quote": "対象商品を1つ買うと、無料クーポンが発行されます。レシートを忘れずにお取りください。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "プライチ セブンプレミアムお茶600ml 無料引換",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1本無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-31T00:00:00+09:00",
+        "end": "2027-01-13T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/24～12/30 対象ヘパリーゼW3種購入、無人レジ不可",
+      "official_url": "https://www.sej.co.jp/cmp/plaichi.html",
+      "evidence_quote": "「ヘパリーゼW ハイパー 100ml」「ヘパリーゼW プレミアム 100ml」「ヘパリーゼW プレミアム極 100ml」いずれか1本買うと、「セブンプレミアム むぎ茶 600ml」「セブンプレミアム ジャスミン茶 600ml」「セブンプレミアム ルイボスティー 600ml」いずれか1本無料引換中 ※無料クーポンの発券は終了しています。",
+      "period_evidence_quote": "発券期間\n12月24日（木）\n～12月30日（水）\n引換期間\n2026年12月31日（木）\n～2027年1月13日（水）",
+      "entry_evidence_quote": "対象商品を1つ買うと、無料クーポンが発行されます。レシートを忘れずにお取りください。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "プライチ チオビタ・ドリンク 100mL 無料引換",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1本無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-31T00:00:00+09:00",
+        "end": "2027-01-13T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/24～12/30 ソルマック5/チオビタ購入、無人レジ不可",
+      "official_url": "https://www.sej.co.jp/cmp/plaichi.html",
+      "evidence_quote": "「ソルマック5 50mL」「チオビタ・ドリンク 100mL」いずれか1本買うと、「チオビタ・ドリンク 100mL」1本無料引換中 ※無料クーポンの発券は終了しています。",
+      "period_evidence_quote": "発券期間\n12月24日（木）\n～12月30日（水）\n引換期間\n2026年12月31日（木）\n～2027年1月13日（水）",
+      "entry_evidence_quote": "対象商品を1つ買うと、無料クーポンが発行されます。レシートを忘れずにお取りください。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "プライチ 三ツ矢サイダー 500ml 無料引換",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1本無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-29T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/22～12/28 三ツ矢冬の贅沢スイート購入、無人レジ不可",
+      "official_url": "https://www.sej.co.jp/cmp/plaichi.html",
+      "evidence_quote": "「三ツ矢冬の贅沢スイート 500ml」を1本買うと、「三ツ矢サイダー 500ml※増量パッケージも対象です。」1本無料引換中 ※無料クーポンの発券は終了しています。",
+      "period_evidence_quote": "発券期間\n12月22日（火）\n～12月28日（月）\n引換期間\n2026年12月29日（火）\n～2027年1月11日（月）",
+      "entry_evidence_quote": "対象商品を1つ買うと、無料クーポンが発行されます。レシートを忘れずにお取りください。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "プライチ サントリー天然水 1L 無料引換",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1本無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-29T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/22～12/28 サントリー特水600ml購入、無人レジ不可",
+      "official_url": "https://www.sej.co.jp/cmp/plaichi.html",
+      "evidence_quote": "「サントリー 特水 600ml」を1本買うと、「サントリー 天然水 1L」1本無料引換中 ※無料クーポンの発券は終了しています。",
+      "period_evidence_quote": "発券期間\n12月22日（火）\n～12月28日（月）\n引換期間\n2026年12月29日（火）\n～2027年1月11日（月）",
+      "entry_evidence_quote": "対象商品を1つ買うと、無料クーポンが発行されます。レシートを忘れずにお取りください。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "プライチ キリン 生茶 600ml 無料引換",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1本無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-29T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/22～12/28 ヘルシアうまみ緑茶500ml購入、無人レジ不可",
+      "official_url": "https://www.sej.co.jp/cmp/plaichi.html",
+      "evidence_quote": "「キリン ヘルシア うまみ緑茶 500ml」を1本買うと、「キリン 生茶 600ml」1本無料引換中 ※無料クーポンの発券は終了しています。",
+      "period_evidence_quote": "発券期間\n12月22日（火）\n～12月28日（月）\n引換期間\n2026年12月29日（火）\n～2027年1月11日（月）",
+      "entry_evidence_quote": "対象商品を1つ買うと、無料クーポンが発行されます。レシートを忘れずにお取りください。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "プライチ チャオ 焼かつお・焼ささみ 無料引換",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1個無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-25T00:00:00+09:00",
+        "end": "2027-01-07T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/18～12/24 対象チャオ焼かつお/ちゅ～る購入、無人レジ不可",
+      "official_url": "https://www.sej.co.jp/cmp/plaichi.html",
+      "evidence_quote": "「チャオ 焼かつお かつお節味 1本」「チャオちゅ～る11歳 まぐろ・かつお 4本」いずれか1個買うと、「チャオ 焼かつお かつお節味 1本」「チャオ 焼ささみ 高齢猫用 かにかま味」いずれか1個無料引換中 ※無料クーポンの発券は終了しています。",
+      "period_evidence_quote": "発券期間\n12月18日（金）\n～12月24日（木）\n引換期間\n2026年12月25日（金）\n～2027年1月7日（木）",
+      "entry_evidence_quote": "対象商品を1つ買うと、無料クーポンが発行されます。レシートを忘れずにお取りください。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "プライチ カンロ ピュレグミ グレープ・レモン 無料引換",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1個無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-24T00:00:00+09:00",
+        "end": "2027-01-06T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/17～12/23 対象ストロンググミ2種購入、無人レジ不可",
+      "official_url": "https://www.sej.co.jp/cmp/plaichi.html",
+      "evidence_quote": "「カンロ ザ・ストロンググミ 神濃グレープソーダ」「カンロ ザ・ストロンググミ 神濃メロンソーダ」いずれか1個買うと、「カンロ ピュレグミ グレープ」「カンロ ピュレグミ レモン」いずれか1個無料引換中 ※無料クーポンの発券は終了しています。",
+      "period_evidence_quote": "発券期間\n12月17日（木）\n～12月23日（水）\n引換期間\n2026年12月24日（木）\n～2027年1月6日（水）",
+      "entry_evidence_quote": "対象商品を1つ買うと、無料クーポンが発行されます。レシートを忘れずにお取りください。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "プライチ キリン イミューズ ヨーグルトテイスト 無料引換",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1本無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/15～12/21 同商品500ml購入、無人レジ不可",
+      "official_url": "https://www.sej.co.jp/cmp/plaichi.html",
+      "evidence_quote": "「キリン イミューズ ヨーグルトテイスト 500ml」を1本買うと、同商品1本無料引換中 ※無料クーポンの発券は終了しています。",
+      "period_evidence_quote": "発券期間\n12月15日（火）\n～12月21日（月）\n引換期間\n2026年12月22日（火）\n～2027年1月4日（月）",
+      "entry_evidence_quote": "対象商品を1つ買うと、無料クーポンが発行されます。レシートを忘れずにお取りください。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "coupon",
+      "brand_ids": [],
+      "title": "プライチ コカ・コーラ プラス470ml 無料引換",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "対象商品1本無料引換",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "seven-eleven"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "発券12/15～12/21 コカ・コーラ ゼロ500ml購入、無人レジ不可",
+      "official_url": "https://www.sej.co.jp/cmp/plaichi.html",
+      "evidence_quote": "「コカ・コーラ ゼロ 500ml」を1本買うと、「コカ・コーラ プラス 470ml」1本無料引換中 ※無料クーポンの発券は終了しています。",
+      "period_evidence_quote": "発券期間\n12月15日（火）\n～12月21日（月）\n引換期間\n2026年12月22日（火）\n～2027年1月4日（月）",
+      "entry_evidence_quote": "対象商品を1つ買うと、無料クーポンが発行されます。レシートを忘れずにお取りください。",
+      "confidence": "confirmed"
+    }
+  ]
+}

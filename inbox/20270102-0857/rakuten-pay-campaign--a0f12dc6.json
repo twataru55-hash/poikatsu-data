@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "rakuten-pay"
+      ],
+      "title": "ANA FESTA 楽天ペイ抽選",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選最大10000ポイント",
+        "cap_per_use": null,
+        "cap_total": 10000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T00:00:00+09:00",
+        "end": "2027-05-31T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/rpay/2026/1201/anafesta?ekey=checked",
+        "end": null
+      },
+      "conditions": "ANA FESTA対象店限定、コード・QR払い1回1000円税込以上、セルフレジ対象外、要エントリー",
+      "official_url": "https://pay.rakuten.co.jp/campaign/2026/1201-anafesta/",
+      "evidence_quote": "【ANA FESTA】楽天ペイのコード・QR払いで1回1,000円（税込）以上お支払いすると 特典1：スタンプ数に応じた当選確率で最大10,000ポイント当たる！ 特典2：お支払い金額合計上位230名さまにANA楽パッククーポン最大20,000円分進呈",
+      "period_evidence_quote": "2026年12月1日（火）0:00～2027年5月31日（月）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "福屋 第3金曜から3日間コスメ10倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "fukuya"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2022-11-18T00:00:00+09:00",
+        "end": null
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "毎月第3金曜から3日間、指定化粧品売場でdポイントカード提示200円税抜以上",
+      "official_url": "https://dpoint.docomo.ne.jp/cp_2/fukuya-dept_221118_3741/index.html",
+      "evidence_quote": "毎月第3金曜日から3日間、対象売場にてdポイントカードをご提示の上1回あたり1ポイント以上たまる商品をご購入いただいたお客さまを対象に、通常200円（税抜）で1ポイントのところ、10倍の10ポイントのdポイントを進呈いたします。（200円（税抜）につき、通常ポイント1ポイント＋キャンペーンポイント9ポイント）",
+      "period_evidence_quote": "2022年11月18日（金）～毎月第3金曜日から3日間",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

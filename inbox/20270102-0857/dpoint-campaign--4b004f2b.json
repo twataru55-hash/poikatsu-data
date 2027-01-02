@@ -1,0 +1,1404 @@
+{
+  "campaigns": [
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ 大きなツインシュー dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ヤマザキ>\n大きなツインシュー\n本体価格\n130\n円\n(税込\n140\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ レーズンサンド dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関東",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ヤマザキ>\nレーズンサンド\n※関東\n本体価格\n138\n円\n(税込\n148\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ エッグタルト dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関東",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ヤマザキ>\nエッグタルト\n※関東\n本体価格\n139\n円\n(税込\n150\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ 厚切りロールケーキ ホイップクリーム dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関東",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ヤマザキ>\n厚切りロールケーキ ホイップクリーム\n※関東\n本体価格\n136\n円\n(税込\n146\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ 牛乳と卵のシュークリーム dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関東",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<モンテール>\n牛乳と卵のシュークリーム\n※関東\n本体価格\n150\n円\n(税込\n162\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ 牛乳と卵のカスタード＆ホイップシュー dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関東",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<モンテール>\n牛乳と卵のカスタード＆ホイップシュー\n※関東\n本体価格\n150\n円\n(税込\n162\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ 牛乳と卵のエクレア dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関東",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<モンテール>\n牛乳と卵のエクレア\n※関東\n本体価格\n150\n円\n(税込\n162\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ もちもち手巻きクレープ・生チョコ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関東",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<モンテール>\nもちもち手巻きクレープ・生チョコ\n※関東\n本体価格\n230\n円\n(税込\n248\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ しあわせバナナクレープ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関東",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ドンレミー>\nしあわせバナナクレープ\n※関東\n本体価格\n299\n円\n(税込\n322\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ パフェびより コーヒー dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関東",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ドンレミー>\nパフェびより コーヒー\n※関東\n本体価格\n221\n円\n(税込\n238\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ ベイクドチーズスティック dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関西・中国・九州",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<タカキベーカリー>\nベイクドチーズスティック\n※関西・中国・九州\n本体価格\n193\n円\n(税込\n208\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ スイートポテト dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関西・中国・九州",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<澁谷食品>\nスイートポテト\n※関西・中国・九州\n本体価格\n186\n円\n(税込\n200\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ ベイクドチーズタルト dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関西・中国・九州",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<シャトレーゼ>\nベイクドチーズタルト\n※関西・中国・九州\n本体価格\n180\n円\n(税込\n194\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ とろ～りカスタードエクレア dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関西・中国・九州",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<田口食品>\nとろ～りカスタードエクレア\n※関西・中国・九州\n本体価格\n125\n円\n(税込\n134\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ もちもちたい焼 カスタード dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関西・中国・九州",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<銀のあん>\nもちもちたい焼 カスタード\n※関西・中国・九州\n本体価格\n138\n円\n(税込\n148\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ もちもちたい焼 あんこ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関西・中国・九州",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<銀のあん>\nもちもちたい焼 あんこ\n※関西・中国・九州\n本体価格\n138\n円\n(税込\n148\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ プチパフェ ティラミス dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関西・中国・九州",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ロピア>\nプチパフェ ティラミス\n※関西・中国・九州\n本体価格\n213\n円\n(税込\n230\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ プチパフェ モンブラン dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード・関西・中国・九州",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ロピア>\nプチパフェ モンブラン\n※関西・中国・九州\n本体価格\n213\n円\n(税込\n230\n円)\n10倍\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ トロピカーナ 100％ グレープフルーツ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<キリン>\nトロピカーナ 100％ グレープフルーツ\n250ml\n本体価格\n147\n円\n(税込\n158\n円)\n10\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ トロピカーナ 100％ アップル dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<キリン>\nトロピカーナ 100％ アップル\n250ml\n本体価格\n147\n円\n(税込\n158\n円)\n10\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ トロピカーナ 100％ オレンジ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<キリン>\nトロピカーナ 100％ オレンジ\n250ml\n本体価格\n230\n円\n(税込\n248\n円)\n10\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ トロピカーナ 100％ マンゴーブレンド dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<キリン>\nトロピカーナ 100％ マンゴーブレンド\n250ml\n本体価格\n147\n円\n(税込\n158\n円)\n10\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ トロピカーナ 100％ グレープ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "10ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<キリン>\nトロピカーナ 100％ グレープ\n250ml\n本体価格\n147\n円\n(税込\n158\n円)\n10\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ プロビオヨーグルトR-1 dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "20ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<明治>\nプロビオヨーグルトR-1\n112g\n本体価格\n172\n円\n(税込\n185\n円)\n20\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ プロビオヨーグルトR-1 ドリンクタイプ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "20ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<明治>\nプロビオヨーグルトR-1 ドリンクタイプ\n112g\n本体価格\n172\n円\n(税込\n185\n円)\n20\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ 栗入りあずきモナカ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "20ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<森永乳業>\n栗入りあずきモナカ\n120ml\n本体価格\n193\n円\n(税込\n208\n円)\n20\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ 抹茶あずきモナカ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "20ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<森永乳業>\n抹茶あずきモナカ\n120ml\n本体価格\n193\n円\n(税込\n208\n円)\n20\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ モウ バニラ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "20ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-22T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<森永乳業>\nモウ バニラ\n140ml\n本体価格\n184\n円\n(税込\n198\n円)\n20\n12/22-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ 忍者めし鋼 金剛石 マスカット味 dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "50ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<UHA味覚糖>\n忍者めし鋼 金剛石 マスカット味\n45g\n本体価格\n160\n円\n(税込\n172\n円)\n50\n12/8-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ タフグミ PROTEIN ホワイトソーダ＆ストロベリソーダ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "50ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<カバヤ>\nタフグミ PROTEIN ホワイトソーダ＆ストロベリソーダ\n80g\n本体価格\n299\n円\n(税込\n322\n円)\n50\n12/8-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ 男梅グミ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "50ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ノーベル製菓>\n男梅グミ\n41g\n本体価格\n165\n円\n(税込\n178\n円)\n50\n12/8-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ 激シゲキックス 極刺激ソーダ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "50ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<UHA味覚糖>\n激シゲキックス 極刺激ソーダ\n20g\n本体価格\n130\n円\n(税込\n140\n円)\n50\n12/8-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ ヘパリーゼW 粒タイプ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "30ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ゼリア新薬>\nヘパリーゼW 粒タイプ\n2粒入り\n本体価格\n186\n円\n(税込\n200\n円)\n30\n12/8-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ ヘパリーゼW dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "40ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ゼリア新薬>\nヘパリーゼW\n100ml\n本体価格\n276\n円\n(税込\n298\n円)\n40\n12/8-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ ヘパリーゼW シャイン dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "40ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ゼリア新薬>\nヘパリーゼW シャイン\n100ml\n本体価格\n276\n円\n(税込\n298\n円)\n40\n12/8-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ ヘパリーゼW ハイパー dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "50ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ゼリア新薬>\nヘパリーゼW ハイパー\n100ml\n本体価格\n380\n円\n(税込\n410\n円)\n50\n12/8-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ ヘパリーゼW プレミアム 粒タイプ dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "50ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ゼリア新薬>\nヘパリーゼW プレミアム 粒タイプ\n3粒入り\n本体価格\n350\n円\n(税込\n378\n円)\n50\n12/8-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ ヘパリーゼW プレミアム dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "60ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ゼリア新薬>\nヘパリーゼW プレミアム\n100ml\n本体価格\n580\n円\n(税込\n626\n円)\n60\n12/8-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ ヘパリーゼＷ プレミアム極 dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "100ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ゼリア新薬>\nヘパリーゼＷ プレミアム極\n100ml\n本体価格\n880\n円\n(税込\n950\n円)\n100\n12/8-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    },
+    {
+      "type": "bonus",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "ポプラ ヘパリーゼ 胃腸ドリンク dポイント",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "40ポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-08T00:00:00+09:00",
+        "end": "2027-01-04T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ポプラ・生活彩家・くらしハウス・スリーエイト対象店限定、dポイントカード",
+      "official_url": "https://www.poplar-cvs.co.jp/campaign/dpoint.html",
+      "evidence_quote": "<ゼリア新薬>\nヘパリーゼ 胃腸ドリンク\n50mL\n本体価格\n399\n円\n(税込\n438\n円)\n40\n12/8-1/4",
+      "period_evidence_quote": null,
+      "entry_evidence_quote": null,
+      "confidence": "unconfirmed"
+    }
+  ]
+}

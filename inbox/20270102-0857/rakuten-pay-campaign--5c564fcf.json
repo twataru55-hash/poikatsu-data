@@ -1,0 +1,39 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "rakuten-pay"
+      ],
+      "title": "楽天モバイル利用者 楽天ペイ抽選",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選最大30000pt",
+        "cap_per_use": null,
+        "cap_total": 30000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "payment_wide",
+        "store_ids": [],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-12-01T10:00:00+09:00",
+        "end": "2027-01-05T09:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": "https://oubo.rakuten.co.jp/apply/pay/mobile/2612?ekey=checked",
+        "end": null
+      },
+      "conditions": "楽天モバイル所定契約、コード・QR・セルフ払い計1500円税込以上、要エントリー・メルマガ",
+      "official_url": "https://pay.rakuten.co.jp/campaign/pay-mobile/",
+      "evidence_quote": "抽選で総額2,000,000ポイントが当たる　【1等：30,000ポイント・・・30名さま】【2等：10,000ポイント・・・100名さま】【3等：1,000ポイント・・・100名さま】さらに楽天ペイをはじめてご利用の方は当選確率10倍",
+      "period_evidence_quote": "2026年12月1日（火）10:00～2027年1月5日（火）9:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

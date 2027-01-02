@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "famima-point"
+      ],
+      "title": "ファミマ収納代行 第3回ポイント賞",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選5000円相当ファミマポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-17T00:00:00+09:00",
+        "end": "2027-01-11T23:59:59+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": "2027-01-13T23:59:00+09:00"
+      },
+      "conditions": "ファミマのアプリをスキャンし対象収納代行支払でスタンプ3個、要応募1/13まで",
+      "official_url": "https://www.family.co.jp/campaign/spot/2607_takarazuka_ticket_cp.html",
+      "evidence_quote": "ポイント賞 スタンプ3個 ファミマポイント5,000円相当",
+      "period_evidence_quote": "第3回\n2026年11月17日（火）～2027年1月11日（月・祝）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

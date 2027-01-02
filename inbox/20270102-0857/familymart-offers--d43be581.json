@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "lottery",
+      "brand_ids": [
+        "famima-point"
+      ],
+      "title": "ファミマ年賀はがき・ポチ袋450円相当抽選",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "抽選450円相当ファミマポイント",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "familymart"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-11-24T00:00:00+09:00",
+        "end": "2027-01-17T23:59:00+09:00"
+      },
+      "entry": {
+        "required": false,
+        "url": null,
+        "end": null
+      },
+      "conditions": "ファミマのアプリのバーコード提示、対象年賀はがきパック・ポチ袋購入。3万名、当選1口",
+      "official_url": "https://www.family.co.jp/campaign/spot/2611_newyearcard_cp.html",
+      "evidence_quote": "期間中、ファミマのアプリのバーコードをスキャンして対象のお年玉年賀はがきパック、ポチ袋を買うと抽選で3万名様に45周年だけに450円相当のファミマポイントが当たる！",
+      "period_evidence_quote": "2026年11月24日（火）0:00～2027年1月17日（日）23:59",
+      "entry_evidence_quote": "期間中、ファミマのアプリのバーコードをスキャンして対象のお年玉年賀はがきパック、ポチ袋を買うと抽選で3万名様に45周年だけに450円相当のファミマポイントが当たる！",
+      "confidence": "confirmed"
+    }
+  ]
+}

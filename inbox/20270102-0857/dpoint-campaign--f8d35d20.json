@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "reward",
+      "brand_ids": [
+        "dpoint"
+      ],
+      "title": "しずてつストア・KITE-GO 水曜10倍",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "dポイント10倍",
+        "cap_per_use": null,
+        "cap_total": 3000,
+        "cap_unit": "pt"
+      },
+      "scope": {
+        "kind": "stores",
+        "store_ids": [
+          "shizutetsu-store"
+        ],
+        "prefecture_codes": [],
+        "municipality": null
+      },
+      "period": {
+        "start": "2026-04-01T00:00:00+09:00",
+        "end": "2027-03-31T23:59:59+09:00"
+      },
+      "entry": {
+        "required": null,
+        "url": null,
+        "end": null
+      },
+      "conditions": "水曜、dポイントカード提示しずてつ税抜2000円/KITE-GO1000円以上、当日登録",
+      "official_url": "https://www.docomo.ne.jp/campaign_event/tokai/shizutetsu-store_dpoint05/",
+      "evidence_quote": "水曜日はしずてつストア/KITE-GOでdポイントがおトクにたまる！",
+      "period_evidence_quote": "2026年4月1日（水曜）～2027年3月31日（水曜）",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}

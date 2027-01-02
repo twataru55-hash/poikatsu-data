@@ -1,0 +1,41 @@
+{
+  "campaigns": [
+    {
+      "type": "local",
+      "brand_ids": [
+        "paypay"
+      ],
+      "title": "藤枝市プレミアム商品券 ",
+      "benefit": {
+        "rate_max": null,
+        "rate_text": "4000円で5000円分",
+        "cap_per_use": null,
+        "cap_total": null,
+        "cap_unit": null
+      },
+      "scope": {
+        "kind": "region",
+        "store_ids": [],
+        "prefecture_codes": [
+          "22"
+        ],
+        "municipality": "藤枝市"
+      },
+      "period": {
+        "start": null,
+        "end": "2027-02-28T23:59:00+09:00"
+      },
+      "entry": {
+        "required": true,
+        "url": null,
+        "end": null
+      },
+      "conditions": "市在住12歳以上の購入権取得者。申込終了、1/15まで購入・1人10口。対象店限定",
+      "official_url": "https://paypay.ne.jp/event/shizuoka-fujieda-city-gift-vouchers-20261102/",
+      "evidence_quote": "申し込みのうえ購入権を取得した静岡県藤枝市に在住の12歳以上の方は、PayPayアプリから1,000円分のプレミアムが付いた5,000円分の藤枝市プレミアム付デジタル商品券（PayPay商品券）を4,000円で購入可能となります。",
+      "period_evidence_quote": "利用期間：\n購入後〜2027年2月28日（日）23:59",
+      "entry_evidence_quote": null,
+      "confidence": "confirmed"
+    }
+  ]
+}
