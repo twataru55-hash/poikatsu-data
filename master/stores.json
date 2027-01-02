@@ -57,7 +57,41 @@
         "waon"
       ]
     },
-    "base_rewards": []
+    "base_rewards": [
+      {
+        "brand_id": "dpoint",
+        "how": "提示",
+        "rate_value": 0.5,
+        "rate_text": "税込200円で1pt",
+        "note": "連携したカード1種のみ・一部対象外",
+        "official_url": "https://www.family.co.jp/famipay.html",
+        "evidence_quote": "お好きなポイントカードを連携すると200円（税込）で1ポイントたまる！",
+        "last_verified": "2027-01-02",
+        "verified": true
+      },
+      {
+        "brand_id": "rakuten-point",
+        "how": "提示",
+        "rate_value": 0.5,
+        "rate_text": "税込200円で1pt",
+        "note": "連携したカード1種のみ・一部対象外",
+        "official_url": "https://www.family.co.jp/famipay.html",
+        "evidence_quote": "お好きなポイントカードを連携すると200円（税込）で1ポイントたまる！",
+        "last_verified": "2027-01-02",
+        "verified": true
+      },
+      {
+        "brand_id": "vpoint",
+        "how": "提示",
+        "rate_value": 0.5,
+        "rate_text": "税込200円で1pt",
+        "note": "連携したカード1種のみ・一部対象外",
+        "official_url": "https://www.family.co.jp/famipay.html",
+        "evidence_quote": "お好きなポイントカードを連携すると200円（税込）で1ポイントたまる！",
+        "last_verified": "2027-01-02",
+        "verified": true
+      }
+    ]
   },
   {
     "id": "lawson",
@@ -87,7 +121,30 @@
         "waon"
       ]
     },
-    "base_rewards": []
+    "base_rewards": [
+      {
+        "brand_id": "ponta",
+        "how": "提示",
+        "rate_value": 0.5,
+        "rate_text": "税抜200円1pt／16時以降2pt",
+        "note": "提示はどちらか一方・対象外あり",
+        "official_url": "https://www.lawson.co.jp/lab/tsuushin/art/1505668_4659.html",
+        "evidence_quote": "ローソンでPontaカードまたはｄポイントカードを提示すると、0時～15時59分200円（税抜）１ポイント。16時～23時59分200円(税抜)2ポイントたまります。",
+        "last_verified": "2027-01-02",
+        "verified": true
+      },
+      {
+        "brand_id": "dpoint",
+        "how": "提示",
+        "rate_value": 0.5,
+        "rate_text": "税抜200円1pt／16時以降2pt",
+        "note": "提示はどちらか一方・対象外あり",
+        "official_url": "https://www.lawson.co.jp/lab/tsuushin/art/1505668_4659.html",
+        "evidence_quote": "ローソンでPontaカードまたはｄポイントカードを提示すると、0時～15時59分200円（税抜）１ポイント。16時～23時59分200円(税抜)2ポイントたまります。",
+        "last_verified": "2027-01-02",
+        "verified": true
+      }
+    ]
   },
   {
     "id": "ministop",
@@ -147,7 +204,19 @@
         "waon"
       ]
     },
-    "base_rewards": []
+    "base_rewards": [
+      {
+        "brand_id": "tsuruha-group-point",
+        "how": "提示",
+        "rate_value": 0.5,
+        "rate_text": "日用品200円1pt／医薬品等100円1pt",
+        "note": "税抜・通常会員・商品や店舗で異なる",
+        "official_url": "https://www.tsuruha.co.jp/service/point_2bai/",
+        "evidence_quote": "OTC医薬品・制度化粧品…100円で1ポイント、その他（日用雑貨等）…200円で1ポイント(※)",
+        "last_verified": "2027-01-02",
+        "verified": true
+      }
+    ]
   },
   {
     "id": "aeon",
@@ -806,7 +875,30 @@
       "dpoint.docomo.ne.jp"
     ],
     "accepted_brand_ids": [],
-    "base_rewards": []
+    "base_rewards": [
+      {
+        "brand_id": "ponta",
+        "how": "提示",
+        "rate_value": 0.5,
+        "rate_text": "税抜200円で1pt",
+        "note": "終日同率・どちらか1種・対象外あり",
+        "official_url": "https://www.lawson.co.jp/lab/tsuushin/art/1505668_4659.html",
+        "evidence_quote": "ローソンストア100は常時200円(税抜)で1ポイントです。",
+        "last_verified": "2027-01-02",
+        "verified": true
+      },
+      {
+        "brand_id": "dpoint",
+        "how": "提示",
+        "rate_value": 0.5,
+        "rate_text": "税抜200円で1pt",
+        "note": "終日同率・どちらか1種・対象外あり",
+        "official_url": "https://www.lawson.co.jp/lab/tsuushin/art/1505668_4659.html",
+        "evidence_quote": "ローソンストア100は常時200円(税抜)で1ポイントです。",
+        "last_verified": "2027-01-02",
+        "verified": true
+      }
+    ]
   },
   {
     "id": "natural-lawson",

@@ -1,14 +1,14 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_version": "2027-01-02-1518",
-    "generated_at": "2027-01-02T15:18:44+09:00",
+    "data_version": "2027-01-02-1655",
+    "generated_at": "2027-01-02T16:55:52+09:00",
     "channel": "staging",
     "counts": {
       "campaigns": 90,
       "live_campaigns": 81,
       "stores": 82,
-      "recurring": 1
+      "recurring": 2
     }
   },
   "brands": [
@@ -360,7 +360,35 @@
         "au-pay",
         "waon"
       ],
-      "base_rewards": []
+      "base_rewards": [
+        {
+          "brand_id": "dpoint",
+          "how": "提示",
+          "rate_value": 0.5,
+          "rate_text": "税込200円で1pt",
+          "note": "連携したカード1種のみ・一部対象外",
+          "official_url": "https://www.family.co.jp/famipay.html",
+          "last_verified": "2027-01-02"
+        },
+        {
+          "brand_id": "rakuten-point",
+          "how": "提示",
+          "rate_value": 0.5,
+          "rate_text": "税込200円で1pt",
+          "note": "連携したカード1種のみ・一部対象外",
+          "official_url": "https://www.family.co.jp/famipay.html",
+          "last_verified": "2027-01-02"
+        },
+        {
+          "brand_id": "vpoint",
+          "how": "提示",
+          "rate_value": 0.5,
+          "rate_text": "税込200円で1pt",
+          "note": "連携したカード1種のみ・一部対象外",
+          "official_url": "https://www.family.co.jp/famipay.html",
+          "last_verified": "2027-01-02"
+        }
+      ]
     },
     {
       "id": "lawson",
@@ -374,7 +402,26 @@
         "au-pay",
         "waon"
       ],
-      "base_rewards": []
+      "base_rewards": [
+        {
+          "brand_id": "ponta",
+          "how": "提示",
+          "rate_value": 0.5,
+          "rate_text": "税抜200円1pt／16時以降2pt",
+          "note": "提示はどちらか一方・対象外あり",
+          "official_url": "https://www.lawson.co.jp/lab/tsuushin/art/1505668_4659.html",
+          "last_verified": "2027-01-02"
+        },
+        {
+          "brand_id": "dpoint",
+          "how": "提示",
+          "rate_value": 0.5,
+          "rate_text": "税抜200円1pt／16時以降2pt",
+          "note": "提示はどちらか一方・対象外あり",
+          "official_url": "https://www.lawson.co.jp/lab/tsuushin/art/1505668_4659.html",
+          "last_verified": "2027-01-02"
+        }
+      ]
     },
     {
       "id": "ministop",
@@ -402,7 +449,17 @@
         "au-pay",
         "waon"
       ],
-      "base_rewards": []
+      "base_rewards": [
+        {
+          "brand_id": "tsuruha-group-point",
+          "how": "提示",
+          "rate_value": 0.5,
+          "rate_text": "日用品200円1pt／医薬品等100円1pt",
+          "note": "税抜・通常会員・商品や店舗で異なる",
+          "official_url": "https://www.tsuruha.co.jp/service/point_2bai/",
+          "last_verified": "2027-01-02"
+        }
+      ]
     },
     {
       "id": "aeon",
@@ -864,7 +921,26 @@
       "category": "convenience",
       "official_url": "https://dpoint.docomo.ne.jp/cp_7/lawson_261001_7814/index.html",
       "accepted_brand_ids": [],
-      "base_rewards": []
+      "base_rewards": [
+        {
+          "brand_id": "ponta",
+          "how": "提示",
+          "rate_value": 0.5,
+          "rate_text": "税抜200円で1pt",
+          "note": "終日同率・どちらか1種・対象外あり",
+          "official_url": "https://www.lawson.co.jp/lab/tsuushin/art/1505668_4659.html",
+          "last_verified": "2027-01-02"
+        },
+        {
+          "brand_id": "dpoint",
+          "how": "提示",
+          "rate_value": 0.5,
+          "rate_text": "税抜200円で1pt",
+          "note": "終日同率・どちらか1種・対象外あり",
+          "official_url": "https://www.lawson.co.jp/lab/tsuushin/art/1505668_4659.html",
+          "last_verified": "2027-01-02"
+        }
+      ]
     },
     {
       "id": "natural-lawson",
@@ -1046,6 +1122,27 @@
       },
       "benefit_text": "対象カード・電子マネー等、対象外商品あり",
       "official_url": "https://www.ministop.co.jp/campaign/10aeon_pay_waon_point10.html",
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "rc-tsuruha-5-15-25",
+      "title": "ツルハ 5・15・25日ポイント2倍",
+      "store_ids": [
+        "tsuruha"
+      ],
+      "brand_ids": [
+        "tsuruha-group-point"
+      ],
+      "rule": {
+        "type": "monthly_days",
+        "days": [
+          5,
+          15,
+          25
+        ]
+      },
+      "benefit_text": "通常会員2倍・一部地域等は異なる",
+      "official_url": "https://www.tsuruha.co.jp/service/point_2bai/",
       "last_verified": "2027-01-02"
     }
   ],

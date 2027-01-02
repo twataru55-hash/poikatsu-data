@@ -160,5 +160,28 @@
     "evidence_quote": "毎月10日はAEON Pay のスマホ決済ご利用で WAON POINT基本の10倍！",
     "last_verified": "2027-01-02",
     "verified": true
+  },
+  {
+    "id": "rc-tsuruha-5-15-25",
+    "title": "ツルハ 5・15・25日ポイント2倍",
+    "store_ids": [
+      "tsuruha"
+    ],
+    "brand_ids": [
+      "tsuruha-group-point"
+    ],
+    "rule": {
+      "type": "monthly_days",
+      "days": [
+        5,
+        15,
+        25
+      ]
+    },
+    "benefit_text": "通常会員2倍・一部地域等は異なる",
+    "official_url": "https://www.tsuruha.co.jp/service/point_2bai/",
+    "evidence_quote": "毎月5のつく5・15・25日は、ツルハグループポイント（一般会員通常ポイント）2倍デー！",
+    "last_verified": "2027-01-02",
+    "verified": true
   }
 ]
